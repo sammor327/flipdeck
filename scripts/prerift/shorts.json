@@ -1,0 +1,163 @@
+{
+  "master": "G:/Shared drives/TES-CONTENT/Footage and Video Catchall/2026/2026-10 Blevins Prerift/Edit/Blevins Radiance Pre-Rift Guide 1080p.mp4",
+  "firstPass": "G:/Shared drives/TES-CONTENT/Footage and Video Catchall/2026/2026-10 Blevins Prerift/Edit/First Pass Cut (360p, fillers removed).mp4",
+  "words": "out/prerift-shorts/edit_words.json",
+  "work": "out/prerift-shorts",
+  "outDir": "G:/Shared drives/TES-CONTENT/Footage and Video Catchall/2026/2026-10 Blevins Prerift/Edit/Shorts",
+  "layout": "corner",
+  "kicker": "RADIANCE PRE-RIFT",
+  "topic": "COMMONS TO LOOK OUT FOR",
+  "wordFixes": {
+    "Evelyn": "Evelynn",
+    "Evelyn.": "Evelynn.",
+    "Evelyn,": "Evelynn,",
+    "one-two": "One-Two",
+    "pre-rift": "Pre-Rift"
+  },
+  "phraseFixes": [
+    [
+      "Dream Root",
+      "Dreamroot"
+    ],
+    [
+      "Dream Root,",
+      "Dreamroot,"
+    ],
+    [
+      "blow and",
+      "blowout and"
+    ],
+    [
+      "it's just said",
+      "it just said"
+    ]
+  ],
+  "shorts": [
+    {
+      "id": "prerift-01-one-two-punch",
+      "segments": [
+        [
+          409.4,
+          441.9
+        ]
+      ],
+      "hook": "BEST COMMON IN RADIANCE?",
+      "thumbCard": "RAD-121",
+      "stage": [
+        {
+          "at": 0,
+          "cards": [
+            "RAD-121"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prerift-02-orianna-dreamroot",
+      "segments": [
+        [
+          540.55,
+          543.56
+        ],
+        [
+          544.18,
+          553.9
+        ],
+        [
+          555.45,
+          556.68
+        ],
+        [
+          561.06,
+          588.36
+        ],
+        [
+          589.12,
+          599.56
+        ]
+      ],
+      "hook": "THE GEAR FIGHTS BACK",
+      "thumbCard": "RAD-024",
+      "stage": [
+        {
+          "at": 0,
+          "cards": [
+            "RAD-145"
+          ]
+        },
+        {
+          "atWord": "Blossoming",
+          "cards": [
+            "RAD-024"
+          ]
+        },
+        {
+          "atWord": "pay",
+          "cards": [
+            "RAD-145",
+            "RAD-024"
+          ]
+        }
+      ],
+      "extraWords": [
+        {
+          "w": "your",
+          "s": 553.47,
+          "e": 553.84
+        }
+      ]
+    },
+    {
+      "id": "prerift-03-momentary-companion",
+      "segments": [
+        [
+          1027.78,
+          1058.36
+        ]
+      ],
+      "hook": "+4 OUT OF NOWHERE",
+      "thumbCard": "RAD-095",
+      "stage": [
+        {
+          "at": 0,
+          "cards": [
+            "RAD-095"
+          ]
+        },
+        {
+          "atWord": "draw",
+          "cards": [
+            "RAD-153",
+            "RAD-095"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prerift-04-siren-of-the-shallows",
+      "segments": [
+        [
+          1326.86,
+          1347.8
+        ]
+      ],
+      "hook": "SECRET\nACCELERATE",
+      "thumbCard": "RAD-097",
+      "stage": [
+        {
+          "at": 0,
+          "cards": [
+            "RAD-097"
+          ]
+        },
+        {
+          "atWord": "that's",
+          "cards": [
+            "RAD-149",
+            "RAD-097"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -41,3 +41,17 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# social post artifacts (daily movers PNGs + post state)
+/social-out/
+
+# shorts pipeline: local whisper.cpp install + source footage / renders / staged clips
+/.whisper/
+/video review/
+/public/shorts-src/
+
+# Decklist control-panel store (local broadcast state, not source)
+decklist-saves.json
+
+# TES Tools platform: job scratch + local-mode file store
+/work/

@@ -16,8 +16,16 @@ export function loadEnvFile(file = ".env"): void {
     if (!m) continue;
     const key = m[1];
     let val = m[2].trim();
-    if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
-      val = val.slice(1, -1);
+    // Quoted value: take the quoted span, dropping any trailing inline
+    // comment (`KEY="v"  # note` → `v`). Unquoted: cut at ` #`. This matters:
+    // a kept comment once turned PRICE_PROVIDER_RIFTBOUND="tcgcsv" into a
+    // non-matching value and silently flipped a real-data game back to mock.
+    const quoted = val.match(/^"([^"]*)"|^'([^']*)'/);
+    if (quoted) {
+      val = quoted[1] ?? quoted[2] ?? "";
+    } else {
+      const hash = val.search(/\s#/);
+      if (hash >= 0) val = val.slice(0, hash).trim();
     }
     if (process.env[key] === undefined) process.env[key] = val;
   }

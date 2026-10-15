@@ -363,3 +363,28 @@ model NotificationLog {
 
   @@index([userId, sentAt])
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+// TES Tools platform (friends-facing job queue)
+// ─────────────────────────────────────────────────────────────────────────────
+
+/// A friend-facing tool job. Status machine: queued → running → done | error.
+/// AI steps (Claude Code headless) run inline inside the pipeline while the
+/// job is `running`; `progress` narrates the current step for the polling UI.
+model ToolJob {
+  id        String   @id @default(cuid())
+  type      String // "packaging" | "shorts" | "audit" | "movers_video" | "compile_walls"
+  status    String   @default("queued") // "queued" | "running" | "done" | "error"
+  payload   String   @default("{}") // JSON: type-specific input (store keys, transcript, focus, options)
+  aiResult  String? // JSON returned by the headless Claude step, zod-validated
+  outputs   String   @default("[]") // JSON: [{ key, label, bytes, contentType }]
+  progress  String? // human-readable current step ("transcribing…", "rendering clip 2/5")
+  error     String?
+  createdBy String // Cf-Access-Authenticated-User-Email, or "local" off-tunnel
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status, createdAt])
+  @@index([createdBy, createdAt])
+  @@index([type, createdAt])
+}

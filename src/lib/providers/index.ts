@@ -11,6 +11,7 @@ import { mockProvider } from "./mock";
 import { pokemonProvider } from "./pokemon";
 import { withRateLimit } from "./rateLimit";
 import { scryfallProvider } from "./scryfall";
+import { tcgcsvProvider } from "./tcgcsv";
 import type { PriceProvider, ProviderCardRef, ProviderQuote } from "./types";
 import { ygoprodeckProvider } from "./ygoprodeck";
 
@@ -27,8 +28,13 @@ const REAL: Partial<Record<GameSlug, PriceProvider>> = {
   pokemon: pokemonProvider,
   yugioh: ygoprodeckProvider,
   lorcana: lorcastProvider,
-  // riftbound: no reliable public API yet → mock only.
+  riftbound: tcgcsvProvider, // tcgcsv.com daily mirror of TCGplayer prices
 };
+
+// Games whose real provider must NEVER blend in mock quotes. tcgcsv returns
+// [] between daily refreshes by design (dedupe); a mock fallback would
+// silently pollute real price history with fabricated points.
+const NO_MOCK_FALLBACK = new Set<GameSlug>(["riftbound"]);
 
 // Conservative requests-per-second budgets for each real API. Scryfall
 // documents ~10 req/s; the others publish no hard limit, so stay well under
@@ -39,6 +45,7 @@ const PROVIDER_RATE_LIMITS: Partial<Record<GameSlug, number>> = {
   pokemon: 2, // pokemontcg.io
   yugioh: 5, // ygoprodeck
   lorcana: 5, // lorcast
+  riftbound: 5, // tcgcsv (category-wide cache → few real requests per hour)
 };
 const DEFAULT_RATE_LIMIT = 2;
 
@@ -74,10 +81,25 @@ export function providerModeFor(game: GameSlug): ProviderInfo {
   };
 }
 
+const mockWarned = new Set<GameSlug>();
+
 export function providerFor(game: GameSlug): PriceProvider {
   const info = providerModeFor(game);
-  if (info.isMock) return mockProvider;
-  return withMockFallback(withRateLimit(REAL[game]!, PROVIDER_RATE_LIMITS[game] ?? DEFAULT_RATE_LIMIT));
+  if (info.isMock) {
+    // Tripwire: a game pledged to real data must never QUIETLY take the mock
+    // path (misconfigured env once poisoned real riftbound history).
+    if (NO_MOCK_FALLBACK.has(game) && !mockWarned.has(game)) {
+      mockWarned.add(game);
+      // eslint-disable-next-line no-console
+      console.warn(
+        `[providers] ${game} is a real-data game but resolved to MOCK (${ENV_KEY[game]}="${info.mode}") — fake quotes will be generated!`
+      );
+    }
+    return mockProvider;
+  }
+  const limited = withRateLimit(REAL[game]!, PROVIDER_RATE_LIMITS[game] ?? DEFAULT_RATE_LIMIT);
+  if (NO_MOCK_FALLBACK.has(game)) return limited;
+  return withMockFallback(limited);
 }
 
 export { mockProvider };
