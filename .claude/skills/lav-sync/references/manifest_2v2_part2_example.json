@@ -1,0 +1,114 @@
+{
+ "ref": "<work dir>/B_overhead.wav   (ffmpeg -i '2v2 Gameplay - Overhead Cam (1).mp4' -vn -map 0:a:0 -c:a pcm_f32le -ar 48000)",
+ "table": "2v2 Gameplay Part 2: the 104.8 min ATEM session at TC 10:48:48;02, the '(1)' ISOs filed under '2v2 Gameplay - Crim Confessional/Video ISO Files'",
+ "tc": "10:48:48;02",
+ "fps": 59.94,
+ "date": "2026-09-23",
+ "title": "2v2 Gameplay Part 2 (main game, 105 min) - LAV SYNC",
+ "people": "Players Jimmy (LAV1), Crim (LAV2), Nack (LAV3), Cas (LAV4) on the four lav recorders, as the LAV ONLY folder names them. No host handheld this day: the ATEM's Mic 1 input is the live lav mix and is the program audio (identical to every ISO's audio track to 0.00 ms), Mic 2 is empty",
+ "cams": [
+  {
+   "name": "Overhead Cam (1)",
+   "path": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\2v2 Gameplay - Crim Confessional\\Video ISO Files\\2v2 Gameplay - Overhead Cam (1).mp4",
+   "probe": "F:\\RQ-LA\\2v2 Gameplay - Crim Confessional\\Video ISO Files\\2v2 Gameplay - Overhead Cam (1).mp4",
+   "enabled": true
+  },
+  {
+   "name": "Crim & Jimmy Cam (1)",
+   "path": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\2v2 Gameplay - Crim Confessional\\Video ISO Files\\2v2 Gameplay - Crim & Jimmy Cam (1).mp4",
+   "probe": "F:\\RQ-LA\\2v2 Gameplay - Crim Confessional\\Video ISO Files\\2v2 Gameplay - Crim & Jimmy Cam (1).mp4",
+   "enabled": false
+  },
+  {
+   "name": "Cas & Nack Cam (1)",
+   "path": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\2v2 Gameplay - Crim Confessional\\Video ISO Files\\2v2 Gameplay - Cas & Nack Cam (1).mp4",
+   "probe": "F:\\RQ-LA\\2v2 Gameplay - Crim Confessional\\Video ISO Files\\2v2 Gameplay - Cas & Nack Cam (1).mp4",
+   "enabled": false
+  },
+  {
+   "name": "Alt Cam (1)",
+   "path": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\2v2 Gameplay - Crim Confessional\\Video ISO Files\\2v2 Gameplay Alt Cam (1).mp4",
+   "probe": "F:\\RQ-LA\\2v2 Gameplay - Crim Confessional\\Video ISO Files\\2v2 Gameplay Alt Cam (1).mp4",
+   "enabled": false
+  }
+ ],
+ "host": null,
+ "dest": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\2v2 Gameplay LAV ONLY\\SYNCED LAVS\\Part 2 - main game 105 min (cam TC 10-48-48)",
+ "notes": [
+  "The recorders ran once each, 03:09-03:12 to 05:47-07:12 on their own clocks (recorder date 2026-09-24), one gapless run per lav, and cover all four ATEM sessions of the day. The continuous files (whole recorder run, recorder clock) are in the 'Continuous (recorder clock)' folder one level up; they are the same for every part.",
+  "The ATEM wrote four sessions back to back on 2026-09-23: Part 1 = TC 10:35:15;46, 13.1 min (folder '2v2 Gameplay (Crim, Jimmy, Nack, Cas)'); Part 2 = TC 10:48:48;02, 104.8 min, and Part 3 = TC 12:33:36;18, 7.6 min (both filed under '2v2 Gameplay - Crim Confessional/Video ISO Files' as the '(1)' and '(2)' ISOs); then Crim's confessional at TC 12:55:18;41, 10.3 min (the '(3) - Don't Use' ISOs, not synced here).",
+  "The lav recorder chunks themselves are not on Drive (the LAV1-JIMMY .. LAV4-CAS folders are empty); they live on F:\\RQ-LA and D:\\ORGANIZED on Sam's PC. Everything here was built from the F: copies.",
+  "Built 2026-10-17 by the lav-sync skill (.claude/skills/lav-sync in the flipdeck repo): survey.py / align.py / render_sync.py / automix.py / build_xml.py / verify_sync.py."
+ ],
+ "lavs": {
+  "Jimmy": {
+   "recorder": "LAV1",
+   "groups": [
+    [
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV1-JIMMY/20260924_0311_0059_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV1-JIMMY/20260924_0341_0060_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV1-JIMMY/20260924_0411_0061_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV1-JIMMY/20260924_0441_0062_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV1-JIMMY/20260924_0511_0063_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV1-JIMMY/20260924_0541_0064_32Float.wav"
+    ]
+   ],
+   "group_labels": [
+    "Jimmy"
+   ]
+  },
+  "Crim": {
+   "recorder": "LAV2",
+   "groups": [
+    [
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV2-CRIM/20260924_0310_0021_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV2-CRIM/20260924_0340_0022_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV2-CRIM/20260924_0410_0023_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV2-CRIM/20260924_0440_0024_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV2-CRIM/20260924_0510_0025_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV2-CRIM/20260924_0540_0026_32Float.wav"
+    ]
+   ],
+   "group_labels": [
+    "Crim"
+   ]
+  },
+  "Nack": {
+   "recorder": "LAV3",
+   "groups": [
+    [
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV3-NACK/20260924_0312_0025_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV3-NACK/20260924_0342_0026_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV3-NACK/20260924_0412_0027_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV3-NACK/20260924_0442_0028_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV3-NACK/20260924_0512_0029_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV3-NACK/20260924_0542_0030_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV3-NACK/20260924_0612_0031_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV3-NACK/20260924_0642_0032_32Float.wav"
+    ]
+   ],
+   "group_labels": [
+    "Nack"
+   ]
+  },
+  "Cas": {
+   "recorder": "LAV4",
+   "groups": [
+    [
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV4-CAS/20260924_0309_0018_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV4-CAS/20260924_0339_0019_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV4-CAS/20260924_0409_0020_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV4-CAS/20260924_0439_0021_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV4-CAS/20260924_0509_0022_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV4-CAS/20260924_0539_0023_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV4-CAS/20260924_0609_0024_32Float.wav",
+     "F:/RQ-LA/2v2 Gameplay LAV ONLY/LAVS/LAV4-CAS/20260924_0639_0025_32Float.wav"
+    ]
+   ],
+   "group_labels": [
+    "Cas"
+   ]
+  }
+ },
+ "_about": "Worked example: the main 2v2 game at RQ Los Angeles 2026-09-23, 105 min, four lavs on one recorder run each, no host handheld. The same lavs block served the Part 1 and Part 3 manifests with a different ref/tc/title/cams/dest. Chunk paths are the local F: copies; the Drive LAV folders were empty."
+}

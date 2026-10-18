@@ -1,0 +1,55 @@
+{
+ "ref": "C:\\Users\\sammo\\AppData\\Local\\Temp\\claude\\C--Users-sammo-source-repos-sammor327-flipdeck\\fb3cba59-09a9-4a50-b972-58202f0dab5a\\scratchpad\\work/g1_cam.wav",
+ "table": "Game 1 - Pastry table: Cas, Pastry, Nack, Prismat (Kangas hosting)",
+ "lavs": {
+  "Cas": {
+   "recorder": "LAV1",
+   "groups": [
+    [
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV1 - Cas Mic\uf028/Cas/20260923_0337_0015_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV1 - Cas Mic\uf028/Cas/20260923_0407_0016_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV1 - Cas Mic\uf028/Cas/20260923_0437_0017_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV1 - Cas Mic\uf028/Cas/20260923_0507_0018_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV1 - Cas Mic\uf028/Cas/20260923_0537_0019_32Float.wav"
+    ]
+   ]
+  },
+  "Pastry": {
+   "recorder": "LAV2",
+   "groups": [
+    [
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV2 - Pastry Mic/PastryTime/20260923_0421_0013_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV2 - Pastry Mic/PastryTime/20260923_0451_0014_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV2 - Pastry Mic/PastryTime/20260923_0521_0015_32Float.wav"
+    ],
+    [
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV2 - Pastry Mic/PastryTime/20260923_0534_0016_32Float.wav"
+    ]
+   ],
+   "group_labels": [
+    "Pastry",
+    "Pastry - after recorder restart at 05-34"
+   ]
+  },
+  "Nack": {
+   "recorder": "LAV3",
+   "groups": [
+    [
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV3 - Nack Mic/Nack Game 2/20260923_0421_0056_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV3 - Nack Mic/Nack Game 2/20260923_0451_0057_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV3 - Nack Mic/Nack Game 2/20260923_0521_0058_32Float.wav"
+    ]
+   ]
+  },
+  "Prismat": {
+   "recorder": "LAV4",
+   "groups": [
+    [
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV4 - Prismat Mic/Prismat 2/20260923_0421_0022_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV4 - Prismat Mic/Prismat 2/20260923_0451_0023_32Float.wav",
+     "G:/Shared drives/TES-CONTENT/Live Streams + Events/2026/2026-09 Riftbound RQ Los Angeles/Footage/C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)/C9 Game 2 Audio Sources (Cleaned)/LAV4 - Prismat Mic/Prismat 2/20260923_0521_0024_32Float.wav"
+    ]
+   ]
+  }
+ }
+}
