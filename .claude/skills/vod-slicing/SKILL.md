@@ -282,3 +282,6 @@ file, which is best fixed by re-transcribing just that window.
 `scripts/find_silence.py` places a cut in an actual pause: it decodes a window
 once to PCM and reports windowed RMS, so it does not suffer the per-window
 `-ss` seeking error that corrupted the first attempt at this.
+
+## Render QA (community MCP: video-vision)
+After a render, the `video-vision` MCP (local backend only, never switch it to a cloud backend: the footage is unreleased) can check the output: `video_info`, then `video_analyze` (scene changes, silence, freeze, loudness), then `video_detail` on suspect cuts. Use it for caption/crop/black-frame checks on the final file. It supplements, not replaces, the existing verification steps.

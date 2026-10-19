@@ -161,3 +161,6 @@ credentials); set the deck to unlisted before saving. Until the URL exists the D
 - **One data receipt max.** If the transcript has several price/data moments, recommend which ONE
   to feature and note the others in Notes (they're material for the shorts pipeline —
   `tes-short-creation` — not for this package).
+
+## Copy pass (community skill: humanizer)
+Before delivering any viewer-facing copy (titles, descriptions, captions, hooks, pinned comments), run the `humanizer` skill over it, then re-apply TES rules: no em dashes (colons, commas, periods instead), the TES voice, and every fact unchanged. Humanizer never changes card names, numbers, or claims.

@@ -235,3 +235,6 @@ so a crashed run still gets cleared.
   blanks.
 - `references/gotchas.md`: the render failures this pipeline has hit, from a
   full drive to a font timeout, with the fix for each.
+
+## Remotion reference (community skill: remotion-best-practices)
+Before changing or adding Remotion compositions, load `remotion-best-practices` for current API, timing, caption, and render guidance. Our pipeline rules in this skill and its references win on any conflict.

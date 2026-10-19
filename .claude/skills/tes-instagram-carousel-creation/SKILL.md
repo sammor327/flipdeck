@@ -248,3 +248,6 @@ hours old regardless.
 Shorts and VO scripts are `tes-short-creation`. Video titles, thumbnails and
 descriptions are `tes-video-packaging`. Instagram **captions** for these
 carousels are written per batch and live with the batch, not here.
+
+## Remotion reference (community skill: remotion-best-practices)
+Before changing or adding Remotion compositions, load `remotion-best-practices` for current API, timing, caption, and render guidance. Our pipeline rules in this skill and its references win on any conflict.

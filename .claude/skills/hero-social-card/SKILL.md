@@ -205,3 +205,6 @@ crashed run still gets cleared.
   from, the known gaps, the duplicate-id cases.
 - `references/gotchas.md`: the things that cost a render cycle this session,
   from heredocs that will not parse to crowns that stack.
+
+## Remotion reference (community skill: remotion-best-practices)
+Before changing or adding Remotion compositions, load `remotion-best-practices` for current API, timing, caption, and render guidance. Our pipeline rules in this skill and its references win on any conflict.

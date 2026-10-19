@@ -209,3 +209,6 @@ which is what makes a bulk rewrite something they'll actually apply.
 - `references/youtube-data.md` — scraping recipes, hard limits, catalog lookups
 - `references/chapters.md` — chapter derivation, timestamp traps
 - `references/audit-checks.md` — the failure taxonomy and how to detect each
+
+## Copy pass (community skill: humanizer)
+Before delivering any viewer-facing copy (titles, descriptions, captions, hooks, pinned comments), run the `humanizer` skill over it, then re-apply TES rules: no em dashes (colons, commas, periods instead), the TES voice, and every fact unchanged. Humanizer never changes card names, numbers, or claims.

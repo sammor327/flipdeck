@@ -353,3 +353,9 @@ count), the flags to check by ear, and what the first slice leaves for Sam:
 - final chapters, subtitles (`scripts/shorts/subtitles.ts`) and Piltover, which
   all follow Sam's final export.
 Then wrap up.
+
+## Copy pass (community skill: humanizer)
+Before delivering any viewer-facing copy (titles, descriptions, captions, hooks, pinned comments), run the `humanizer` skill over it, then re-apply TES rules: no em dashes (colons, commas, periods instead), the TES voice, and every fact unchanged. Humanizer never changes card names, numbers, or claims.
+
+## Render QA (community MCP: video-vision)
+After a render, the `video-vision` MCP (local backend only, never switch it to a cloud backend: the footage is unreleased) can check the output: `video_info`, then `video_analyze` (scene changes, silence, freeze, loudness), then `video_detail` on suspect cuts. Use it for caption/crop/black-frame checks on the final file. It supplements, not replaces, the existing verification steps.
