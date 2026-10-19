@@ -23,6 +23,7 @@
     "social:video": "tsx src/lib/social/run.ts --video --dry-run",
     "social:loop": "tsx src/lib/social/run.ts --loop",
     "video:studio": "remotion studio",
+    "remotion:cleanup": "node scripts/remotion-cleanup.js",
     "video:convergence": "remotion render ConvergenceExplainer out/convergence-2-format.mp4 --timeout=180000 --concurrency=4",
     "video:convergence:wide": "remotion render ConvergenceExplainerWide out/convergence-2-format-1920x1080.mp4 --timeout=180000 --concurrency=4",
     "video:dualqueue": "remotion render DualQueueExplainer out/dual-queue-2v2-format.mp4 --timeout=180000 --concurrency=4",
@@ -77,6 +78,7 @@
     "legendcard:video": "tsx scripts/players/legend.ts --video",
     "postinstall": "prisma generate",
     "riftbound:sync": "tsx src/lib/social/syncRiftbound.ts",
+    "sideways:prices": "tsx scripts/sideways/price-pack.ts",
     "social:compile": "tsx src/lib/social/compile.ts"
   },
   "prisma": {

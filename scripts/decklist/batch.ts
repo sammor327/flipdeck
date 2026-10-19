@@ -15,7 +15,7 @@
 // first typo in someone else's spreadsheet. The miss renders as a named dark
 // panel, and the report prints the closest catalog names so the sheet can be
 // fixed and re-run (already-rendered decks are cheap to redo).
-import { existsSync, mkdirSync, readFileSync } from "fs";
+import { existsSync, mkdirSync, readFileSync, rmSync } from "fs";
 import path from "path";
 import { loadCatalog, lookup } from "../../src/lib/decks/catalog";
 import { decksFromCsv } from "../../src/lib/decks/csv";
@@ -116,6 +116,9 @@ async function main() {
   const { renderStill, selectComposition } = await import("@remotion/renderer");
   console.log("bundling…");
   const serveUrl = await bundle({ entryPoint: ENTRY });
+  // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   mkdirSync(OUT_DIR, { recursive: true });
 
   const usedSlugs = new Map<string, number>();

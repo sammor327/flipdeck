@@ -7,15 +7,22 @@
 // Remotion is only ever imported dynamically — image-only code paths must not
 // pay for webpack.
 
-import { readdirSync, statSync } from "fs";
+import { readdirSync, rmSync, statSync } from "fs";
 import path from "path";
 
 const ENTRY = path.join(process.cwd(), "src", "remotion", "index.ts");
 
 const g = globalThis as typeof globalThis & {
   __flipdeckBundle?: { stamp: number; serveUrl: Promise<string> };
+  /** Built bundle folders still on disk, for the exit sweep. */
+  __flipdeckBundleDirs?: Set<string>;
   __flipdeckRenderQueue?: Promise<unknown>;
 };
+
+function removeBundle(dir: string): void {
+  rmSync(dir, { recursive: true, force: true });
+  g.__flipdeckBundleDirs?.delete(dir);
+}
 
 /** Newest mtime under the trees a bundle bakes in. */
 function newestMtime(dir: string): number {
@@ -58,9 +65,21 @@ export function bundleFresh(): Promise<string> {
   );
 
   if (!g.__flipdeckBundle || g.__flipdeckBundle.stamp < stamp) {
+    // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+    // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15. So the
+    // stale bundle goes as soon as it is replaced (every caller reaches here
+    // from inside enqueueRender, so no render is still reading it), and the
+    // live one on exit.
+    g.__flipdeckBundle?.serveUrl.then(removeBundle, () => undefined);
+    if (!g.__flipdeckBundleDirs) {
+      const dirs = (g.__flipdeckBundleDirs = new Set<string>());
+      process.on("exit", () => dirs.forEach((dir) => rmSync(dir, { recursive: true, force: true })));
+    }
     const serveUrl = (async () => {
       const { bundle } = await import("@remotion/bundler");
-      return bundle({ entryPoint: ENTRY });
+      const dir = await bundle({ entryPoint: ENTRY });
+      g.__flipdeckBundleDirs?.add(dir);
+      return dir;
     })().catch((err) => {
       g.__flipdeckBundle = undefined; // don't cache a failed bundle
       throw err;

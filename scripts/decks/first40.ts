@@ -140,6 +140,9 @@ async function render(pieces: First40Piece[], transparent: boolean, allSlides: b
 
   console.log("\nbundling…");
   const serveUrl = await bundle({ entryPoint: ENTRY });
+  // bundle() copies ALL of public/ (13 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
 
   // Alpha renders go to their own tree so a transparent run never clobbers the
   // ready-to-post opaque set, and either can be re-rendered on its own.

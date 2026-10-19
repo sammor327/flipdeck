@@ -2,7 +2,7 @@
 // last frame is a one-frame step from the first, not a jump.
 //
 //   npx tsx scripts/cube/check-loop.ts theme-grid
-import { mkdirSync } from "fs";
+import { mkdirSync, rmSync } from "fs";
 import path from "path";
 import { LOOP_FRAMES } from "../../src/remotion/cube/CubeLoop";
 
@@ -14,6 +14,9 @@ async function main() {
   const { renderStill, selectComposition } = await import("@remotion/renderer");
   mkdirSync(OUT, { recursive: true });
   const serveUrl = await bundle({ entryPoint: path.join(process.cwd(), "src", "remotion", "index.ts") });
+  // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   const inputProps = { id };
   const composition = await selectComposition({ serveUrl, id: `CubeLoop-${id}`, inputProps });
   console.log(`${id}: ${composition.durationInFrames} frames @ ${composition.fps}fps`);

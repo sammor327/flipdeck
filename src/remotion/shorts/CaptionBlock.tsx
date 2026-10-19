@@ -53,9 +53,10 @@ export const CaptionBlock: React.FC<{
   centerY: number;
   singleLine?: boolean;
   /** extra space between words (em). The active word scales up 8% from its centre, which on a long
-   *  word ("DREAMROOT") eats the whole space after it; 0.15 keeps a visible gap. 0 = the old spacing. */
+   *  word ("DREAMROOT", "INTERESTED") eats the whole space after it; 0.15 keeps a visible gap.
+   *  Defaults to 0.15 for single-line pages and 0 (the old spacing) for wrapping ones. */
   wordGapEm?: number;
-}> = ({ captions, tMs, centerY, singleLine = false, wordGapEm = 0 }) => {
+}> = ({ captions, tMs, centerY, singleLine = false, wordGapEm = singleLine ? 0.15 : 0 }) => {
   const { pages } = useMemo(
     () =>
       singleLine

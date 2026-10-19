@@ -7,7 +7,7 @@
 // Output follows the First 40 convention so the batch folders look the same:
 //   out/news-carousel/aug-2026/              01-cover.png … 10-outro.png
 //   out/news-carousel-transparent/aug-2026/  same slides, alpha
-import { mkdirSync, readdirSync, statSync, unlinkSync } from "fs";
+import { mkdirSync, readdirSync, rmSync, statSync, unlinkSync } from "fs";
 import path from "path";
 import { SLIDES, slideFilename, type SlideId } from "../../src/remotion/wpnews/carousel/slides";
 
@@ -55,6 +55,9 @@ async function main() {
 
   console.log("bundling…");
   const serveUrl = await bundle({ entryPoint: ENTRY });
+  // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   console.log(`${targets.length} slide(s) → ${path.relative(process.cwd(), outDir)}`);
 
   for (const slide of targets) {

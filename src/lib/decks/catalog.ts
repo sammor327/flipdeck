@@ -14,7 +14,7 @@
 // parsed rather than HTML.
 
 import { loadCards, type RegistryCard } from "./registry";
-import { CATALOG_SUPPLEMENT } from "./catalog-supplement";
+import { CATALOG_SUPPLEMENT, CATALOG_TEXT_FIXES, type CatalogTextFix } from "./catalog-supplement";
 
 const CATEGORY = 89;
 const BASE = `https://tcgcsv.com/tcgplayer/${CATEGORY}`;
@@ -234,7 +234,28 @@ export async function loadCatalog(): Promise<Map<string, CatalogCard>> {
       price,
     });
   }
+  applyTextFixes(out);
   return out;
+}
+
+/**
+ * Correct the rules text of cards both sources list wrongly (see
+ * CATALOG_TEXT_FIXES). Applies only while the merged text is still the known
+ * wrong string, so a corrected source simply wins.
+ */
+export function applyTextFixes(catalog: Map<string, CatalogCard>, fixes: CatalogTextFix[] = CATALOG_TEXT_FIXES): void {
+  for (const fix of fixes) {
+    const card = catalog.get(catalogKey(fix.name));
+    if (!card || card.cardId !== fix.cardId || card.text === fix.text) continue;
+    if (card.text === fix.wrong) {
+      card.text = fix.text;
+    } else {
+      console.warn(
+        `catalog: ${fix.name} (${fix.cardId}) text no longer matches the known-wrong string, ` +
+          `so the CATALOG_TEXT_FIXES entry was not applied. Source now reads: ${card.text ?? "(none)"}`
+      );
+    }
+  }
 }
 
 export function lookup(catalog: Map<string, CatalogCard>, name: string): CatalogCard | undefined {

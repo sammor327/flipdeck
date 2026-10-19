@@ -4,635 +4,630 @@ import type { First40Piece } from "../../lib/decks/first40-shape";
 
 export const F40_PIECES: First40Piece[] = [
   {
-    "slug": "f40-mordekaiser",
+    "slug": "f40-ksante",
     "cover": {
-      "file": "Mordekaiser.png",
-      "height": "138%",
-      "left": "-30%",
-      "top": "-15%"
+      "file": "KSante.png",
+      "height": "248%",
+      "left": "-135%",
+      "top": "-13%"
     },
     "identity": {
-      "archetype": "Midrange",
-      "difficulty": "Medium",
+      "archetype": "Shield tempo",
+      "difficulty": "Tricky",
       "short": [
-        "Power costs paid from the trash",
-        "Big units from turn three",
-        "Removal on almost every body"
-      ],
-      "speed": "Steady"
+        "Big defense that attacks too",
+        "Pulls enemies into a tank wall",
+        "Champion that swings for ten"
+      ]
     },
-    "name": "Mordekaiser",
-    "epithet": "Iron Revenant",
+    "name": "K'Sante",
+    "epithet": "Pride of Nazumah",
     "legend": {
-      "card": "Mordekaiser, Iron Revenant",
+      "card": "K'Sante, Pride of Nazumah",
       "qty": 1,
-      "cardId": "RAD-143",
+      "cardId": "RAD-147",
       "type": "Legend",
       "energy": null,
       "power": null,
       "might": null,
       "domains": [
-        "Fury",
-        "Order"
+        "Calm",
+        "Body"
       ],
-      "text": "[Reaction] Banish a unit or gear from your trash, Exhaust: [Add] Rune. Spend this Power only to play units or gear. (Abilities that add resources can't be reacted to.)",
-      "art": "RAD-143.webp",
-      "each": null
+      "text": "1, Exhaust: Give a friendly unit \"I have [Assault] equal to my [Shield]\" this turn. (+1 Might for each instance of Assault while it's an attacker.)",
+      "art": "RAD-147.webp",
+      "each": 5
     },
     "champion": {
-      "card": "Mordekaiser, Dominating",
+      "card": "K'Sante, Dauntless",
       "qty": 1,
-      "cardId": "RAD-137",
+      "cardId": "RAD-045",
       "type": "Champion Unit",
-      "energy": 9,
-      "power": 2,
-      "might": 8,
+      "energy": 4,
+      "power": 1,
+      "might": 4,
       "domains": [
-        "Order"
+        "Calm"
       ],
-      "text": "When you play me or when I attack, you may discard 1 to kill a unit or gear.",
-      "art": "RAD-137.webp",
-      "each": null
+      "text": "[Shield] (+1 Might while I'm a defender.) When I attack or defend, double the [Shield] of a unit you control here this turn.",
+      "art": "RAD-045.webp",
+      "each": 10
     },
     "domains": [
-      "Fury",
-      "Order"
+      "Calm",
+      "Body"
     ],
-    "hook": "The Master of Metal has arrived in Radiance as the new king of midrange.",
+    "hook": "Is the best offense a good defense, or the other way around? K'Sante tries to do both.",
     "hookNeedsApproval": false,
     "strengths": [
       {
-        "title": "The power costs are free",
-        "body": "Banish a unit or gear from your trash and the Legend pays a power cost, for units and gear only. Ferrous Forerunner is six energy for six might and two Mechs when it dies, and without the power cost it is broken. Scale to the end game bombs while keeping runes up for interaction."
+        "title": "Defense that turns into offense",
+        "body": "The Legend pays one and exhausts to give a friendly unit Assault equal to its Shield. Defensive cards like Block, which gives Shield 3 and Tank, are above rate already, and now that Shield retakes battlefields on offense too, something Master Yi, the earlier Calm and Body Legend, always struggled with. The extra energy is the cost, but a deck that draws few cards often has energy to spare."
       },
       {
-        "title": "Removal on the bodies, not just the spells",
-        "body": "Fury and Order have strong kill effects, and here they ride on units: Harnessed Dragon kills on play, Mordekaiser, Dominating kills a unit or gear when he is played and again every time he attacks. The deck deals with threat after threat over a game."
+        "title": "Checkmate board states",
+        "body": "Plenty of strong defensive options, and plenty of cards that pull enemy units to your boards. When you defend with that much might, pulling units in and clearing them away is very hard for the opponent to play around, and it sets up attacks that are hard to answer. Calm's counterspells stop the spells that would break it up."
       },
       {
-        "title": "Just a lot of might",
-        "body": "He floods the board with might, and Realm of Death turns that might into removal: minus two on theirs, plus two on yours, and they fight. The strengths compound: more might, more power efficiency, more removal."
+        "title": "A champion that snowballs",
+        "body": "K'Sante, Dauntless doubles the Shield of a unit at his battlefield when he attacks or defends, so even a little extra Shield snowballs. Give him a Nazuman Ntofo and his Shield goes from one to three, doubled to six: he defends at ten might, and with the Legend he attacks at ten too."
       }
     ],
     "weaknesses": [
       {
-        "title": "Dies to Star-Crossed",
-        "body": "Big midrange units are weak to bounce and to direct removal of the one thing you spent the turn on. Deathgrip and Sacrifice exist to make their spell fizzle, but the vulnerability never fully goes away."
+        "title": "Damage based removal",
+        "body": "Units with high Shield tend to have low base might, and Shield does nothing against damage based removal, so spells like Falling Star take them out easily."
       },
       {
-        "title": "Fury and Order do not draw",
-        "body": "No easy cantrips like blue or green. Kai'Sa, Survivor draws on conquer, Sacrifice draws two off a Mighty unit, Rift Herald digs on the move, and a long game can still run dry."
+        "title": "One big attacker",
+        "body": "The Legend pumps one unit at a time, so K'Sante wants to attack with a single big unit rather than a wide board. That leaves him very exposed to single target answers: Star-Crossed, Rebuke, kill spells and stuns."
       },
       {
-        "title": "Low agency",
-        "body": "A big unit every turn means tapping out, or holding up a single point of interaction. You present threats and ask them to answer; the high agency decks with lots of draw and tools get to find those answers."
+        "title": "Card draw",
+        "body": "The classic weakness of Calm and Body: drawing cards is something you have to find a way to supplement."
       }
     ],
     "battlefields": [
       {
-        "card": "Ruined Monastery",
+        "card": "Amateur Recital",
         "qty": 1,
-        "cardId": "RAD-166",
-        "type": "Battlefield",
-        "energy": null,
-        "power": null,
-        "might": null,
-        "domains": [
-          "None"
-        ],
-        "text": "When you conquer here, you may discard 1 and channel 1 rune exhausted.",
-        "art": "RAD-166.webp",
-        "each": null,
-        "role": "Blind Battlefield",
-        "note": "When you conquer here, discard one and channel a rune exhausted. Not many decks want to pay that. This one does: a two drop conquers, the discard fills the trash, and the extra rune puts an eight drop on the table on turn three. Your opponent gets little from it.",
-        "landscape": false
-      },
-      {
-        "card": "Forgotten Monument",
-        "qty": 1,
-        "cardId": "SFD-209",
+        "cardId": "UNL-207",
         "type": "Battlefield",
         "energy": null,
         "power": null,
         "might": null,
         "domains": [],
-        "text": "Players can't score here until their third turn.",
-        "art": "SFD-209.webp",
-        "each": 0.13,
-        "role": "Going First",
-        "note": "Nobody scores here until their third turn. Get onto their battlefield first, sometimes stack it for a turn two hold they cannot score through, and let the game run long: the late game is where the big units take over.",
+        "text": "When you hold here, you may move a unit at a battlefield to its base.",
+        "art": "UNL-207.webp",
+        "each": 0.1,
+        "role": "Blind Battlefield",
+        "note": "When you hold here, you may move a unit at a battlefield to its base. The big Shield units protect themselves while they hold, then come home and attack the next turn with the Legend's ability, and every move home is one more trigger for the deck's on-move effects.",
         "landscape": false
       },
       {
-        "card": "Cosmic Vista",
+        "card": "Grove of the God-Willow",
         "qty": 1,
-        "cardId": "RAD-160",
+        "cardId": "OGN-280",
+        "type": "Battlefield",
+        "energy": 0,
+        "power": 0,
+        "might": 0,
+        "domains": [],
+        "text": "When you hold here, draw 1.",
+        "art": "OGN-280.webp",
+        "each": 0.21,
+        "role": "Going First",
+        "note": "When you hold here, draw 1. Card draw is the usual problem for Calm and Body, and going first this deck wants to move in early and confirm holds, so a card for every hold makes a ton of sense.",
+        "landscape": false
+      },
+      {
+        "card": "Kinkou Temple",
+        "qty": 1,
+        "cardId": "VEN-159",
         "type": "Battlefield",
         "energy": null,
         "power": null,
         "might": null,
-        "domains": [
-          "None"
-        ],
-        "text": "When you hold here, if your Rune Deck is empty, you score 1 point.",
-        "art": "RAD-160.webp",
-        "each": 9.99,
+        "domains": [],
+        "text": "Units here with [TANK] have +1 Might.",
+        "art": "VEN-159.webp",
+        "each": 0.07,
         "role": "Going Second",
-        "note": "Hold here with an empty rune deck and score a point. Early testing had this deck sitting on twelve runes far more often than expected, because the Legend is so efficient with power, so the spare runes become points in the mid to late game. Still on trial.",
+        "note": "Units here with Tank have plus one might. With eight Tank units and a spell that hands out more, the bonus lands nearly every game, and basically no other deck gets any use out of it. A decent starting point among several ideas for going second.",
         "landscape": false
       }
     ],
     "core": [
       {
-        "title": "The power is on the house",
-        "body": "Every one of these has a power cost, and the Legend pays it from the trash. Ferrous Forerunner leaves two three might Mechs behind. Harnessed Dragon kills a unit on play. Rift Herald draws a unit when it moves and plays one from hand for free when it dies. Mordekaiser, Dominating discards one to kill a unit or gear on play, then again every attack, and nine energy is easier to reach than it looks.",
+        "title": "Shield, turned into Assault",
+        "body": "The Legend pays one and exhausts to give a friendly unit Assault equal to its Shield. Nazuman Ntofo is nearly K'Sante's signature gear: Shield 2, equipped for an energy instead of a power. On K'Sante, Dauntless, who doubles a unit's Shield when he attacks or defends, that is ten might either way. Ntofo Strikes adds Shield 2 at action speed, then deals damage equal to its Shield to an enemy unit.",
         "cards": [
           {
-            "card": "Ferrous Forerunner",
-            "qty": 3,
-            "cardId": "SFD-021",
-            "type": "Unit",
-            "energy": 6,
-            "power": 1,
-            "might": 6,
-            "domains": [
-              "Fury"
-            ],
-            "text": "[DEATHKNELL]: Play two 3 Might Mech unit tokens to your base. (When I die, get the effect.)",
-            "art": "SFD-021.webp",
-            "each": 2.44
-          },
-          {
-            "card": "Harnessed Dragon",
-            "qty": 2,
-            "cardId": "OGN-234",
-            "type": "Unit",
-            "energy": 8,
-            "power": 2,
-            "might": 6,
-            "domains": [
-              "Order"
-            ],
-            "text": "When you play me, kill an enemy unit.",
-            "art": "OGN-234.webp",
-            "each": 2.59
-          },
-          {
-            "card": "Rift Herald",
-            "qty": 3,
-            "cardId": "UNL-179",
-            "type": "Unit",
-            "energy": 8,
-            "power": 1,
-            "might": 7,
-            "domains": [
-              "Order"
-            ],
-            "text": "When I move to a battlefield, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest. DEATHKNELL Play a unit from your hand to your base , ignoring its Energy cost. (When I die, get the effect. You must still pay its Power cost.)",
-            "art": "UNL-179.webp",
-            "each": 8.28
-          },
-          {
-            "card": "Mordekaiser, Dominating",
+            "card": "K'Sante, Dauntless",
             "qty": 1,
-            "cardId": "RAD-137",
+            "cardId": "RAD-045",
             "type": "Champion Unit",
-            "energy": 9,
-            "power": 2,
-            "might": 8,
+            "energy": 4,
+            "power": 1,
+            "might": 4,
             "domains": [
-              "Order"
+              "Calm"
             ],
-            "text": "When you play me or when I attack, you may discard 1 to kill a unit or gear.",
-            "art": "RAD-137.webp",
-            "each": null
-          }
-        ]
-      },
-      {
-        "title": "Realm of Death and the fizzle",
-        "body": "Two energy and a power: an enemy unit gets minus two, a friendly unit gets plus two, and they deal damage equal to their Mights to each other. Defiant Dance and Rampage had a baby, and with big units on your side it kills almost anything. Deathgrip and Sacrifice answer their answer: respond to a bounce or a kill spell by killing your own big unit, get its Deathknell, draw cards, and their spell fizzles.",
-        "cards": [
+            "text": "[Shield] (+1 Might while I'm a defender.) When I attack or defend, double the [Shield] of a unit you control here this turn.",
+            "art": "RAD-045.webp",
+            "each": 10
+          },
           {
-            "card": "Realm of Death",
+            "card": "Nazuman Ntofo",
             "qty": 3,
-            "cardId": "RAD-144",
+            "cardId": "RAD-071",
+            "type": "Gear",
+            "energy": 1,
+            "power": null,
+            "might": null,
+            "domains": [
+              "Body"
+            ],
+            "text": "[Equip 1] (1: Attach this to a unit you control.) [Shield 2] (+2 Might while I'm a defender.)",
+            "art": "RAD-071.webp",
+            "each": 2
+          },
+          {
+            "card": "Ntofo Strikes",
+            "qty": 3,
+            "cardId": "RAD-148",
             "type": "Signature Spell",
             "energy": 2,
             "power": 1,
             "might": null,
             "domains": [
-              "Fury",
-              "Order"
+              "Calm",
+              "Body"
             ],
-            "text": "Give an enemy unit -2 Might this turn and a friendly unit +2 Might this turn. They deal damage equal to their Mights to each other.",
-            "art": "RAD-144.webp",
-            "each": null
-          },
+            "text": "[Action] (Play on your turn or in showdowns.) Give a friendly unit [Shield 2] this turn, then deal damage equal to its [Shield] to an enemy unit. (A unit with Shield has +1 Might for each instance of Shield while it's a defender.)",
+            "art": "RAD-148.webp",
+            "each": 10
+          }
+        ]
+      },
+      {
+        "title": "Pull them into the wall",
+        "body": "Tank steers the damage: Mutated Mouser, Armored Tusker and Blitzcrank, Impassive all carry it. Irresistible Faefolk pulls an enemy unit along when it moves to a battlefield, and Blitzcrank pulls one in when played to a battlefield, then returns to hand when he holds. Armored Tusker deals damage equal to its Shield whenever it moves, even home: three on its own, five with a Nazuman Ntofo.",
+        "cards": [
           {
-            "card": "Deathgrip",
+            "card": "Mutated Mouser",
             "qty": 3,
-            "cardId": "SFD-163",
-            "type": "Spell",
+            "cardId": "UNL-036",
+            "type": "Unit",
             "energy": 2,
-            "power": null,
-            "might": null,
+            "power": 0,
+            "might": 1,
             "domains": [
-              "Order"
+              "Calm"
             ],
-            "text": "[REACTION] (Play any time, even before spells and abilities resolve) Kill a friendly unit to give +Might equal to its Might to another friendly unit this turn. Draw 1.",
-            "art": "SFD-163.webp",
-            "each": 0.54
+            "text": "[SHIELD 2] (+2 Might while I'm a defender.) [TANK] (I must be assigned combat damage first.)",
+            "art": "UNL-036.webp",
+            "each": 0.09
           },
           {
-            "card": "Sacrifice",
+            "card": "Irresistible Faefolk",
             "qty": 3,
-            "cardId": "UNL-173",
-            "type": "Spell",
-            "energy": 1,
+            "cardId": "UNL-112",
+            "type": "Unit",
+            "energy": 2,
             "power": 0,
-            "might": 0,
+            "might": 1,
             "domains": [
-              "Order"
+              "Body"
             ],
-            "text": "[REACTION] (Play any time, even before spells and abilities resolve.) As an additional cost to play this, kill a friendly [MIGHTY] unit. (A unit is Mighty while it has 5+ Might.) Draw 2 and channel 1 rune exhausted.",
-            "art": "UNL-173.webp",
-            "each": 2.61
+            "text": "When I move to a battlefield, you may move an enemy unit to that battlefield.",
+            "art": "UNL-112.webp",
+            "each": 5.01
+          },
+          {
+            "card": "Blitzcrank, Impassive",
+            "qty": 1,
+            "cardId": "OGN-067",
+            "type": "Champion Unit",
+            "energy": 5,
+            "power": 1,
+            "might": 5,
+            "domains": [
+              "Calm"
+            ],
+            "text": "TANK (I must be assigned combat damage first.) When you play me to a battlefield, you may move an enemy unit to here. When I hold, return me to my owner's hand.",
+            "art": "OGN-067.webp",
+            "each": 2.09
+          },
+          {
+            "card": "Armored Tusker",
+            "qty": 2,
+            "cardId": "RAD-078",
+            "type": "Unit",
+            "energy": 6,
+            "power": 1,
+            "might": 4,
+            "domains": [
+              "Body"
+            ],
+            "text": "[Shield 3] (+3 Might while I'm a defender.) [Tank] (I must be assigned combat damage first.) When I move, you may deal damage equal to my [Shield] to a unit at a battlefield.",
+            "art": "RAD-078.jpg",
+            "each": 3
           }
         ]
       }
     ],
     "deck": [
       {
-        "title": "Two drops that want to die",
-        "body": "Soaring Scout channels a rune when it dies, Carrion Dredger leaves a Bird behind, Gem Jammer gives a unit Ganking and is the one two drop you are happy to draw late. Escaped Grayback kills one of your own for plus two, so the early bodies reach the trash on schedule and the Legend is live on turn three.",
+        "title": "More Shield, more Tank",
+        "body": "Towering Combatant is another Shield 2 Tank body. Block is hidden, gives Shield 3 and Tank at action speed, and decides where their damage goes, or turns into Assault on offense. Charm is the cheap spell that moves an enemy unit into the wall. Nidalee, Cat Form is the card draw answer: ambush her into a fight behind the tanks, which take the damage first, and she wins the combat and draws.",
         "cards": [
           {
-            "card": "Soaring Scout",
-            "qty": 3,
-            "cardId": "OGN-216",
-            "type": "Unit",
-            "energy": 2,
-            "power": 0,
-            "might": 1,
-            "domains": [
-              "Order"
-            ],
-            "text": "DEATHKNELL - Channel 1 rune exhausted. (When I die, get the effect.)",
-            "art": "OGN-216.webp",
-            "each": 0.14
-          },
-          {
-            "card": "Carrion Dredger",
-            "qty": 3,
-            "cardId": "UNL-153",
-            "type": "Unit",
-            "energy": 2,
-            "power": 0,
-            "might": 1,
-            "domains": [
-              "Order"
-            ],
-            "text": "[DEATHKNELL] Play a 1 Might Bird unit token with [DEFLECT] to your base. (When I die, get the effect. Opponents must pay 1 Rune to choose a [DEFLECT] unit with a spell or ability.)",
-            "art": "UNL-153.webp",
-            "each": 0.11
-          },
-          {
-            "card": "Gem Jammer",
+            "card": "Towering Combatant",
             "qty": 2,
-            "cardId": "SFD-007",
+            "cardId": "UNL-099",
             "type": "Unit",
-            "energy": 2,
-            "power": 0,
-            "might": 2,
-            "domains": [
-              "Fury"
-            ],
-            "text": "When you play me, give a unit [GANKING] this turn. (It can move from battlefield to battlefield)",
-            "art": "SFD-007.webp",
-            "each": 0.09
-          },
-          {
-            "card": "Escaped Grayback",
-            "qty": 3,
-            "cardId": "VEN-124",
-            "type": "Unit",
-            "energy": 3,
-            "power": null,
-            "might": 3,
-            "domains": [
-              "Order"
-            ],
-            "text": "[EMPOWER]: Kill a friendly unit (Pay the cost: Empower me. Use only if not Empowered.) [EMPOWERED] I have +2 Might.",
-            "art": "VEN-124.webp",
-            "each": 0.12
-          }
-        ]
-      },
-      {
-        "title": "The rest of the top end",
-        "body": "Darius and Kai'Sa accelerate, and the Legend can pay the accelerate cost too. Kai'Sa draws on conquer, in colours that do not draw. Vi, Peacekeeper ambushes in and stuns on attack. Dunebreaker is seven energy for seven might, enters ready when your hand is nearly empty, which in red yellow it often is, and draws two on hold.",
-        "cards": [
-          {
-            "card": "Darius, Trifarian",
-            "qty": 2,
-            "cardId": "OGN-027",
-            "type": "Champion Unit",
-            "energy": 5,
-            "power": 1,
-            "might": 5,
-            "domains": [
-              "Fury"
-            ],
-            "text": "When you play your second card in a turn, give me +2 Might this turn and ready me.",
-            "art": "OGN-027.webp",
-            "each": 1.54
-          },
-          {
-            "card": "Kai'Sa, Survivor",
-            "qty": 3,
-            "cardId": "OGN-039",
-            "type": "Champion Unit",
             "energy": 4,
             "power": 0,
+            "might": 3,
+            "domains": [
+              "Body"
+            ],
+            "text": "[SHIELD 2] (+2 Might while I'm a defender.) [TANK] (I must be assigned combat damage first.)",
+            "art": "UNL-099.webp",
+            "each": 0.06
+          },
+          {
+            "card": "Block",
+            "qty": 3,
+            "cardId": "OGN-057",
+            "type": "Spell",
+            "energy": 2,
+            "power": 0,
+            "might": 0,
+            "domains": [
+              "Calm"
+            ],
+            "text": "HIDDEN (Hide now for 1 Rune to react with later for 0.) ACTION (Play on your turn or in showdowns.) Give a unit SHIELD 3 and TANK this turn. (+3 Might while it's a defender. It must be assigned combat damage first.)",
+            "art": "OGN-057.webp",
+            "each": 0.25
+          },
+          {
+            "card": "Charm",
+            "qty": 2,
+            "cardId": "OGN-043",
+            "type": "Spell",
+            "energy": 1,
+            "power": 1,
+            "might": 0,
+            "domains": [
+              "Calm"
+            ],
+            "text": "Move an enemy unit.",
+            "art": "OGN-043.webp",
+            "each": 0.38
+          },
+          {
+            "card": "Nidalee, Cat Form",
+            "qty": 2,
+            "cardId": "UNL-114",
+            "type": "Champion Unit",
+            "energy": 3,
+            "power": 1,
             "might": 4,
             "domains": [
-              "Fury"
+              "Body"
             ],
-            "text": "ACCELERATE (You may pay 1 and 1 Fury as an additional cost to have me enter ready.) When I conquer, draw 1.",
-            "art": "OGN-039.webp",
-            "each": 65.5
-          },
-          {
-            "card": "Vi, Peacekeeper",
-            "qty": 1,
-            "cardId": "UNL-176",
-            "type": "Champion Unit",
-            "energy": 5,
-            "power": 1,
-            "might": 5,
-            "domains": [
-              "Order"
-            ],
-            "text": "[AMBUSH] (You may play me as a [REACTION] to a battlefield where you have units.) When I attack, [STUN] an enemy unit here. (It doesn't deal combat damage this turn.)",
-            "art": "UNL-176.webp",
-            "each": 3.59
-          },
-          {
-            "card": "Dunebreaker",
-            "qty": 1,
-            "cardId": "SFD-027",
-            "type": "Unit",
-            "energy": 7,
-            "power": 1,
-            "might": 7,
-            "domains": [
-              "Fury"
-            ],
-            "text": "If you have two or fewer cards in your hand, I enter ready. When I hold, draw 2.",
-            "art": "SFD-027.webp",
-            "each": 1.25
+            "text": "[AMBUSH] (You may play me as a [REACTION] to a battlefield where you have units.) When I win a combat, draw 1. (I win if I remain after combat.)",
+            "art": "UNL-114.webp",
+            "each": 1.81
           }
         ]
       },
       {
-        "title": "The one ofs",
-        "body": "Shady Spectacles copies Ferrous Forerunner, and with this many runes the repeated equip is finally affordable. Undying Legion comes back from the trash for three and a Fury: discard fodder for Dominating, a body for the Spectacles. Dockside Lock-Up banishes the unit holding your battlefield, and banish gets around the usual protection. Lost to the Sands deals four or kills a gear.",
+        "title": "Pivots and card flow",
+        "body": "Stoic Ferryman is an above rate four drop that defends at five and attacks for five with the Legend. Played to a battlefield, it sends a big unit there home to conquer the other side, or resets Irresistible Faefolk to pull again. First Mate readies another unit, so even after they hold or clear your board, play a unit and push it straight in. Scuttle Crab and Discipline each draw a card, which this deck always wants.",
         "cards": [
           {
-            "card": "Shady Spectacles",
+            "card": "Stoic Ferryman",
+            "qty": 2,
+            "cardId": "RAD-031",
+            "type": "Unit",
+            "energy": 4,
+            "power": null,
+            "might": 2,
+            "domains": [
+              "Calm"
+            ],
+            "text": "[Shield 3] (+3 Might while I'm a defender.) When you play me to a battlefield, you may move another unit you control here to your base.",
+            "art": "RAD-031.jpg",
+            "each": 2
+          },
+          {
+            "card": "First Mate",
+            "qty": 2,
+            "cardId": "OGN-132",
+            "type": "Unit",
+            "energy": 3,
+            "power": 0,
+            "might": 3,
+            "domains": [
+              "Body"
+            ],
+            "text": "When you play me, ready another unit.",
+            "art": "OGN-132.webp",
+            "each": 0.24
+          },
+          {
+            "card": "Scuttle Crab",
+            "qty": 2,
+            "cardId": "UNL-053",
+            "type": "Unit",
+            "energy": 2,
+            "power": null,
+            "might": 0,
+            "domains": [
+              "Calm"
+            ],
+            "text": "(units with 0 Might can conquer and hold.) When you play me, draw 1. [DEATHKNELL] Choose an opponent. They reveal their hand. You can look at their facedown cards this turn. Gain 1 XP. (When I die, get the effects.)",
+            "art": "UNL-053.webp",
+            "each": 3.38
+          },
+          {
+            "card": "Discipline",
+            "qty": 3,
+            "cardId": "OGN-058",
+            "type": "Spell",
+            "energy": 2,
+            "power": 0,
+            "might": 0,
+            "domains": [
+              "Calm"
+            ],
+            "text": "REACTION (Play any time, even before spells and abilities resolve.) Give a unit +2 Might this turn. Draw 1.",
+            "art": "OGN-058.webp",
+            "each": 0.88
+          }
+        ]
+      },
+      {
+        "title": "A counter and the one ofs",
+        "body": "Defy is the Calm counterspell that protects the setup. One Back Off adds hidden diversity next to Block: stun a unit, and draw when played from hand. One Onslaught for plus six to break larger boards, and its Flow makes it two cards in one. One Punch First: incredibly strong, but its two Body power fights a deck that needs five or six Calm runes to land K'Sante, Dauntless on turn two.",
+        "cards": [
+          {
+            "card": "Defy",
+            "qty": 3,
+            "cardId": "OGN-045",
+            "type": "Spell",
+            "energy": 1,
+            "power": 1,
+            "might": 0,
+            "domains": [
+              "Calm"
+            ],
+            "text": "REACTION (Play any time, even before spells and abilities resolve.) Counter a spell that costs no more than 4 and no more than 1 Power.",
+            "art": "OGN-045.webp",
+            "each": 1.8
+          },
+          {
+            "card": "Back Off",
             "qty": 1,
-            "cardId": "VEN-137",
-            "type": "Gear",
+            "cardId": "UNL-042",
+            "type": "Spell",
+            "energy": 3,
+            "power": null,
+            "might": null,
+            "domains": [
+              "Calm"
+            ],
+            "text": "HIDDEN (Hide now for 1 Rune to react with later 0.) ACTION (Play on your turn or in showdowns.) STUN a unit. (It doesn't deal combat damage this turn.) If you played this from your hand, draw 1.",
+            "art": "UNL-042.webp",
+            "each": 0.24
+          },
+          {
+            "card": "Onslaught",
+            "qty": 1,
+            "cardId": "VEN-081",
+            "type": "Spell",
             "energy": 4,
             "power": null,
             "might": null,
             "domains": [
-              "Order"
+              "Body"
             ],
-            "text": "[EQUIP 1 and 1 Order] (1 and 1 Order: Attach this to a unit you control.) As this is attached to a unit, choose another friendly unit. The equipped unit becomes a copy of that unit for as long as this is attached to it. (I am a copy of the chosen unit.) +0 Might",
-            "art": "VEN-137.webp",
-            "each": 0.95
+            "text": "Give a unit +6 Might this turn. [FLOW 4] (You may play this from your trash for its Flow cost. Then banish it.)",
+            "art": "VEN-081.webp",
+            "each": 0.12
           },
           {
-            "card": "Undying Legion",
+            "card": "Punch First",
             "qty": 1,
-            "cardId": "UNL-025",
-            "type": "Unit",
-            "energy": 3,
-            "power": 0,
-            "might": 3,
-            "domains": [
-              "Fury"
-            ],
-            "text": "[LEGION] You may play me from your trash for 3 and 1 Fury. (Get the effect if you've played another card this turn.)",
-            "art": "UNL-025.webp",
-            "each": 0.16
-          },
-          {
-            "card": "Dockside Lock-Up",
-            "qty": 1,
-            "cardId": "RAD-136",
-            "type": "Gear",
-            "energy": 6,
+            "cardId": "SFD-097",
+            "type": "Spell",
+            "energy": 1,
             "power": 2,
             "might": 0,
             "domains": [
-              "Order"
+              "Body"
             ],
-            "text": "[DEPLOY] (Play this only to a battlefield. When an opponent holds here, kill this.) When you play this, banish a unit here. When you hold here, kill this to play the banished card, ignoring its cost. (Tokens aren't cards.)",
-            "art": "RAD-136.webp",
-            "each": 49.99
-          },
-          {
-            "card": "Lost to the Sands",
-            "qty": 1,
-            "cardId": "RAD-013",
-            "type": "Spell",
-            "energy": 3,
-            "power": 1,
-            "might": null,
-            "domains": [
-              "Fury"
-            ],
-            "text": "[Action] (Play on your turn or in showdowns.) Choose one, • Deal 4 to a unit at a battlefield. • Kill a gear.",
-            "art": "RAD-013.webp",
-            "each": null
+            "text": "[ACTION] (Play on your turn or in showdowns.) Give a unit +5 Might this turn.",
+            "art": "SFD-097.webp",
+            "each": 0.22
           }
         ]
       }
     ],
     "maybeboard": [
       {
-        "card": "Baited Hook",
+        "card": "Astral Heron",
         "qty": 0,
-        "cardId": "OGN-242",
-        "type": "Gear",
-        "energy": 3,
-        "power": 0,
-        "might": 0,
-        "domains": [
-          "Order"
-        ],
-        "text": "1 order exhaust: Kill a friendly unit. Look at the top 5 cards of your Main Deck. You may play a unit from among them that has Might up to 1 more than the killed unit, ignoring its cost. Then recycle the rest.",
-        "art": "OGN-242.webp",
-        "each": 52.27,
-        "note": "The hook deck is a real Mordekaiser build. Hook units are strong for their cost because of their power costs, and Baited Hook cheats the power cost entirely. Miss the Hook and the Legend still plays them efficiently."
-      },
-      {
-        "card": "Spectral Matron",
-        "qty": 0,
-        "cardId": "OGN-226",
+        "cardId": "VEN-044",
         "type": "Unit",
-        "energy": 4,
-        "power": 2,
-        "might": 4,
-        "domains": [
-          "Order"
-        ],
-        "text": "When you play me, you may play a unit costing no more than 3 and no more than rune from your trash, ignoring its cost.",
-        "art": "OGN-226.webp",
-        "each": 0.24,
-        "note": "Brings back a three cost from the trash, ignoring its power cost. The Legend pays her own power cost too, so four energy and one power for Matron plus a free unit is pretty damn efficient. Vanguard Captain belongs in the same package."
-      },
-      {
-        "card": "Trifarian Captain",
-        "qty": 0,
-        "cardId": "RAD-129",
-        "type": "Unit",
-        "energy": 2,
-        "power": null,
-        "might": 1,
-        "domains": [
-          "Order"
-        ],
-        "text": "When you play me, look at the top 4 cards of your Main Deck. You may reveal from among them a unit or gear with Energy cost no more than 3 and with Power cost no more than Rune and draw it. Recycle the rest.",
-        "art": "RAD-129.webp",
-        "each": null,
-        "note": "The all star of the set. Two energy: look at four, draw a unit or gear costing three or less with at most one power, recycle the rest. Hook decks can finally tutor the Hook, and the consistency helps the draw problem too."
-      },
-      {
-        "card": "Immortal Phoenix",
-        "qty": 0,
-        "cardId": "OGN-037",
-        "type": "Unit",
-        "energy": 3,
-        "power": 1,
-        "might": 3,
-        "domains": [
-          "Fury"
-        ],
-        "text": "ASSAULT 2 (+2 Might while I'm an attacker.) When you kill a unit with a spell, you may pay 1 Fury to play me from your trash.",
-        "art": "OGN-037.webp",
-        "each": 4.57,
-        "note": "When you kill a unit with a spell, pay one and a Fury to play him from the trash. The Legend pays the Fury, so every kill spell comes with a free three might Assault body. An Immortal Phoenix Iron Revenant build could exist."
-      },
-      {
-        "card": "Falling Star",
-        "qty": 0,
-        "cardId": "OGN-029",
-        "type": "Spell",
-        "energy": 2,
-        "power": 2,
-        "might": 0,
-        "domains": [
-          "Fury"
-        ],
-        "text": "Do this twice: Deal 3 to a unit. (You can choose different units.)",
-        "art": "OGN-029.webp",
-        "each": 13.15,
-        "note": "Two energy and two Fury: deal three, twice. The kill spell that keeps replaying Immortal Phoenix, with Vengeance alongside it, in a build that spends power on removal while the Legend pays for the units."
-      },
-      {
-        "card": "Commander Ledros",
-        "qty": 0,
-        "cardId": "OGN-231",
-        "type": "Unit",
-        "energy": 6,
-        "power": 4,
-        "might": 8,
-        "domains": [
-          "Order"
-        ],
-        "text": "As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by order for each killed this way. DEFLECT (Opponents must pay rune to choose me with a spell or ability.) GANKING (I can move from battlefield to battlefield.)",
-        "art": "OGN-231.webp",
-        "each": 0.19,
-        "note": "Kill your own units as you play him and he costs a power less for each. Eight might with Deflect and Ganking as early as turn three, if the meta is light on purple. A pet card for a while; this might finally be the build."
-      },
-      {
-        "card": "Forbidden Technique",
-        "qty": 0,
-        "cardId": "RAD-010",
-        "type": "Spell",
-        "energy": 2,
-        "power": null,
-        "might": null,
-        "domains": [
-          "Fury"
-        ],
-        "text": "Ready a unit. When you play a card with Energy cost 7 or more, you may play this from your trash for 1 and 2 Fury. Banish this.",
-        "art": "RAD-010.webp",
-        "each": null,
-        "note": "Two energy: ready a unit. When you play a card costing seven or more, play it from the trash for one and two Fury, then banish it. Play Dominating, kill something, ready him from the bin, attack and kill again."
-      },
-      {
-        "card": "Jarvan IV, Royal Heir",
-        "qty": 0,
-        "cardId": "RAD-133",
-        "type": "Champion Unit",
         "energy": 7,
-        "power": 1,
+        "power": null,
         "might": 7,
         "domains": [
-          "Order"
+          "Calm"
         ],
-        "text": "[Assault] (+1 Might while I'm attacking.) [Tank] (I must be assigned combat damage first.) When I attack, you may move a unit you control to my battlefield.",
-        "art": "RAD-133.webp",
-        "each": null,
-        "note": "When he attacks, move a unit you control to his battlefield. Play Jarvan a turn early, play Dominating for the on play kill, then attack with Jarvan and bring Mord along for the attack trigger. Two kills in one turn."
+        "text": "When you play your first card each turn, if I'm at a battlefield, your next card costs 2 and 2 Runes less.",
+        "art": "VEN-044.webp",
+        "each": 43.81,
+        "note": "Worth considering in any K'Sante build, leaning a little heavier on hidden cards to switch it on, with Zhonya's Hourglass alongside the Heron package. The best K'Sante builds may well end up built around it."
       },
       {
-        "card": "Firebrand Raider",
+        "card": "Rengar, Trophy Hunter",
         "qty": 0,
-        "cardId": "RAD-019",
-        "type": "Unit",
-        "energy": 6,
+        "cardId": "UNL-120",
+        "type": "Champion Unit",
+        "energy": 5,
         "power": 1,
         "might": 6,
         "domains": [
-          "Fury"
+          "Body"
         ],
-        "text": "I enter ready. When you play me, ready all enemy units. Other units enter ready. Units don't ready during the Awaken Phase.",
-        "art": "RAD-019.webp",
-        "each": null,
-        "note": "Other units enter ready. Raider on the board a turn early means Dominating enters ready: kill on play, move in, attack, kill again. The same idea as Jarvan without needing an attack to carry him."
+        "text": "[AMBUSH] (You may play me as a [REACTION] to a battlefield where you have units.) I can be played to a battlefield where there are enemy units (even if you don't have units there).",
+        "art": "UNL-120.webp",
+        "each": 29.57,
+        "note": "A classically strong Body card: Ambush, and he can be played to a battlefield with enemy units even when you have none there. A way back onto the board when you fall behind, and any Body deck should at least consider him."
       },
       {
-        "card": "Burn Away",
+        "card": "Not So Fast",
         "qty": 0,
-        "cardId": "RAD-124",
+        "cardId": "SFD-045",
         "type": "Spell",
-        "energy": 3,
+        "energy": 2,
         "power": 1,
+        "might": 0,
+        "domains": [
+          "Calm"
+        ],
+        "text": "[REACTION] (Play any time, even before spells and abilities resolve.) Counter an enemy spell or ability that chooses a friendly unit or gear.",
+        "art": "SFD-045.webp",
+        "each": 1.32,
+        "note": "Feels almost necessary, in the sideboard or the main deck. It answers the damage removal the deck is weak to, like Falling Star, and the cards that beat a single big unit: Rebuke, Switcheroo and Star-Crossed. Probably a slam dunk."
+      },
+      {
+        "card": "Ruin Runner",
+        "qty": 0,
+        "cardId": "SFD-105",
+        "type": "Unit",
+        "energy": 6,
+        "power": null,
+        "might": 5,
+        "domains": [
+          "Body"
+        ],
+        "text": "I can't be chosen by enemy spells and abilities.",
+        "art": "SFD-105.webp",
+        "each": 0.34,
+        "note": "Five might for six that cannot be chosen by enemy spells and abilities, so it dodges the removal and single target answers the deck is weak to. Even to an extent, a card for any K'Sante build."
+      },
+      {
+        "card": "Hunting Blind",
+        "qty": 0,
+        "cardId": "RAD-044",
+        "type": "Gear",
+        "energy": 4,
+        "power": 2,
         "might": null,
         "domains": [
-          "Order"
+          "Calm"
         ],
-        "text": "Banish a unit with 3 Might or less or a gear. Burn 2 (Put the top 2 cards of your Main Deck into your trash.)",
-        "art": "RAD-124.webp",
-        "each": null,
-        "note": "Three energy and a power: banish a unit with three might or less, or a gear, and Burn 2. Flexible, answers gear, and the two cards milled keep the trash stocked for the Legend. The devs clearly wanted this one in Mordekaiser."
+        "text": "[Deploy] (Play this only to a battlefield. When an opponent holds here, kill this.) When you play this, you may move an enemy unit to this battlefield. Friendly units here have [Shield 2]. (+2 Might while they're defenders.)",
+        "art": "RAD-044.jpg",
+        "each": 17,
+        "note": "One of Radiance's new Deploy gear: when you play it, move an enemy unit to its battlefield, and friendly units there have Shield 2 for as long as it stays. A pseudo charm that sticks around, but a deck that draws few cards gets into trouble drawing Blinds without enough units. Could be a one of."
+      },
+      {
+        "card": "Iascylla",
+        "qty": 0,
+        "cardId": "UNL-050",
+        "type": "Unit",
+        "energy": 7,
+        "power": 1,
+        "might": 6,
+        "domains": [
+          "Calm"
+        ],
+        "text": "When I hold, at the start of your next Main Phase, you may move an enemy unit to this battlefield.",
+        "art": "UNL-050.webp",
+        "each": 0.13,
+        "note": "When she holds, at the start of your next Main Phase, move an enemy unit to her battlefield: hide her behind the tanks and pull something in every turn. Too often a worse Blitzcrank, Impassive, though. Seven energy for six might falls behind on tempo, so she is for locking out a game you are already winning."
+      },
+      {
+        "card": "Yuumi, Magical Cat",
+        "qty": 0,
+        "cardId": "UNL-056",
+        "type": "Champion Unit",
+        "energy": 3,
+        "power": 1,
+        "might": 1,
+        "domains": [
+          "Calm"
+        ],
+        "text": "When I attack or defend, give on of your other units here +3 Might and TANK this turn. (It must be assigned combat damage first.)",
+        "art": "UNL-056.webp",
+        "each": 0.2,
+        "note": "When she attacks or defends, another unit there gets plus three might and Tank, so a big Shield unit without Tank, like K'Sante, Dauntless, becomes the wall. The power cost is what kills her, and four energy with no power cost would have been the better deal."
+      },
+      {
+        "card": "Staunch Survivor",
+        "qty": 0,
+        "cardId": "RAD-088",
+        "type": "Unit",
+        "energy": 2,
+        "power": 1,
+        "might": 2,
+        "domains": [
+          "Body"
+        ],
+        "text": "[Assault 2], [Shield 2] (+2 Might while I'm an attacker or defender.)",
+        "art": "RAD-088.webp",
+        "each": 2,
+        "note": "Assault 2 and Shield 2 on a two drop, so with the Legend she swings for six. Spending power on turn one is hard, so in a lower curve tempo K'Sante she is a turn two or three play that builds might on board while you keep energy up for tricks."
+      },
+      {
+        "card": "Consult the Heavens",
+        "qty": 0,
+        "cardId": "RAD-025",
+        "type": "Spell",
+        "energy": 1,
+        "power": null,
+        "might": null,
+        "domains": [
+          "Calm"
+        ],
+        "text": "[Reaction] (Play any time, even before spells and abilities resolve.) Give a unit [Shield 2] this turn. (+2 Might while it's a defender.) [Predict]. (Look at the top card of your Main Deck. You may recycle it.)",
+        "art": "RAD-025.webp",
+        "each": 2.96,
+        "note": "One energy at reaction speed for Shield 2, which turns into Assault on offense, and Predict smooths the draws. But a deck that draws few cards and already runs Defy and Charm runs out of steam on a hand of one energy tricks."
+      },
+      {
+        "card": "Stalwart Goatherd",
+        "qty": 0,
+        "cardId": "RAD-083",
+        "type": "Unit",
+        "energy": 4,
+        "power": null,
+        "might": 2,
+        "domains": [
+          "Body"
+        ],
+        "text": "[Shield 2] (+2 Might while I'm a defender.) When you play me, you may kill a gear with Energy cost 4 or less.",
+        "art": "RAD-083.webp",
+        "each": 3.46,
+        "note": "A main deck answer to gear: Shield 2, and when you play it, kill a gear costing four or less, which covers almost any Equipment and plenty of the format's best gear. Still an on-rate unit for K'Sante on offense and defense."
       }
     ],
-    "question": "That is the first 40 for Mordekaiser. What brews are you working on, what did I nail, what did I miss, and what would you try next?",
+    "question": "That is the first 40 for K'Sante. What did I miss, and what does the best Pride of Nazumah build look like to you?",
     "runes": [
       [
-        "Order",
-        7
+        "Calm",
+        6
       ],
       [
-        "Fury",
-        5
+        "Body",
+        6
       ]
     ],
     "list": [
@@ -640,49 +635,34 @@ export const F40_PIECES: First40Piece[] = [
         "group": "Champion Unit",
         "cards": [
           {
-            "card": "Kai'Sa, Survivor",
-            "qty": 3,
-            "cardId": "OGN-039",
+            "card": "Nidalee, Cat Form",
+            "qty": 2,
+            "cardId": "UNL-114",
             "type": "Champion Unit",
-            "energy": 4,
-            "power": 0,
+            "energy": 3,
+            "power": 1,
             "might": 4,
             "domains": [
-              "Fury"
+              "Body"
             ],
-            "text": "ACCELERATE (You may pay 1 and 1 Fury as an additional cost to have me enter ready.) When I conquer, draw 1.",
-            "art": "OGN-039.webp",
-            "each": 65.5
+            "text": "[AMBUSH] (You may play me as a [REACTION] to a battlefield where you have units.) When I win a combat, draw 1. (I win if I remain after combat.)",
+            "art": "UNL-114.webp",
+            "each": 1.81
           },
           {
-            "card": "Darius, Trifarian",
-            "qty": 2,
-            "cardId": "OGN-027",
-            "type": "Champion Unit",
-            "energy": 5,
-            "power": 1,
-            "might": 5,
-            "domains": [
-              "Fury"
-            ],
-            "text": "When you play your second card in a turn, give me +2 Might this turn and ready me.",
-            "art": "OGN-027.webp",
-            "each": 1.54
-          },
-          {
-            "card": "Vi, Peacekeeper",
+            "card": "Blitzcrank, Impassive",
             "qty": 1,
-            "cardId": "UNL-176",
+            "cardId": "OGN-067",
             "type": "Champion Unit",
             "energy": 5,
             "power": 1,
             "might": 5,
             "domains": [
-              "Order"
+              "Calm"
             ],
-            "text": "[AMBUSH] (You may play me as a [REACTION] to a battlefield where you have units.) When I attack, [STUN] an enemy unit here. (It doesn't deal combat damage this turn.)",
-            "art": "UNL-176.webp",
-            "each": 3.59
+            "text": "TANK (I must be assigned combat damage first.) When you play me to a battlefield, you may move an enemy unit to here. When I hold, return me to my owner's hand.",
+            "art": "OGN-067.webp",
+            "each": 2.09
           }
         ]
       },
@@ -690,139 +670,109 @@ export const F40_PIECES: First40Piece[] = [
         "group": "Unit",
         "cards": [
           {
-            "card": "Carrion Dredger",
+            "card": "Irresistible Faefolk",
             "qty": 3,
-            "cardId": "UNL-153",
+            "cardId": "UNL-112",
             "type": "Unit",
             "energy": 2,
             "power": 0,
             "might": 1,
             "domains": [
-              "Order"
+              "Body"
             ],
-            "text": "[DEATHKNELL] Play a 1 Might Bird unit token with [DEFLECT] to your base. (When I die, get the effect. Opponents must pay 1 Rune to choose a [DEFLECT] unit with a spell or ability.)",
-            "art": "UNL-153.webp",
-            "each": 0.11
+            "text": "When I move to a battlefield, you may move an enemy unit to that battlefield.",
+            "art": "UNL-112.webp",
+            "each": 5.01
           },
           {
-            "card": "Gem Jammer",
-            "qty": 2,
-            "cardId": "SFD-007",
+            "card": "Mutated Mouser",
+            "qty": 3,
+            "cardId": "UNL-036",
             "type": "Unit",
             "energy": 2,
             "power": 0,
-            "might": 2,
+            "might": 1,
             "domains": [
-              "Fury"
+              "Calm"
             ],
-            "text": "When you play me, give a unit [GANKING] this turn. (It can move from battlefield to battlefield)",
-            "art": "SFD-007.webp",
+            "text": "[SHIELD 2] (+2 Might while I'm a defender.) [TANK] (I must be assigned combat damage first.)",
+            "art": "UNL-036.webp",
             "each": 0.09
           },
           {
-            "card": "Soaring Scout",
-            "qty": 3,
-            "cardId": "OGN-216",
+            "card": "Scuttle Crab",
+            "qty": 2,
+            "cardId": "UNL-053",
             "type": "Unit",
             "energy": 2,
-            "power": 0,
-            "might": 1,
-            "domains": [
-              "Order"
-            ],
-            "text": "DEATHKNELL - Channel 1 rune exhausted. (When I die, get the effect.)",
-            "art": "OGN-216.webp",
-            "each": 0.14
-          },
-          {
-            "card": "Escaped Grayback",
-            "qty": 3,
-            "cardId": "VEN-124",
-            "type": "Unit",
-            "energy": 3,
             "power": null,
-            "might": 3,
+            "might": 0,
             "domains": [
-              "Order"
+              "Calm"
             ],
-            "text": "[EMPOWER]: Kill a friendly unit (Pay the cost: Empower me. Use only if not Empowered.) [EMPOWERED] I have +2 Might.",
-            "art": "VEN-124.webp",
-            "each": 0.12
+            "text": "(units with 0 Might can conquer and hold.) When you play me, draw 1. [DEATHKNELL] Choose an opponent. They reveal their hand. You can look at their facedown cards this turn. Gain 1 XP. (When I die, get the effects.)",
+            "art": "UNL-053.webp",
+            "each": 3.38
           },
           {
-            "card": "Undying Legion",
-            "qty": 1,
-            "cardId": "UNL-025",
+            "card": "First Mate",
+            "qty": 2,
+            "cardId": "OGN-132",
             "type": "Unit",
             "energy": 3,
             "power": 0,
             "might": 3,
             "domains": [
-              "Fury"
+              "Body"
             ],
-            "text": "[LEGION] You may play me from your trash for 3 and 1 Fury. (Get the effect if you've played another card this turn.)",
-            "art": "UNL-025.webp",
-            "each": 0.16
+            "text": "When you play me, ready another unit.",
+            "art": "OGN-132.webp",
+            "each": 0.24
           },
           {
-            "card": "Ferrous Forerunner",
-            "qty": 3,
-            "cardId": "SFD-021",
+            "card": "Stoic Ferryman",
+            "qty": 2,
+            "cardId": "RAD-031",
+            "type": "Unit",
+            "energy": 4,
+            "power": null,
+            "might": 2,
+            "domains": [
+              "Calm"
+            ],
+            "text": "[Shield 3] (+3 Might while I'm a defender.) When you play me to a battlefield, you may move another unit you control here to your base.",
+            "art": "RAD-031.jpg",
+            "each": 2
+          },
+          {
+            "card": "Towering Combatant",
+            "qty": 2,
+            "cardId": "UNL-099",
+            "type": "Unit",
+            "energy": 4,
+            "power": 0,
+            "might": 3,
+            "domains": [
+              "Body"
+            ],
+            "text": "[SHIELD 2] (+2 Might while I'm a defender.) [TANK] (I must be assigned combat damage first.)",
+            "art": "UNL-099.webp",
+            "each": 0.06
+          },
+          {
+            "card": "Armored Tusker",
+            "qty": 2,
+            "cardId": "RAD-078",
             "type": "Unit",
             "energy": 6,
             "power": 1,
-            "might": 6,
+            "might": 4,
             "domains": [
-              "Fury"
+              "Body"
             ],
-            "text": "[DEATHKNELL]: Play two 3 Might Mech unit tokens to your base. (When I die, get the effect.)",
-            "art": "SFD-021.webp",
-            "each": 2.44
-          },
-          {
-            "card": "Dunebreaker",
-            "qty": 1,
-            "cardId": "SFD-027",
-            "type": "Unit",
-            "energy": 7,
-            "power": 1,
-            "might": 7,
-            "domains": [
-              "Fury"
-            ],
-            "text": "If you have two or fewer cards in your hand, I enter ready. When I hold, draw 2.",
-            "art": "SFD-027.webp",
-            "each": 1.25
-          },
-          {
-            "card": "Harnessed Dragon",
-            "qty": 2,
-            "cardId": "OGN-234",
-            "type": "Unit",
-            "energy": 8,
-            "power": 2,
-            "might": 6,
-            "domains": [
-              "Order"
-            ],
-            "text": "When you play me, kill an enemy unit.",
-            "art": "OGN-234.webp",
-            "each": 2.59
-          },
-          {
-            "card": "Rift Herald",
-            "qty": 3,
-            "cardId": "UNL-179",
-            "type": "Unit",
-            "energy": 8,
-            "power": 1,
-            "might": 7,
-            "domains": [
-              "Order"
-            ],
-            "text": "When I move to a battlefield, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest. DEATHKNELL Play a unit from your hand to your base , ignoring its Energy cost. (When I die, get the effect. You must still pay its Power cost.)",
-            "art": "UNL-179.webp",
-            "each": 8.28
+            "text": "[Shield 3] (+3 Might while I'm a defender.) [Tank] (I must be assigned combat damage first.) When I move, you may deal damage equal to my [Shield] to a unit at a battlefield.",
+            "art": "RAD-078.jpg",
+            "each": 3
           }
         ]
       },
@@ -830,65 +780,125 @@ export const F40_PIECES: First40Piece[] = [
         "group": "Spell",
         "cards": [
           {
-            "card": "Sacrifice",
-            "qty": 3,
-            "cardId": "UNL-173",
+            "card": "Charm",
+            "qty": 2,
+            "cardId": "OGN-043",
             "type": "Spell",
             "energy": 1,
+            "power": 1,
+            "might": 0,
+            "domains": [
+              "Calm"
+            ],
+            "text": "Move an enemy unit.",
+            "art": "OGN-043.webp",
+            "each": 0.38
+          },
+          {
+            "card": "Defy",
+            "qty": 3,
+            "cardId": "OGN-045",
+            "type": "Spell",
+            "energy": 1,
+            "power": 1,
+            "might": 0,
+            "domains": [
+              "Calm"
+            ],
+            "text": "REACTION (Play any time, even before spells and abilities resolve.) Counter a spell that costs no more than 4 and no more than 1 Power.",
+            "art": "OGN-045.webp",
+            "each": 1.8
+          },
+          {
+            "card": "Punch First",
+            "qty": 1,
+            "cardId": "SFD-097",
+            "type": "Spell",
+            "energy": 1,
+            "power": 2,
+            "might": 0,
+            "domains": [
+              "Body"
+            ],
+            "text": "[ACTION] (Play on your turn or in showdowns.) Give a unit +5 Might this turn.",
+            "art": "SFD-097.webp",
+            "each": 0.22
+          },
+          {
+            "card": "Block",
+            "qty": 3,
+            "cardId": "OGN-057",
+            "type": "Spell",
+            "energy": 2,
             "power": 0,
             "might": 0,
             "domains": [
-              "Order"
+              "Calm"
             ],
-            "text": "[REACTION] (Play any time, even before spells and abilities resolve.) As an additional cost to play this, kill a friendly [MIGHTY] unit. (A unit is Mighty while it has 5+ Might.) Draw 2 and channel 1 rune exhausted.",
-            "art": "UNL-173.webp",
-            "each": 2.61
+            "text": "HIDDEN (Hide now for 1 Rune to react with later for 0.) ACTION (Play on your turn or in showdowns.) Give a unit SHIELD 3 and TANK this turn. (+3 Might while it's a defender. It must be assigned combat damage first.)",
+            "art": "OGN-057.webp",
+            "each": 0.25
           },
           {
-            "card": "Deathgrip",
+            "card": "Discipline",
             "qty": 3,
-            "cardId": "SFD-163",
+            "cardId": "OGN-058",
             "type": "Spell",
             "energy": 2,
-            "power": null,
-            "might": null,
+            "power": 0,
+            "might": 0,
             "domains": [
-              "Order"
+              "Calm"
             ],
-            "text": "[REACTION] (Play any time, even before spells and abilities resolve) Kill a friendly unit to give +Might equal to its Might to another friendly unit this turn. Draw 1.",
-            "art": "SFD-163.webp",
-            "each": 0.54
+            "text": "REACTION (Play any time, even before spells and abilities resolve.) Give a unit +2 Might this turn. Draw 1.",
+            "art": "OGN-058.webp",
+            "each": 0.88
           },
           {
-            "card": "Realm of Death",
+            "card": "Ntofo Strikes",
             "qty": 3,
-            "cardId": "RAD-144",
+            "cardId": "RAD-148",
             "type": "Signature Spell",
             "energy": 2,
             "power": 1,
             "might": null,
             "domains": [
-              "Fury",
-              "Order"
+              "Calm",
+              "Body"
             ],
-            "text": "Give an enemy unit -2 Might this turn and a friendly unit +2 Might this turn. They deal damage equal to their Mights to each other.",
-            "art": "RAD-144.webp",
-            "each": null
+            "text": "[Action] (Play on your turn or in showdowns.) Give a friendly unit [Shield 2] this turn, then deal damage equal to its [Shield] to an enemy unit. (A unit with Shield has +1 Might for each instance of Shield while it's a defender.)",
+            "art": "RAD-148.webp",
+            "each": 10
           },
           {
-            "card": "Lost to the Sands",
+            "card": "Back Off",
             "qty": 1,
-            "cardId": "RAD-013",
+            "cardId": "UNL-042",
             "type": "Spell",
             "energy": 3,
-            "power": 1,
+            "power": null,
             "might": null,
             "domains": [
-              "Fury"
+              "Calm"
             ],
-            "text": "[Action] (Play on your turn or in showdowns.) Choose one, • Deal 4 to a unit at a battlefield. • Kill a gear.",
-            "art": "RAD-013.webp",
-            "each": null
+            "text": "HIDDEN (Hide now for 1 Rune to react with later 0.) ACTION (Play on your turn or in showdowns.) STUN a unit. (It doesn't deal combat damage this turn.) If you played this from your hand, draw 1.",
+            "art": "UNL-042.webp",
+            "each": 0.24
+          },
+          {
+            "card": "Onslaught",
+            "qty": 1,
+            "cardId": "VEN-081",
+            "type": "Spell",
+            "energy": 4,
+            "power": null,
+            "might": null,
+            "domains": [
+              "Body"
+            ],
+            "text": "Give a unit +6 Might this turn. [FLOW 4] (You may play this from your trash for its Flow cost. Then banish it.)",
+            "art": "VEN-081.webp",
+            "each": 0.12
           }
         ]
       },
@@ -896,77 +906,56 @@ export const F40_PIECES: First40Piece[] = [
         "group": "Gear",
         "cards": [
           {
-            "card": "Shady Spectacles",
-            "qty": 1,
-            "cardId": "VEN-137",
+            "card": "Nazuman Ntofo",
+            "qty": 3,
+            "cardId": "RAD-071",
             "type": "Gear",
-            "energy": 4,
+            "energy": 1,
             "power": null,
             "might": null,
             "domains": [
-              "Order"
+              "Body"
             ],
-            "text": "[EQUIP 1 and 1 Order] (1 and 1 Order: Attach this to a unit you control.) As this is attached to a unit, choose another friendly unit. The equipped unit becomes a copy of that unit for as long as this is attached to it. (I am a copy of the chosen unit.) +0 Might",
-            "art": "VEN-137.webp",
-            "each": 0.95
-          },
-          {
-            "card": "Dockside Lock-Up",
-            "qty": 1,
-            "cardId": "RAD-136",
-            "type": "Gear",
-            "energy": 6,
-            "power": 2,
-            "might": 0,
-            "domains": [
-              "Order"
-            ],
-            "text": "[DEPLOY] (Play this only to a battlefield. When an opponent holds here, kill this.) When you play this, banish a unit here. When you hold here, kill this to play the banished card, ignoring its cost. (Tokens aren't cards.)",
-            "art": "RAD-136.webp",
-            "each": 49.99
+            "text": "[Equip 1] (1: Attach this to a unit you control.) [Shield 2] (+2 Might while I'm a defender.)",
+            "art": "RAD-071.webp",
+            "each": 2
           }
         ]
       }
     ],
     "mainCount": 39,
     "price": {
-      "main": 303.6,
-      "fixtures": 10.120000000000001,
-      "total": 313.72,
+      "main": 84.50000000000003,
+      "fixtures": 15.38,
+      "total": 99.88000000000002,
       "topCards": [
         {
-          "card": "Kai'Sa, Survivor",
+          "card": "Ntofo Strikes",
           "qty": 3,
-          "line": 196.5
+          "line": 30
         },
         {
-          "card": "Dockside Lock-Up",
+          "card": "Irresistible Faefolk",
+          "qty": 3,
+          "line": 15.03
+        },
+        {
+          "card": "K'Sante, Dauntless",
           "qty": 1,
-          "line": 49.99
+          "line": 10
         },
         {
-          "card": "Rift Herald",
+          "card": "Scuttle Crab",
+          "qty": 2,
+          "line": 6.76
+        },
+        {
+          "card": "Nazuman Ntofo",
           "qty": 3,
-          "line": 24.839999999999996
-        },
-        {
-          "card": "Cosmic Vista",
-          "qty": 1,
-          "line": 9.99
-        },
-        {
-          "card": "Sacrifice",
-          "qty": 3,
-          "line": 7.83
+          "line": 6
         }
       ],
-      "unpriced": [
-        "Realm of Death",
-        "Lost to the Sands",
-        "Mordekaiser, Iron Revenant",
-        "Mordekaiser, Dominating",
-        "Ruined Monastery"
-      ]
+      "unpriced": []
     }
   }
 ];

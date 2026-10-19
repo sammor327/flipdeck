@@ -55,3 +55,28 @@ decklist-saves.json
 
 # TES Tools platform: job scratch + local-mode file store
 /work/
+
+# Python bytecode from the skill scripts
+__pycache__/
+
+# Claude Code per-machine state
+/.claude/worktrees/
+/.claude/launch.json
+.claude/settings.local.json
+
+# Large art and design sources: one copy on the NAS (flipdeck-assets), never in git
+/photoshop skill/
+/public/set-backgrounds/
+/public/legends/
+/public/decklist-bg.psd
+/mockups/radiance cards/
+/overlaysoftware/
+/scripts/wp/assets/
+
+# Personal research, not TES code
+/research_notes/
+/reports/North Austin*
+
+# Stray files
+/nul
+/proposal.txt

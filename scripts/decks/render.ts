@@ -8,7 +8,7 @@
 //
 // Output: out/decks/<slug>/01-cover.png … 09-verdict.png and <slug>-60s.mp4.
 // Slides are stills sampled at SETTLED_FRAME, past every rise-in.
-import { mkdirSync, statSync } from "fs";
+import { mkdirSync, rmSync, statSync } from "fs";
 import path from "path";
 import { PIECES } from "../../src/remotion/decks/pieces.generated";
 import { SETTLED_FRAME, SLIDES, shortFrames } from "../../src/remotion/decks/timeline";
@@ -32,6 +32,9 @@ async function main() {
 
   console.log("bundling…");
   const serveUrl = await bundle({ entryPoint: ENTRY });
+  // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   console.log(`${targets.length} deck(s) → ${path.relative(process.cwd(), OUT_DIR)}`);
 
   for (const piece of targets) {

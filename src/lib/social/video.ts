@@ -8,7 +8,7 @@
 // (X's real video cap is far higher, but small files post faster and the same
 // file stays usable as a GIF-style loop).
 
-import { statSync } from "fs";
+import { rmSync, statSync } from "fs";
 import { join } from "path";
 import type { DailyMover } from "./movers";
 import { longDate } from "./movers";
@@ -69,24 +69,32 @@ export async function renderMoversVideo(
   };
 
   const serveUrl = await bundle({ entryPoint: join(process.cwd(), "src", "remotion", "index.ts") });
-  const composition = await selectComposition({ serveUrl, id: "DailyMovers", inputProps });
+  // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15. This
+  // also runs inside the long-lived jobs worker, so it goes when the render
+  // does rather than on exit.
+  try {
+    const composition = await selectComposition({ serveUrl, id: "DailyMovers", inputProps });
 
-  // crf 21 lands flat-graphic content around 2–5MB; retry once at 27 in the
-  // unlikely event real card art pushes past the budget.
-  for (const crf of [21, 27]) {
-    await renderMedia({
-      composition,
-      serveUrl,
-      codec: "h264",
-      crf,
-      pixelFormat: "yuv420p",
-      outputLocation: opts.outPath,
-      inputProps,
-    });
+    // crf 21 lands flat-graphic content around 2–5MB; retry once at 27 in the
+    // unlikely event real card art pushes past the budget.
+    for (const crf of [21, 27]) {
+      await renderMedia({
+        composition,
+        serveUrl,
+        codec: "h264",
+        crf,
+        pixelFormat: "yuv420p",
+        outputLocation: opts.outPath,
+        inputProps,
+      });
+      const bytes = statSync(opts.outPath).size;
+      if (bytes <= VIDEO_MAX_BYTES) return { bytes };
+      console.log(`[social] video is ${(bytes / 1048576).toFixed(1)}MB at crf ${crf} — recompressing`);
+    }
     const bytes = statSync(opts.outPath).size;
-    if (bytes <= VIDEO_MAX_BYTES) return { bytes };
-    console.log(`[social] video is ${(bytes / 1048576).toFixed(1)}MB at crf ${crf} — recompressing`);
+    throw new Error(`rendered video is ${(bytes / 1048576).toFixed(1)}MB, over the 15MB budget even at high compression`);
+  } finally {
+    rmSync(serveUrl, { recursive: true, force: true });
   }
-  const bytes = statSync(opts.outPath).size;
-  throw new Error(`rendered video is ${(bytes / 1048576).toFixed(1)}MB, over the 15MB budget even at high compression`);
 }

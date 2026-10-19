@@ -7,7 +7,7 @@
 // colour is sampled from the vendored card, so re-running this overwrites each
 // PNG with a byte-identical one unless the art or the component changed. That is
 // what makes `--only` safe to use for spot fixes.
-import { mkdirSync, statSync } from "fs";
+import { mkdirSync, rmSync, statSync } from "fs";
 import path from "path";
 import { LEGENDS } from "../../src/remotion/legends/legends.generated";
 
@@ -36,6 +36,9 @@ async function main(): Promise<void> {
   mkdirSync(OUT_DIR, { recursive: true });
   console.log("bundling…");
   const serveUrl = await bundle({ entryPoint: ENTRY });
+  // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   console.log(`${targets.length} plate(s) → ${path.relative(process.cwd(), OUT_DIR)}`);
 
   for (const legend of targets) {

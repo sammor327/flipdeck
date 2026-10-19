@@ -9,7 +9,7 @@
 //
 //   npx tsx scripts/shorts/build-match-short.ts <config.json> [--skip-render]
 import { execFileSync } from "child_process";
-import { mkdirSync, readFileSync, statSync, writeFileSync } from "fs";
+import { mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from "fs";
 import path from "path";
 import ffmpegPath from "ffmpeg-static";
 import type { Caption } from "@remotion/captions";
@@ -187,6 +187,9 @@ async function main() {
   const serveUrl = await bundle({
     entryPoint: path.join(process.cwd(), "src", "remotion", "index.ts"),
   });
+  // bundle() copies ALL of public/ (13 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   const inputProps = props as unknown as Record<string, unknown>;
   const composition = await selectComposition({ serveUrl, id: "MatchShort", inputProps });
   const outPath = path.join(outDir, `${cfg.id}.mp4`);

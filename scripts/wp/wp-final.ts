@@ -12,7 +12,7 @@
 //          Turn'em Sideways crew", a stinger follows the last word, then the
 //          members credits card for 14.6 s.
 //
-//   npx tsx scripts/wp/wp-final.ts plan <program.mp4> <program.captions.json> <plan.json> [tease.mkv]
+//   npx tsx scripts/wp/wp-final.ts plan <program.mp4> <program.captions.json> <plan.json> [tease.mkv] [--cut-in SEC] [--bed-out SEC]
 //   npx tsx scripts/wp/wp-final.ts trim <plan.json> <out.mp4>
 //   npx tsx scripts/wp/wp-final.ts final <plan.json> <out.mp4> [--from SEC] [--to SEC]
 //
@@ -141,25 +141,38 @@ function words(captionsPath: string): Word[] {
 const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]/g, "");
 const ctx = (w: Word[], i: number) => w.slice(Math.max(0, i - 4), i + 5).map((x) => x.t).join(" ");
 
-function plan(program: string, captions: string, out: string, tease?: string) {
+/** `force` overrides detection for shows without the usual shape (EP67 bonus,
+ * 2026-10-15: no countdown, Cas signed off instead of Blevins). */
+function plan(program: string, captions: string, out: string, tease?: string, force: { cutIn?: number; bedOut?: number } = {}) {
   const w = words(captions), notes: string[] = [];
-  // countdown: the first "1" with a "2" and "3" just before it, in the first 15 min
-  const isNum = (t: string, n: string[]) => n.includes(norm(t));
-  const i1 = w.findIndex((x, i) => x.s < 900 && isNum(x.t, ["1", "one"]) && w.slice(Math.max(0, i - 4), i).some((y) => isNum(y.t, ["2", "two"])) && w.slice(Math.max(0, i - 6), i).some((y) => isNum(y.t, ["3", "three"])));
-  if (i1 < 0) throw new Error('no "3 2 1" countdown in the first 15 minutes of the transcript: set cutIn by hand');
-  const next = w[i1 + 1];
-  const winStart = w[i1].s - 0.5;
-  const sil = silences(envelope(program, winStart, next.s + 1.5 - winStart), 0.3).map(([a, b]) => [a + winStart, b + winStart]).filter(([, b]) => b <= next.s + 1.0);
   let cutIn: number;
-  if (sil.length) { const [a, b] = sil[sil.length - 1]; cutIn = Math.max(a + 0.1, b - CUT_LEAD); }
-  else { cutIn = next.s - 0.1; notes.push(`no silence after the countdown's "1": cut-in falls back to ${cutIn.toFixed(2)}, check it`); }
-  console.log(`cut-in   raw ${cutIn.toFixed(2)}  "${ctx(w, i1)}"`);
+  if (force.cutIn != null) {
+    cutIn = force.cutIn;
+    notes.push(`cut-in set by hand at raw ${cutIn.toFixed(2)}`);
+    console.log(`cut-in   raw ${cutIn.toFixed(2)}  (by hand)  "${ctx(w, Math.max(0, w.findIndex((x) => x.s >= cutIn - 0.3)))}"`);
+  } else {
+    // countdown: the first "1" with a "2" and "3" just before it, in the first 15 min
+    const isNum = (t: string, n: string[]) => n.includes(norm(t));
+    const i1 = w.findIndex((x, i) => x.s < 900 && isNum(x.t, ["1", "one"]) && w.slice(Math.max(0, i - 4), i).some((y) => isNum(y.t, ["2", "two"])) && w.slice(Math.max(0, i - 6), i).some((y) => isNum(y.t, ["3", "three"])));
+    if (i1 < 0) throw new Error('no "3 2 1" countdown in the first 15 minutes of the transcript: pass --cut-in <raw sec>');
+    const next = w[i1 + 1];
+    const winStart = w[i1].s - 0.5;
+    const sil = silences(envelope(program, winStart, next.s + 1.5 - winStart), 0.3).map(([a, b]) => [a + winStart, b + winStart]).filter(([, b]) => b <= next.s + 1.0);
+    if (sil.length) { const [a, b] = sil[sil.length - 1]; cutIn = Math.max(a + 0.1, b - CUT_LEAD); }
+    else { cutIn = next.s - 0.1; notes.push(`no silence after the countdown's "1": cut-in falls back to ${cutIn.toFixed(2)}, check it`); }
+    console.log(`cut-in   raw ${cutIn.toFixed(2)}  "${ctx(w, i1)}"`);
+  }
 
   // sign-off: the bed returns on "turn" in "for the whole Turn'em Sideways crew"
   let j = -1;
-  for (let i = w.length - 2; i > 0 && j < 0; i--) if (norm(w[i].t) === "whole" && /^(turn|term)/.test(norm(w[i + 1].t))) j = i + 1;
+  if (force.bedOut == null)
+    for (let i = w.length - 2; i > 0 && j < 0; i--) if (norm(w[i].t) === "whole" && /^(turn|term)/.test(norm(w[i + 1].t))) j = i + 1;
   let bedOutRaw: number;
-  if (j >= 0) bedOutRaw = w[j].s;
+  if (force.bedOut != null) {
+    bedOutRaw = force.bedOut;
+    j = Math.max(0, w.findIndex((x) => x.s >= bedOutRaw - 0.3));
+    notes.push(`outro bed set by hand at raw ${bedOutRaw.toFixed(2)}`);
+  } else if (j >= 0) bedOutRaw = w[j].s;
   else {
     const k = w.map((x) => norm(x.t)).lastIndexOf("blevins");
     if (k < 0) throw new Error('no "for the whole Turn\'em Sideways crew" or "I\'ve been Blevins" in the transcript: set bedOutRaw by hand');
@@ -308,10 +321,12 @@ function final(p: Plan, out: string, from = 0, to = p.end) {
 
 const [cmd, ...rest] = process.argv.slice(2);
 if (cmd === "plan") {
-  const [program, captions, out, tease] = rest;
-  if (!program || !captions || !out) throw new Error("usage: plan <program.mp4> <program.captions.json> <plan.json> [tease.mkv]");
+  const flag = (k: string) => { const i = rest.indexOf(k); return i >= 0 ? Number(rest[i + 1]) : undefined; };
+  const pos = rest.filter((a, i) => !a.startsWith("--") && !(i > 0 && rest[i - 1].startsWith("--")));
+  const [program, captions, out, tease] = pos;
+  if (!program || !captions || !out) throw new Error("usage: plan <program.mp4> <program.captions.json> <plan.json> [tease.mkv] [--cut-in SEC] [--bed-out SEC]");
   if (tease && !existsSync(tease)) throw new Error(`no tease at ${tease}`);
-  plan(program, captions, out, tease);
+  plan(program, captions, out, tease, { cutIn: flag("--cut-in"), bedOut: flag("--bed-out") });
 } else if (cmd === "trim" || cmd === "final") {
   const [planPath, out] = rest;
   if (!planPath || !out) throw new Error(`usage: ${cmd} <plan.json> <out.mp4>`);

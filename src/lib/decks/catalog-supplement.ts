@@ -74,3 +74,46 @@ export const CATALOG_SUPPLEMENT: CatalogCard[] = [
     price: null,
   },
 ];
+
+/**
+ * A card BOTH sources know, but whose rules text they both carry wrong. The
+ * supplement above can't help: it only fills names neither source has.
+ *
+ * The two cases so far are the same failure, a card listed with another card's
+ * text. TCGplayer's own listing has them, tcgcsv mirrors it, and Rift Registry's
+ * cards.json was ingested from tcgcsv, so the error reaches every consumer and
+ * can't be fixed in any one of them. `text` is read off Riot's published card
+ * data (playriftbound.com/en-us/card-gallery) and the printed card.
+ *
+ * Self-retiring: a fix applies only while the merged text is still the known
+ * `wrong` string. Once a source is corrected the fix goes quiet and the source
+ * wins; if a source changes to some third text, loadCatalog() warns and keeps
+ * the source. Delete an entry once both sources carry the right text.
+ */
+export interface CatalogTextFix {
+  cardId: string;
+  name: string;
+  /** The text the sources carry today, exactly as the merged catalog holds it. */
+  wrong: string;
+  /** The printed rules text. */
+  text: string;
+  /** The card whose text the wrong string actually belongs to. */
+  stolenFrom: string;
+}
+
+export const CATALOG_TEXT_FIXES: CatalogTextFix[] = [
+  {
+    cardId: "UNL-112",
+    name: "Irresistible Faefolk",
+    wrong: "Choose two units. They deal damage equal to their Mights to each other.",
+    text: "When I move to a battlefield, you may move an enemy unit to that battlefield.",
+    stolenFrom: "Clash of Giants (UNL-110)",
+  },
+  {
+    cardId: "OGN-093",
+    name: "Smoke Screen",
+    wrong: "Exhaust: Give a unit -1 Might this turn, to a minimum of 1 Might.",
+    text: "[REACTION] (Play any time, even before spells and abilities resolve.) Give a unit -4 Might this turn, to a minimum of 1 Might.",
+    stolenFrom: "Orb of Regret (OGN-090)",
+  },
+];

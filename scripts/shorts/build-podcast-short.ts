@@ -32,6 +32,17 @@ interface FeedConfig {
   cropX?: number;
   cropY?: number;
   zoom?: number;
+  /**
+   * Frame rate the mezzanine is conformed to (default 30). Talent cameras
+   * record 30 fps or worse inside 60 fps files (EP67: Charmer 30 fps content
+   * in 60 fps with dropped frames, Blevins about 40 fps of real frames in 60),
+   * and the 60 fps render showed every irregular repeat: 13 to 20 off-rhythm
+   * frames a second, which read as choppy (WP67 shorts 01, 03, 04, 08 were
+   * struck). Resampled to a steady 30, every frame doubles evenly in the 60
+   * fps render. Set 60 only for a camera scripts/wp/feed-preflight.js shows as
+   * true 60 fps.
+   */
+  fps?: number;
 }
 
 interface SegmentConfig {
@@ -323,9 +334,10 @@ async function main() {
           "-t", String(s.endSec - s.startSec),
           "-i", f.video,
           "-an",
-          // PodcastShort crops assume a 1920x1080 frame; EP67's Blevins
-          // recording is 640x360 (a no-op for feeds already at 1080p)
-          "-vf", "scale=1920:1080:flags=lanczos",
+          // steady frame rate first (see FeedConfig.fps), then the 1920x1080
+          // frame PodcastShort crops assume (EP67's Blevins recording is
+          // 640x360; a no-op for feeds already at 1080p)
+          "-vf", `fps=${f.fps ?? 30},scale=1920:1080:flags=lanczos`,
           "-c:v", "libx264",
           "-preset", "veryfast",
           "-crf", "16",

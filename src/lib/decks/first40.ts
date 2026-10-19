@@ -1787,6 +1787,473 @@ export const FIRST40: Record<string, First40Content> = {
     question:
       "That is the first 40 for Mordekaiser. What brews are you working on, what did I nail, what did I miss, and what would you try next?",
   },
+  // Ziggs, added 2026-10-16, fifth Radiance First 40. No script doc and no
+  // decklist txt exist for this episode: the copy is condensed from the whisper
+  // transcript of the 10-14 recording (`video review/10-14 F40 Ziggs/
+  // transcripts/ziggs-verbatim.txt`; the show runs 06:32 to 28:35 of the source
+  // and every timestamp below is source time) and the card text read off the
+  // MAIN BOARD and MAYBE BOARD plates. Where the two disagree the card wins.
+  "f40-ziggs": {
+    slug: "f40-ziggs",
+    epithet: "Hexplosives Expert",
+    identity: {
+      archetype: "Bomb control",
+      // "This deck does require your cards to line up pretty significantly"
+      // (12:31): most answers are a two or three card combination, Deflect
+      // taxes every bomb separately, and the signature spell is "clunky" (9:29)
+      // outside its moment.
+      difficulty: "Tricky",
+      short: [
+        "Removal for wide and tall",
+        "Draws through the deck quickly",
+        "Four drop that defends at six",
+      ],
+      // The 2.1 mean energy cost derives to Fast, but that mean is three
+      // zero-cost Seals and a pile of one-cost gear and gear removal, not
+      // pressure. The episode's plan is to "get ahead on board and try and
+      // slowly choke out your opponent" (15:03) with one might two drops, and
+      // low might is a stated weakness (12:05). The curve lies in the opposite
+      // direction to Renekton's, so it is overridden.
+      speed: "Steady",
+    },
+    // Riot render from overlaysoftware/RESOURCES/LEGENDS-LARGE-CENTERED, cropped
+    // to its alpha box. cover_crop.py --face 0.37 0.12 0.76 0.65 --head-fraction 0.48
+    cover: { file: "Ziggs.png", height: "91%", left: "-22%", top: "-9%" },
+    hook: "Do you like decks chock full of hard removal? Then check out the Hexplosives Expert.",
+    strengths: [
+      {
+        title: "Chock full of removal",
+        body: "Bombs are separate instances of two damage, so they split across a wide board or stack onto one big unit: kill one bomb and every other bomb you have there goes off with it. Shimmering Swimmer splits it further, two from the bomb at one battlefield and two on the back line, so the deck answers wide and tall alike.",
+      },
+      {
+        title: "Deck velocity",
+        body: "Detonate draws two off a gear you were happy to kill, Runeblade Anvil plays the top card of the deck when it lands and again when it leaves, and Treasure Trove draws when it goes. The deck pushes through itself quickly, which is how it finds the pieces that have to combo together.",
+      },
+      {
+        title: "The chosen champion is insane",
+        body: "Ziggs, Explosive is a four drop that defends at six by killing a friendly gear, the pattern of the now banned Draven, Vanquisher, and the gear it kills is often a bomb that takes their unit with it. Ziggs probably never reaches Draven's level, because the Legend is not as strong, but the champion alone is reason enough to think about playing him.",
+      },
+    ],
+    weaknesses: [
+      {
+        title: "Deflect and spell immunity",
+        body: "Bombs go off one at a time, so each one pays into Deflect separately. If they kill your bombs you are not forced to pay, but the damage is lost when the only target there has Deflect. Units that cannot be chosen by spells are worse still, because most of the deck deals its damage that way.",
+      },
+      {
+        title: "Low might",
+        body: "The spell heavy build's early units are small, there to work with the bombs, the gear and the spells rather than to fight. Ziggs, Explosive defending at six is the exception, and six is still not large in the grand scheme of Riftbound.",
+      },
+      {
+        title: "The cards have to line up",
+        body: "Everything combos with everything, which helps the pieces line up, but a given board usually needs a specific mix of two or three cards rather than one card that gets the job done. Even with the deck velocity, some hands just cannot answer what is in front of them.",
+      },
+    ],
+    battlefields: [
+      {
+        card: "Void Gate",
+        role: "Blind Battlefield",
+        body: "Spells and abilities that hit a unit here deal one bonus damage. A damage removal deck gets far more from that than the opponent does, because your units are small enough to die to their spells either way. It works going first or second: they can play to the other side early, but anyone who wants to score fast enough eventually has to walk into it.",
+      },
+      {
+        card: "Forbidding Waste",
+        role: "Going First",
+        body: "A unit defending alone here has minus two might. Conquer the battlefield they chose and leave the Waste for them to walk into, which sets up easy conquers later. With low might units you are not planning to hold often anyway, and the minus two drops bigger defenders into range of a bomb and your damage removal.",
+      },
+      {
+        card: "Rakelstake",
+        role: "Going Second",
+        body: "The first time each player plays a unit or gear here each turn, they Predict. A bomb counts, so you Predict nearly every turn, which sets up the cards you draw and dig into and finds the specific combination the deck needs.",
+      },
+    ],
+    core: [
+      {
+        title: "Gear worth blowing up",
+        cards: ["Amateur Demolitionist", "Ziggs, Explosive", "Treasure Trove", "Runeblade Anvil"],
+        body: "Bombs come from the Legend, the champion and Amateur Demolitionist: stack several on one battlefield for a big target, or pop a single one on something small. Treasure Trove draws a card and gives back a rune when it leaves, which keeps the hand healthy through the early power costs. Runeblade Anvil is a late game card that plays the top of your deck, and killing it with your own gear removal skips its cost.",
+      },
+      {
+        title: "Ways to blow it up",
+        cards: ["Shimmering Swimmer", "Detonate", "Acceptable Losses"],
+        body: "Shimmering Swimmer is the best of them: kill a gear to deal two, so bomb plus Swimmer kills a four might unit, or a two drop that conquered plus something on the back line. Detonate kills a gear at slow speed and its controller draws two, the heart of the draw engine. Acceptable Losses makes each player kill a gear at action speed: pop a bomb mid combat to change the math, or take out their only gear.",
+      },
+    ],
+    deck: [
+      {
+        title: "Pack of Wonders picks up everything",
+        cards: ["Pack of Wonders", "Bewitching Spirit", "Bilgewater Tracker", "The List"],
+        body: "Pack returns another friendly gear, unit or hidden card to hand, and in this deck that is everything. Bewitching Spirit is the classic pairing, a discard every replay to cull their hand. Amateur Demolitionist makes another bomb, Runeblade Anvil fires its leave trigger, Shimmering Swimmer blows up another bomb. The List names a tag and gives minus two, then a replay retargets it or doubles up, and Bilgewater Tracker deals one to each of two units to pick off tokens and small units alongside it.",
+      },
+      {
+        title: "The top end",
+        cards: ["Ekko, Revolutionary", "Morgana, Vindictive", "Detonation Amplifier", "Hexplosive Minefield"],
+        body: "Ekko, Revolutionary is the finisher: he enters ready, conquers a battlefield your spells cleared, then discards one and pays one and a Fury to banish himself and replay at base, ready to conquer the other side. Morgana, Vindictive ambushes in and deals damage equal to the damage already marked on a unit, so a Falling Star into something too big for six becomes twelve, and her five might matters when a matchup comes down to might. Detonation Amplifier makes friendly Deathknells there trigger twice, doubling every bomb, and draws a card. One Hexplosive Minefield: kill all your bombs at once, then get them all back at end of turn. Clunky in multiples, massive when it lines up.",
+      },
+      {
+        title: "Seals and the one ofs",
+        cards: ["Seal of Rage", "Falling Star", "Piercing Light", "Satchel Charge"],
+        body: "Eight Fury runes and three Seals pay the red power costs. Falling Star is the full three of, self explanatory in a damage removal deck. One Piercing Light deals two and two, repeatable for two energy and a Fury, which handles the four might units in the format, two drops and tokens. Satchel Charge is the cheeky one: when they attack into Ziggs, Explosive, kill a gear for plus two, then move him with Satchel Charge to find another fight with a fresh bomb, or drop in as a surprise defender against a greedy attack.",
+      },
+    ],
+    // The MAYBE BOARD plate: ten singles the episode hands to the viewer. The
+    // Miracle package (Rhasa, Battering Ram) is mentioned at 23:01 as something
+    // any red purple deck can play and is deliberately not on the plate.
+    maybeboard: [
+      {
+        card: "Noxus Hopeful",
+        body: "Four might that costs two less once you have played another card. Outside a full Miracle shell there is spare energy in the mid game, and the extra beef helps against Deflect decks when the spell minigame stalls.",
+      },
+      {
+        card: "Iron Ballista",
+        body: "Exhaust to deal two to a unit at a battlefield, every turn, alongside the bombs and without spending cards from hand. Entering exhausted is a big detriment, and it ends up a little too slow.",
+      },
+      {
+        card: "Whirlwind",
+        body: "Each player may return a unit to hand, starting with the next player. Nothing is targeted, so it bounces the units your spells cannot choose and helps against the anti spell decks.",
+      },
+      {
+        card: "Fizz, Trickster",
+        body: "Replays a spell of three or less from your trash. The spell density is there, but the deck is gear focused, and a purple power cost fights the heavy red eight and four split the Falling Stars and Seals want.",
+      },
+      {
+        card: "Switcheroo",
+        body: "Swap the might of two units at one battlefield. You want to play it from hand more than hide it, and with this many small units and two purple power to pay it is hard to play here. One for a more purple deck.",
+      },
+      {
+        card: "Lotus Trap",
+        body: "Double all damage a unit takes this turn: bombs, Falling Stars and combat. Morgana, Vindictive does a similar job slightly better, but if the format gets taller, this marks a big unit for death.",
+      },
+      {
+        card: "Star-Crossed",
+        body: "An easy slam dunk for the sideboard that might belong in the main deck. Plenty of your units are worth bouncing, it buys time against a big unit, and it pairs with Bewitching Spirit.",
+      },
+      {
+        card: "Shadows of the Past",
+        body: "Return two units from the trash. The cheap units you sacrifice for points come back late, when the Seals have you on high rune counts, and two of them can combo, especially around Shimmering Swimmer.",
+      },
+      {
+        card: "Lingering Animus",
+        body: "Enters ready if a friendly unit or gear died this turn, and wiping their board usually kills a bomb. Two energy to punish with a score, and with Pack of Wonders it can score both battlefields after a wipe. A niche one of over the two drop count.",
+      },
+      {
+        card: "An Offer You Can't Refuse",
+        body: "Two energy at action speed: kill a gear and its controller gets an exhausted Gold. A more pointed Acceptable Losses for a format full of gear, and it still pops your own bomb mid combat. Refused here, maybe wrongly.",
+      },
+    ],
+    question:
+      "That is the first 40 for Ziggs. Did I miss something, and what are you cooking up with the Hexplosives Expert?",
+  },
+  // Orianna, added 2026-10-16, sixth Radiance First 40. No script doc exists for
+  // this episode: the copy is condensed from Cas's verbatim mic transcript of
+  // the 10-16 recording (`video review/10-16 F40 Orianna/transcripts/
+  // orianna-verbatim.txt`; the show runs 06:08 to 30:54 of the source and every
+  // timestamp below is source time) and the card text read off the MAIN BOARD
+  // and MAYBE BOARD plates. Where the two disagree the card wins.
+  "f40-orianna": {
+    slug: "f40-orianna",
+    epithet: "Lady of Clockwork",
+    identity: {
+      archetype: "Gear midrange",
+      // No line in the episode rates the difficulty. Medium rather than Tricky:
+      // the Legend is one decision a turn (pay one, animate a gear) and the
+      // champion is a big early body; the depth is in the reaction-speed tricks
+      // (the Heron and Battle Preparations line at 16:27, the Cloth Armor bluff
+      // at 22:02) and in playing around a telegraphed Ball (12:48).
+      difficulty: "Medium",
+      short: [
+        "Every gear doubles as a unit",
+        "Three drop that defends at seven",
+        "Signature gear that replaces itself",
+      ],
+      // The 2.5 mean energy cost derives to Steady, which matches a list that
+      // plays for holds around a seven-drop Heron (29:47), so no override.
+    },
+    // Riot render from overlaysoftware/RESOURCES/LEGENDS-LARGE-CENTERED, cropped
+    // to its alpha box. She turns to her right (the viewer's left), so she is
+    // mirrored to face into the empty right half. cover_crop.py --face 0.36 0.00
+    // 0.59 0.16 --head-fraction 0.38 --flip
+    cover: { file: "Orianna.png", height: "238%", left: "-60%", top: "7%", flip: true },
+    hook: "Want to animate your gear and send them in as units? This is the Legend for you.",
+    strengths: [
+      {
+        title: "Every gear plays double duty",
+        body: "At the start of your Main Phase, pay one and a friendly gear becomes a unit with might equal to its energy cost. Every gear still does what its text says, and in a pinch it becomes a unit to conquer with, or to push over a hold when you have no accelerate unit. That lets the deck run far more gear than any deck normally would.",
+      },
+      {
+        title: "Strong early holds",
+        body: "Orianna, Exquisite is three energy for four might with Shield, so she defends at five. She deals no combat damage unless a friendly gear is at her battlefield, but an Equipment attached to her counts. Pair her with any attachment and she holds for seven or more very early, which lets you control the pace of the game and keeps aggressive decks from running you over.",
+      },
+      {
+        title: "Flexible game plans",
+        body: "Play her aggressively, or play a slower, hold-centric late game around Astral Heron, with The Ball drawing a card every time it moves to keep your hand stocked. Nobody has settled on the best way to build Orianna yet, which makes her an exciting deck building puzzle.",
+      },
+    ],
+    weaknesses: [
+      {
+        title: "Repeatable gear removal",
+        body: "Calm protects gear well, with Defy and Not So Fast. The problem is removal that keeps coming: a Brittle Steel that comes back from the trash, or an Adaptatron that kills a gear every time it conquers. In a deck built on gear, losing them all puts you heavily on the back foot.",
+      },
+      {
+        title: "Telegraphed power plays",
+        body: "The Ball has to be deployed one turn before it can be animated the next, so it sits at a battlefield in plain sight. If they contest that battlefield heavily, animating it starts a showdown you can lose, and leaving it alone risks them holding there, which kills a Deploy gear anyway. The Ball is strong enough to be worth it; you just have to find ways around the counterplay.",
+      },
+    ],
+    battlefields: [
+      {
+        card: "Ornn's Forge",
+        role: "Blind Battlefield",
+        body: "While you control it, the first gear you play each turn costs one less. Good for this deck going first or second, and often little use to most other decks. Strongest with the champion holding it early, where a one cost Equipment becomes free, but a two drop still gets value.",
+      },
+      {
+        card: "Forge of the Fluft",
+        role: "Going First",
+        body: "While you control it, your Legend can exhaust to attach an Equipment you control to a unit you control. This list equips again and again, even moving Equipment that pays off the turn it attaches, and the Legend's ability never exhausts her. It scales, so it could go blind, but it shines going first.",
+      },
+      {
+        card: "Veiled Temple",
+        role: "Going Second",
+        body: "When you conquer here, you may ready a friendly gear. Ready the animated gear that just conquered to send it back to base, or, with Ganking, on to conquer the other side. Going second, it sets up pushes over an opponent who went there, and double conquers all game.",
+      },
+    ],
+    core: [
+      {
+        title: "The Ball and what to animate",
+        cards: ["The Ball", "Frigid Jewel", "Mask of Foresight"],
+        body: "The Ball is the bread and butter. Deploy it to a battlefield and it replaces itself: when you play or move it, draw one or deal two to enemy units there. Next turn, animate it and Ganking moves it for another draw, or two damage across a stacked battlefield. Frigid Jewel and Mask of Foresight are the early targets: the Jewel gives plus two when you draw your second card each turn, and an animated Mask fights alone as a three.",
+      },
+      {
+        title: "Seven might on defense",
+        cards: ["Orianna, Exquisite", "Cloth Armor"],
+        body: "Orianna, Exquisite is three energy for four might with Shield, so she defends at five, but deals no combat damage unless a friendly gear is at her battlefield. An Equipment attached to her counts. Cloth Armor costs one, attaches at reaction speed with Quick-Draw and adds Shield 2, so she defends at seven. Holding the blind battlefield makes it free, so an attack into her is a blowout even when you look tapped out, and once people know, you can bluff it.",
+      },
+    ],
+    deck: [
+      {
+        title: "Astral Heron and Battle Preparations",
+        cards: ["Astral Heron", "Battle Preparations", "Sterak's Gage", "Brutalizer"],
+        body: "Astral Heron is why this is a Heron build: while it is at a battlefield, the first card you play each turn makes your next card cost two energy and two power less. Play a hidden card to trigger it, then Battle Preparations for free: show off a gear, which as Orianna you always have, give plus two, and ready two runes for more interaction. Sterak's Gage adds plus three, attaches at reaction speed on defense and re-equips to whatever you animate. Brutalizer gives plus three the turn it attaches, so you can conquer when you need to.",
+      },
+      {
+        title: "Finding the right gear",
+        cards: ["Command: Attack", "Patched Porobot", "Zhonya's Hourglass", "Back Off"],
+        body: "Command: Attack does two jobs. It moves a Deploy gear to a battlefield, so with two Balls out, move the one you did not animate for two damage, then move the animated one for two more. Or it looks at the top five and draws a gear: Brutalizer for plus three, Mask of Foresight for plus one, Sterak's Gage, or The Ball itself. Patched Porobot is the lone two drop unit, and with three other gear out it draws a card. Zhonya's Hourglass and Back Off are the hidden cards that switch Astral Heron on: the Hourglass protects the Heron or the Ball, and Back Off stuns and draws when played from hand.",
+      },
+      {
+        title: "Three of the best, and a Helm",
+        cards: ["Defy", "Discipline", "Stupefy", "Helm of Suppression"],
+        body: "Defy, Discipline and Stupefy at three each: three of the best cards in the game, and hard to leave out. Discipline and Stupefy each draw a card, which triggers Frigid Jewel, so an early animated gear can swing for a lot of might. Defy protects your gear, though the right count may depend on the meta. One Helm of Suppression makes opponents' spells cost one more, or one energy and one power more once empowered: an easy cut in some formats, and very tough for spell heavy decks.",
+      },
+    ],
+    // The MAYBE BOARD plate: ten singles the episode hands to the viewer,
+    // ordered here the way Cas groups them (pre-show 2:28 to 3:37, maybe board
+    // 24:54 to 30:15). Orianna, Mechanical Marvel is discussed as the other
+    // champion (9:00) and is not on the plate.
+    maybeboard: [
+      {
+        card: "Ornn, Forge God",
+        body: "Go further into gear with units that hold up on their own. Deflect 2, plus one might for each friendly gear, and Weaponmaster equips one of your Equipment to him on play at a discount. Hard to deal with, even for the gear destruction decks.",
+      },
+      {
+        card: "Plaza Guardian",
+        body: "Ten energy for eight might with Deflect, costing one less for each gear you control. Stack enough gear on your back line and it lands cheaply, and like Ornn, Forge God it is a hard unit to answer.",
+      },
+      {
+        card: "Spirit of the Forge",
+        body: "Return a friendly gear to hand as you play it and it enters ready with plus might equal to that gear's energy cost. Pick up an unanimated Ball and it is a ready nine might unit for six and a power, and the Ball's play trigger comes back. A pet card that may finally have a home.",
+      },
+      {
+        card: "Thousand-Tailed Watcher",
+        body: "Accelerate, and every enemy unit gets minus three might this turn, to a minimum of one. The control package with Bellows Breath for big wide boards like Kennen's, and moving a Ball afterwards deals two to every enemy unit there.",
+      },
+      {
+        card: "Bellows Breath",
+        body: "Deal one to up to three units at the same location, with Repeat to do it again. Alongside Thousand-Tailed Watcher it answers the wide boards that were hard to deal with before.",
+      },
+      {
+        card: "Jayce, Man of Progress",
+        body: "Kill a friendly gear when he enters, then play a gear costing up to seven from hand that turn, ignoring its energy cost. Blue green has none of the biggest gear to cheat, but trading a Gold, a Cloth Armor or a Porobot about to die for an early Ball is a cheeky one or two of.",
+      },
+      {
+        card: "Card Sharp",
+        body: "You and each opponent may make an exhausted Gold, and you get another for every opponent who does. Gold for Jayce, plus a funny turn one play going second: the Legend turns the Gold into a unit next turn for a double conquer. Probably not often, but fun.",
+      },
+      {
+        card: "Guardian Angel",
+        body: "Equip it to the animated Ball: if the Ball would die, Guardian Angel dies instead and the Ball is healed, exhausted and recalled. Other units can share the board without Zhonya's Hourglass misfiring, and it even saves the Ball from Thermo Beam.",
+      },
+      {
+        card: "Hush",
+        body: "Counter a spell with a power cost of two or more. That includes Thermo Beam, which red will reach for if Orianna turns out to be good.",
+      },
+      {
+        card: "Ornn, Blacksmith",
+        body: "When you play him or when he holds, look at the top four and draw a gear. A Heron list plays for holds, so he keeps drawing. A world exists where he fits this exact list; it came down to slots.",
+      },
+    ],
+    question:
+      "That is the first 40 for Orianna. What did I miss, and what are you cooking up with the Lady of Clockwork?",
+  },
+  // K'Sante, added 2026-10-17, seventh Radiance First 40. No script doc exists
+  // for this episode: the copy is condensed from Cas's verbatim mic transcript
+  // of the 10-17 recording (`video review/10-17 F40 KSante/transcripts/
+  // ksante-verbatim.txt`; the show runs 0:35 to 26:58 of the source, every
+  // timestamp below is source time, and the off-script stretches and the first
+  // outro take, 25:10 to 26:09, are ignored) and the card text read off the
+  // MAIN BOARD and MAYBE BOARD plates. Where the two disagree the card wins.
+  // The catalog's rules text for Irresistible Faefolk is wrong (it carries a
+  // "choose two units" fight effect); the printed card, on the plate, reads
+  // "When I move to a battlefield, you may move an enemy unit to that
+  // battlefield", and the copy follows the print.
+  "f40-ksante": {
+    slug: "f40-ksante",
+    epithet: "Pride of Nazumah",
+    identity: {
+      // "a lot more of a tempo-focused K'Sante build that wanted to play a lot
+      // more aggressively" (17:42), built to "lean into the legend ability"
+      // (6:29) by turning Shield into Assault.
+      archetype: "Shield tempo",
+      // No line in the episode rates the difficulty. Tricky rather than Medium:
+      // the plan is positional (pull enemies into a tank wall, steer damage with
+      // Tank, pivot units home and back in to re-trigger Armored Tusker and
+      // Irresistible Faefolk), the Legend has to pick one unit a turn, and the
+      // thin card draw (6:04) punishes a misstep.
+      difficulty: "Tricky",
+      short: [
+        "Big defense that attacks too",
+        "Pulls enemies into a tank wall",
+        "Champion that swings for ten",
+      ],
+      // The 2.44 mean energy cost derives to Steady, just over the 2.4 line for
+      // Fast. Cas calls the build tempo-focused, but it plays for holds behind
+      // Shield units (Grove going first, 7:28), so no override.
+    },
+    // Riot render from overlaysoftware/RESOURCES/LEGENDS-LARGE-CENTERED, cropped
+    // to its alpha box. He already turns toward the viewer's right, into the
+    // empty half, so no flip. cover_crop.py --face 0.605 0.085 0.735 0.23
+    // --head-fraction 0.36
+    cover: { file: "KSante.png", height: "248%", left: "-135%", top: "-13%" },
+    hook: "Is the best offense a good defense, or the other way around? K'Sante tries to do both.",
+    strengths: [
+      {
+        title: "Defense that turns into offense",
+        body: "The Legend pays one and exhausts to give a friendly unit Assault equal to its Shield. Defensive cards like Block, which gives Shield 3 and Tank, are above rate already, and now that Shield retakes battlefields on offense too, something Master Yi, the earlier Calm and Body Legend, always struggled with. The extra energy is the cost, but a deck that draws few cards often has energy to spare.",
+      },
+      {
+        title: "Checkmate board states",
+        body: "Plenty of strong defensive options, and plenty of cards that pull enemy units to your boards. When you defend with that much might, pulling units in and clearing them away is very hard for the opponent to play around, and it sets up attacks that are hard to answer. Calm's counterspells stop the spells that would break it up.",
+      },
+      {
+        title: "A champion that snowballs",
+        body: "K'Sante, Dauntless doubles the Shield of a unit at his battlefield when he attacks or defends, so even a little extra Shield snowballs. Give him a Nazuman Ntofo and his Shield goes from one to three, doubled to six: he defends at ten might, and with the Legend he attacks at ten too.",
+      },
+    ],
+    weaknesses: [
+      {
+        title: "Damage based removal",
+        body: "Units with high Shield tend to have low base might, and Shield does nothing against damage based removal, so spells like Falling Star take them out easily.",
+      },
+      {
+        title: "One big attacker",
+        body: "The Legend pumps one unit at a time, so K'Sante wants to attack with a single big unit rather than a wide board. That leaves him very exposed to single target answers: Star-Crossed, Rebuke, kill spells and stuns.",
+      },
+      {
+        title: "Card draw",
+        body: "The classic weakness of Calm and Body: drawing cards is something you have to find a way to supplement.",
+      },
+    ],
+    battlefields: [
+      {
+        card: "Amateur Recital",
+        role: "Blind Battlefield",
+        body: "When you hold here, you may move a unit at a battlefield to its base. The big Shield units protect themselves while they hold, then come home and attack the next turn with the Legend's ability, and every move home is one more trigger for the deck's on-move effects.",
+      },
+      {
+        card: "Grove of the God-Willow",
+        role: "Going First",
+        body: "When you hold here, draw 1. Card draw is the usual problem for Calm and Body, and going first this deck wants to move in early and confirm holds, so a card for every hold makes a ton of sense.",
+      },
+      {
+        card: "Kinkou Temple",
+        role: "Going Second",
+        body: "Units here with Tank have plus one might. With eight Tank units and a spell that hands out more, the bonus lands nearly every game, and basically no other deck gets any use out of it. A decent starting point among several ideas for going second.",
+      },
+    ],
+    core: [
+      {
+        title: "Shield, turned into Assault",
+        cards: ["K'Sante, Dauntless", "Nazuman Ntofo", "Ntofo Strikes"],
+        body: "The Legend pays one and exhausts to give a friendly unit Assault equal to its Shield. Nazuman Ntofo is nearly K'Sante's signature gear: Shield 2, equipped for an energy instead of a power. On K'Sante, Dauntless, who doubles a unit's Shield when he attacks or defends, that is ten might either way. Ntofo Strikes adds Shield 2 at action speed, then deals damage equal to its Shield to an enemy unit.",
+      },
+      {
+        title: "Pull them into the wall",
+        cards: ["Mutated Mouser", "Irresistible Faefolk", "Blitzcrank, Impassive", "Armored Tusker"],
+        body: "Tank steers the damage: Mutated Mouser, Armored Tusker and Blitzcrank, Impassive all carry it. Irresistible Faefolk pulls an enemy unit along when it moves to a battlefield, and Blitzcrank pulls one in when played to a battlefield, then returns to hand when he holds. Armored Tusker deals damage equal to its Shield whenever it moves, even home: three on its own, five with a Nazuman Ntofo.",
+      },
+    ],
+    deck: [
+      {
+        title: "More Shield, more Tank",
+        cards: ["Towering Combatant", "Block", "Charm", "Nidalee, Cat Form"],
+        body: "Towering Combatant is another Shield 2 Tank body. Block is hidden, gives Shield 3 and Tank at action speed, and decides where their damage goes, or turns into Assault on offense. Charm is the cheap spell that moves an enemy unit into the wall. Nidalee, Cat Form is the card draw answer: ambush her into a fight behind the tanks, which take the damage first, and she wins the combat and draws.",
+      },
+      {
+        title: "Pivots and card flow",
+        cards: ["Stoic Ferryman", "First Mate", "Scuttle Crab", "Discipline"],
+        body: "Stoic Ferryman is an above rate four drop that defends at five and attacks for five with the Legend. Played to a battlefield, it sends a big unit there home to conquer the other side, or resets Irresistible Faefolk to pull again. First Mate readies another unit, so even after they hold or clear your board, play a unit and push it straight in. Scuttle Crab and Discipline each draw a card, which this deck always wants.",
+      },
+      {
+        title: "A counter and the one ofs",
+        cards: ["Defy", "Back Off", "Onslaught", "Punch First"],
+        body: "Defy is the Calm counterspell that protects the setup. One Back Off adds hidden diversity next to Block: stun a unit, and draw when played from hand. One Onslaught for plus six to break larger boards, and its Flow makes it two cards in one. One Punch First: incredibly strong, but its two Body power fights a deck that needs five or six Calm runes to land K'Sante, Dauntless on turn two.",
+      },
+    ],
+    // The MAYBE BOARD plate: ten singles the episode hands to the viewer,
+    // ordered here the way Cas walks them (16:59 to 25:10). K'Sante, Courageous
+    // is discussed as the other champion (3:20) and is not on the plate.
+    maybeboard: [
+      {
+        card: "Astral Heron",
+        body: "Worth considering in any K'Sante build, leaning a little heavier on hidden cards to switch it on, with Zhonya's Hourglass alongside the Heron package. The best K'Sante builds may well end up built around it.",
+      },
+      {
+        card: "Rengar, Trophy Hunter",
+        body: "A classically strong Body card: Ambush, and he can be played to a battlefield with enemy units even when you have none there. A way back onto the board when you fall behind, and any Body deck should at least consider him.",
+      },
+      {
+        card: "Not So Fast",
+        body: "Feels almost necessary, in the sideboard or the main deck. It answers the damage removal the deck is weak to, like Falling Star, and the cards that beat a single big unit: Rebuke, Switcheroo and Star-Crossed. Probably a slam dunk.",
+      },
+      {
+        card: "Ruin Runner",
+        body: "Five might for six that cannot be chosen by enemy spells and abilities, so it dodges the removal and single target answers the deck is weak to. Even to an extent, a card for any K'Sante build.",
+      },
+      {
+        card: "Hunting Blind",
+        body: "One of Radiance's new Deploy gear: when you play it, move an enemy unit to its battlefield, and friendly units there have Shield 2 for as long as it stays. A pseudo charm that sticks around, but a deck that draws few cards gets into trouble drawing Blinds without enough units. Could be a one of.",
+      },
+      {
+        card: "Iascylla",
+        body: "When she holds, at the start of your next Main Phase, move an enemy unit to her battlefield: hide her behind the tanks and pull something in every turn. Too often a worse Blitzcrank, Impassive, though. Seven energy for six might falls behind on tempo, so she is for locking out a game you are already winning.",
+      },
+      {
+        card: "Yuumi, Magical Cat",
+        body: "When she attacks or defends, another unit there gets plus three might and Tank, so a big Shield unit without Tank, like K'Sante, Dauntless, becomes the wall. The power cost is what kills her, and four energy with no power cost would have been the better deal.",
+      },
+      {
+        card: "Staunch Survivor",
+        body: "Assault 2 and Shield 2 on a two drop, so with the Legend she swings for six. Spending power on turn one is hard, so in a lower curve tempo K'Sante she is a turn two or three play that builds might on board while you keep energy up for tricks.",
+      },
+      {
+        card: "Consult the Heavens",
+        body: "One energy at reaction speed for Shield 2, which turns into Assault on offense, and Predict smooths the draws. But a deck that draws few cards and already runs Defy and Charm runs out of steam on a hand of one energy tricks.",
+      },
+      {
+        card: "Stalwart Goatherd",
+        body: "A main deck answer to gear: Shield 2, and when you play it, kill a gear costing four or less, which covers almost any Equipment and plenty of the format's best gear. Still an on-rate unit for K'Sante on offense and defense.",
+      },
+    ],
+    question:
+      "That is the first 40 for K'Sante. What did I miss, and what does the best Pride of Nazumah build look like to you?",
+  },
 };
 
 export function first40For(slug: string): First40Content | undefined {

@@ -47,6 +47,9 @@ function audioCutFilters(): string {
 async function main() {
   const [mode, ...rest] = process.argv.slice(2);
   const serveUrl = await bundle({ entryPoint: path.join(process.cwd(), "src", "remotion", "index.ts") });
+  // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   const composition = await selectComposition({ serveUrl, id: ID, inputProps: {} });
 
   if (mode === "stills") {

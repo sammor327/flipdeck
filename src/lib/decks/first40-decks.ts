@@ -520,4 +520,126 @@ export const FIRST40_DECKS: AuthoredDeck[] = [
     ],
     sideboard: [],
   },
+  // Ziggs, added 2026-10-16, fifth Radiance First 40. Source of truth is the
+  // MAIN BOARD autodeck plate on screen in Output 1 of the 10-14 recording
+  // (`video review/10-14 F40 Ziggs/`, plate at 18:07 of the source, grabbed
+  // full resolution as work/assets/plate_main_1087.png), read card by card; no
+  // decklist txt and no script doc exist for this episode. Runes read off the
+  // plate footer: 8 Fury, 4 Chaos. The host's own counts agree where he gives
+  // them: Falling Star "the full three of", one copy each of Piercing Light and
+  // Hexplosive Minefield. The MAYBE BOARD plate (23:08) shows ten singles,
+  // carried as maybeboard copy in first40.ts rather than as a sideboard.
+  {
+    slug: "f40-ziggs",
+    name: "Ziggs",
+    legend: "Ziggs, Hexplosives Expert",
+    champion: "Ziggs, Explosive",
+    battlefields: ["Void Gate", "Forbidding Waste", "Rakelstake"],
+    runes: [
+      ["Fury", 8],
+      ["Chaos", 4],
+    ],
+    main: [
+      ["Amateur Demolitionist", 3],
+      ["Bilgewater Tracker", 3],
+      ["Detonate", 3],
+      ["Falling Star", 3],
+      ["Pack of Wonders", 3],
+      ["Seal of Rage", 3],
+      ["Shimmering Swimmer", 3],
+      ["Treasure Trove", 3],
+      ["Acceptable Losses", 2],
+      ["Bewitching Spirit", 2],
+      ["Ekko, Revolutionary", 2],
+      ["Runeblade Anvil", 2],
+      ["The List", 2],
+      ["Detonation Amplifier", 1],
+      ["Hexplosive Minefield", 1],
+      ["Morgana, Vindictive", 1],
+      ["Piercing Light", 1],
+      ["Satchel Charge", 1],
+    ],
+    sideboard: [],
+  },
+  // Orianna, added 2026-10-16, sixth Radiance First 40. Source of truth is the
+  // MAIN BOARD autodeck plate on screen in Output 1 of the 10-16 3:53 PM
+  // recording (`video review/10-16 F40 Orianna/`, plate at 23:00 of the source,
+  // grabbed full resolution as work/assets/plate_1380.png), read card by card
+  // into DECKLIST.txt beside it; no script doc exists for this episode. Runes
+  // read off the plate footer: 8 Calm, 4 Mind. The host's own counts agree where
+  // he gives them: Defy, Discipline and Stupefy at three each (24:10), one Helm
+  // of Suppression (23:47). The MAYBE BOARD plate (25:00) shows ten singles,
+  // carried as maybeboard copy in first40.ts rather than as a sideboard.
+  {
+    slug: "f40-orianna",
+    name: "Orianna",
+    legend: "Orianna, Lady of Clockwork",
+    champion: "Orianna, Exquisite",
+    battlefields: ["Ornn's Forge", "Forge of the Fluft", "Veiled Temple"],
+    runes: [
+      ["Calm", 8],
+      ["Mind", 4],
+    ],
+    main: [
+      ["Astral Heron", 3],
+      ["Battle Preparations", 3],
+      ["Cloth Armor", 3],
+      ["Defy", 3],
+      ["Discipline", 3],
+      ["Patched Porobot", 3],
+      ["Stupefy", 3],
+      ["The Ball", 3],
+      ["Back Off", 2],
+      ["Brutalizer", 2],
+      ["Command: Attack", 2],
+      ["Frigid Jewel", 2],
+      ["Mask of Foresight", 2],
+      ["Sterak's Gage", 2],
+      ["Zhonya's Hourglass", 2],
+      ["Helm of Suppression", 1],
+    ],
+    sideboard: [],
+  },
+  // K'Sante, added 2026-10-17, seventh Radiance First 40. Source of truth is the
+  // MAIN BOARD autodeck plate on screen in Output 1 of the 10-17 4:44 PM
+  // recording (`video review/10-17 F40 KSante/`, plate at 15:00 of the source,
+  // grabbed full resolution as work/plate_900.png), read card by card into
+  // DECKLIST.txt beside it; no script doc exists for this episode. Runes read
+  // off the plate footer: 6 Calm, 6 Body. The host's own counts agree where he
+  // gives them: one each of Onslaught, Back Off and Punch First (14:59 to
+  // 15:30), Nidalee trimmed from three (14:27). The MAYBE BOARD plate (23:00,
+  // work/plate_1380.png) shows ten singles, carried as maybeboard copy in
+  // first40.ts rather than as a sideboard.
+  {
+    slug: "f40-ksante",
+    name: "K'Sante",
+    legend: "K'Sante, Pride of Nazumah",
+    champion: "K'Sante, Dauntless",
+    battlefields: ["Amateur Recital", "Grove of the God-Willow", "Kinkou Temple"],
+    runes: [
+      ["Calm", 6],
+      ["Body", 6],
+    ],
+    main: [
+      ["Block", 3],
+      ["Defy", 3],
+      ["Discipline", 3],
+      ["Irresistible Faefolk", 3],
+      ["Mutated Mouser", 3],
+      ["Nazuman Ntofo", 3],
+      ["Ntofo Strikes", 3],
+      ["Armored Tusker", 2],
+      ["Charm", 2],
+      ["First Mate", 2],
+      ["Nidalee, Cat Form", 2],
+      ["Scuttle Crab", 2],
+      ["Stoic Ferryman", 2],
+      ["Towering Combatant", 2],
+      ["Back Off", 1],
+      ["Blitzcrank, Impassive", 1],
+      ["Onslaught", 1],
+      ["Punch First", 1],
+    ],
+    sideboard: [],
+  },
 ];

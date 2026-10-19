@@ -11,7 +11,7 @@
 //
 // Stills sample each graphic's settled frame (see settledFrame in timeline.ts),
 // so the PNG is the graphic with every element landed and nothing mid-fade.
-import { mkdirSync, statSync } from "fs";
+import { mkdirSync, rmSync, statSync } from "fs";
 import path from "path";
 import { frames, GRAPHICS, settledFrame, type GraphicId } from "../../src/remotion/wpnews/timeline";
 
@@ -58,6 +58,9 @@ async function main() {
   mkdirSync(OUT_DIR, { recursive: true });
   console.log("bundling…");
   const serveUrl = await bundle({ entryPoint: ENTRY });
+  // bundle() copies ALL of public/ (12 GB by Oct 2026) into %TEMP% and never
+  // removes it; a batch of renders filled C: to 0 bytes on 2026-10-15
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
 
   const suffix = opts.vertical ? "-vertical" : "";
   console.log(`${targets.length} graphic(s) → ${path.relative(process.cwd(), OUT_DIR)}`);
