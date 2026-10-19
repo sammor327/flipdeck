@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 582.6 1000">
+  <defs>
+    <style>
+      .st0 { fill: #fff; }
+      .st1 { fill: url(#linear-gradient); }
+    </style>
+    <linearGradient id="linear-gradient" x1="588.8" y1="801.4" x2="71.9" y2="284.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#11b6fb"/>
+      <stop offset="1" stop-color="#1bef19"/>
+    </linearGradient>
+  </defs>
+  <polygon class="st1" points="84 865.6 0 538.6 94.4 579.1 174.8 472 165.4 399.4 356.5 0 356.5 373.9 371.7 391.1 449.8 317.8 528.7 586.5 582.6 604.1 541.4 848.8 307.3 1000 84 865.6"/>
+  <polygon class="st0" points="305.6 224 217.7 407.7 227.9 485.9 137.8 605.9 140.6 654.2 74.9 626 128.1 832.8 306.4 940.1 495 818.3 525.2 638.8 339.1 578.1 244 653.1 233.3 743.7 270.9 798.4 347.4 796.5 389.7 753.3 392.9 707.1 369.8 699.8 341.8 727.7 357.6 741 275.7 755.9 277.4 673.1 293.3 686.6 352 631.4 451.2 664.6 447.5 773.6 375 856.5 236 856.6 167.7 759.5 184.1 621.3 329.2 507.2 465.3 551 424.4 411.5 368.4 464 305.6 393.1 305.6 224"/>
+</svg>
