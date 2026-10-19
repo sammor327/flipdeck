@@ -1,0 +1,293 @@
+"""The cut lists of a project, as segment tables -> v1.json, v2.json, v3.json in the project folder.
+Copy this file into the project folder as cuts.py, replace the tables, run it there: py -3.14 cuts.py
+
+Segment: seg(in, out, angle, focus, note[, mode], **extra); times are SOURCE seconds (the cam clock).
+  angle  a key of project.json "angles" (the overhead gets the SS sidebar, everything else the score bug)
+  focus  a team key ("A", "B": that team at 0 dB, the other at -9 dB), "all", "host", "table"; or levels={...} per stem
+  mode   "faces" on the overhead puts the four live face windows in the SS holders (webcam mode)
+  flySide "L"/"R" forces the fly-in side (team cams: use the side away from the players)
+The worked example below is C9 ARAM Game 2 (2026-10-18): a Broadcast cut, a Tight cut and a Faces cut.
+"""
+import json, os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def seg(a, b, angle, focus, note, mode=None, **kw):
+    d = {"in": a, "out": b, "angle": angle, "focus": focus, "note": note}
+    if mode:
+        d["mode"] = mode
+    d.update(kw)
+    return d
+
+
+# why a stretch is worth showing, keyed by its SOURCE in point (listed in the notes/README when a segment starts there)
+HIGHLIGHTS = {
+    2255.0: "Nack's Punch First: the team talks itself into it, Bam, I did the thing; then Abandon from across the table",
+    2322.0: "Mr. Punch First, I've got a response: the score bug, the fly-in and the room reaction in one shot",
+    2606.0: "Kangas: we could have ended your entire career, the villain of the table, while the 2-2 pip lands",
+    2790.0: "We cooked, solved game, we've got the loop, then the overhead shows 3-3 and 4-3 ticking up",
+    2906.0: "Prismat reasons out loud that Abandon is out of the pool, then Falling Star flies in",
+    3083.0: "Scuttle Crab draws Ravenbloom Conservatory: the battlefield panel swaps live on the sidebar",
+    3599.0: "Smoke it, wait, Ahri math, not a friendly battle, we're cooking: a whole decision in 45 seconds",
+    3880.0: "Eight, then Miss Fortune ganks Power Nexus for nine: the sidebar does the storytelling",
+    4150.5: "Conquer Treasure Hoard and you win, then the Nack and Yamato gambit on their own cam",
+    4252.0: "Kangas: the thing I've been building towards since frame one; Elder Dragon lands on the overhead",
+    4316.0: "Nack: Elder Dragon, are you kidding me; the gambit did not pay off",
+    4636.0: "Greyback-ing our own Elder Dragon because it's funny; six minutes to finish the game",
+    5064.0: "If I eat this Elder do we still win? Brynn, Greyback, throw it in; GG 11-10 on the overhead",
+}
+
+R = {"flySide": "R"}   # team cams: fly in on the right, away from the players
+
+# ------------------------------------------------------------------------------------------ V1 BROADCAST
+V1 = [
+    seg(837.5, 896.5, "table", "cas", "Cas: everybody plays ARAM, so we play ARAM in Riftbound"),
+    seg(897.0, 924.2, "priskan", "B", "Prismat and Kangas introduce themselves", **R),
+    seg(924.3, 963.8, "nackyam", "A", "Nack (Mr. Punch First) and Yamato introduce themselves", **R),
+    seg(964.0, 976.5, "table", "cas", "home field advantage for Yamato; three legends each"),
+    seg(995.0, 1030.0, "nackyam", "A", "N&Y: ours are not that great; highest floor", **R),
+    seg(1058.5, 1074.0, "nackyam", "A", "Nack takes Irelia so he can ready things", **R),
+    seg(1074.0, 1078.8, "table", "cas", "flip your legends"),
+    seg(1079.0, 1098.0, "priskan", "B", "Prismat: Lee Sin, buffing; Kangas: Darius over Azir and Lucian", **R),
+    seg(1112.0, 1145.5, "table", "table", "battlefields: one random card each; roll to go first"),
+    seg(1153.0, 1170.5, "nackyam", "A", "the roll: high or low; we're cooked", **R),
+    seg(1186.0, 1207.5, "overhead", "all", "going first costs you your battlefield; Power Nexus and The Academy"),
+    seg(1619.0, 1637.0, "table", "cas", "Yamato goes first; extra draw, no chosen champion"),
+    seg(1638.0, 1652.5, "overhead", "all", "turn one: one card out of the whole stack and we got that one"),
+    seg(1708.0, 1730.5, "nackyam", "A", "Nack swaps a battlefield, opens Noxian Demolitionist", **R),
+    seg(1742.0, 1768.0, "priskan", "B", "Prismat: Tideturner, the buff giver; switch places with the Poro?", **R),
+    seg(1786.0, 1822.5, "nackyam", "A", "Yamato: Tornado Warrior, then Guardian Angel on it", **R),
+    seg(1821.0, 1876.0, "priskan", "B", "Kangas and Prismat read the Treasure Hoard line; Lightning Rush", **R),
+    seg(1876.0, 1906.0, "overhead", "all", "Cas rules on Lightning Rush: just playing Kennen now"),
+    seg(1906.0, 1948.5, "priskan", "B", "discard Acceptable Losses, Darius value into Jayce", **R),
+    seg(1948.5, 1976.0, "overhead", "all", "no Vanguard Armory, no deck building at all; it goes to 11"),
+    seg(1993.0, 2012.5, "nackyam", "A", "Nack: Symbol of the Solari, who knows what this is", **R),
+    seg(2022.0, 2064.0, "priskan", "B", "P&K: go to Treasure Hoard, turn him into gold on a point", **R),
+    seg(2064.0, 2082.0, "overhead", "all", "first point on the board, 0-1"),
+    seg(2081.5, 2104.0, "table", "cas", "ARAM Mayhem: augment selection, a second legend"),
+    seg(2102.0, 2119.5, "priskan", "B", "P&K pick: I wish I got this", **R),
+    seg(2119.5, 2143.0, "nackyam", "A", "N&Y pick: I can do it every turn with this card", **R),
+    seg(2152.5, 2178.5, "table", "table", "reveal: Kai'Sa, Ahri, Renekton, Miss Fortune; Irelia with MF"),
+    seg(2224.0, 2241.5, "nackyam", "A", "Yamato swings four into two, grabs a gold: 1-1", **R),
+    seg(2255.0, 2273.0, "nackyam", "A", "Nack: are we doing it? Bam. I did the thing", **R),
+    seg(2273.0, 2323.0, "priskan", "B", "P&K read the bluff: it's Punch First; we're going to Abandon", **R),
+    seg(2322.0, 2345.5, "table", "table", "Mr. Punch First, I've got a response: Abandon"),
+    seg(2345.5, 2386.5, "overhead", "all", "predicting the draw; Kangas conquers, 1-2"),
+    seg(2507.0, 2562.0, "nackyam", "A", "Nack: Black Rose Dignitary swinging seven, Ahri math", **R),
+    seg(2560.0, 2576.5, "priskan", "B", "Kangas: six on three, do I care if it dies?", **R),
+    seg(2589.0, 2606.0, "overhead", "all", "Prismat: if you do nothing and lose the board, that's fine"),
+    seg(2606.0, 2650.5, "priskan", "B", "we could have ended your career: the villain of the table; 2-2", **R),
+    seg(2658.0, 2683.0, "table", "cas", "five on five; slow play call"),
+    seg(2683.0, 2716.5, "nackyam", "A", "Nack burns a rune to ready Irelia; it happens again", **R),
+    seg(2722.0, 2768.0, "priskan", "B", "P&K: they go to three, then four, and we have nothing", **R),
+    seg(2790.0, 2832.0, "nackyam", "A", "we cooked, solved game, we've got the loop; Dr. Strange", **R),
+    seg(2832.0, 2866.5, "overhead", "all", "conquer to three, Power Nexus to four"),
+    seg(2906.0, 2944.0, "priskan", "B", "Prismat: Jayce, then two and two power for Falling Star", **R),
+    seg(2944.0, 2984.5, "overhead", "all", "I know Abandon is out of the pool: Tornado Warrior and Demolitionist die"),
+    seg(3036.0, 3050.0, "priskan", "B", "Kangas: Lightning Rush again, playing Kennen", **R),
+    seg(3050.0, 3058.0, "nackyam", "A", "Yamato: I'm ready for them to say it's a prank", **R),
+    seg(3058.0, 3068.0, "priskan", "B", "discard Darius and Sandstone Chimera", **R),
+    seg(3083.0, 3100.0, "priskan", "B", "Scuttle Crab draws Ravenbloom Conservatory, swap out Orangeforge", **R),
+    seg(3100.0, 3135.5, "overhead", "all", "five might on three; we allow it; 4-4"),
+    seg(3137.0, 3158.0, "table", "table", "a hidden card: what's the range?"),
+    seg(3244.0, 3262.5, "table", "cas", "Yamato's hard out: 20 minutes to finish"),
+    seg(3290.0, 3330.0, "nackyam", "A", "Nack: plus three, Irelia, ready, go; go to five", **R),
+    seg(3330.0, 3350.0, "overhead", "all", "and a second unit in: 6-4"),
+    seg(3364.0, 3395.0, "priskan", "B", "P&K: both from Bilgewater; take out the Rex", **R),
+    seg(3395.0, 3406.5, "overhead", "all", "Vanguard Captain, two recruits"),
+    seg(3406.5, 3428.0, "priskan", "B", "The List on Bilgewater; Jayce readies the Captain", **R),
+    seg(3428.0, 3482.0, "overhead", "all", "Jayce goes in as a seven: board cleared, 6-5"),
+    seg(3514.0, 3532.5, "table", "cas", "augment time: everybody up to three legends"),
+    seg(3555.0, 3575.5, "table", "table", "Nasus, Draven, Kha'Zix, Rek'Sai; shout out to the Void"),
+    seg(3599.0, 3645.5, "nackyam", "A", "we smoke it; wait, Ahri math; not a friendly battle: we're cooking", **R),
+    seg(3645.5, 3672.5, "overhead", "all", "Rek'Sai trigger: seven; cannot afford it"),
+    seg(3698.0, 3760.0, "priskan", "B", "Kangas: discard for a bird, I'm always playing Gutter Palace", **R),
+    seg(3760.0, 3785.5, "overhead", "all", "conquer for a point, 7-7; Maduli the gatekeeper"),
+    seg(3794.0, 3838.5, "nackyam", "A", "Nack: Pit Rookie, buffed; when I win combat I get experience", **R),
+    seg(3880.0, 3928.5, "overhead", "all", "we go to eight; gank Power Nexus with Miss Fortune: nine"),
+    seg(3944.0, 3958.0, "nackyam", "A", "all the OP cards have made an appearance", **R),
+    seg(3958.0, 4005.0, "priskan", "B", "Prismat: they win next turn if we do nothing; we have our play", **R),
+    seg(4004.0, 4062.0, "overhead", "all", "do both; Punch First into the discard; that's the Punch First guy"),
+    seg(4062.0, 4085.5, "nackyam", "A", "Nack: Monster Harpoon, we're killing each other", **R),
+    seg(4085.5, 4100.5, "priskan", "B", "that barely keeps us alive; why did I think he had one up?", **R),
+    seg(4139.0, 4150.5, "table", "cas", "play around Gust, play around Hextech Ray"),
+    seg(4150.5, 4177.0, "overhead", "all", "conquer Treasure Hoard this turn and you win"),
+    seg(4177.0, 4212.5, "nackyam", "A", "the Nack and Yamato gambit: Promising Future", **R),
+    seg(4212.5, 4250.5, "overhead", "all", "look at five; no accelerate; Akali comes in empowered"),
+    seg(4252.0, 4296.5, "priskan", "B", "Kangas: the thing I've been building towards since frame one", **R),
+    seg(4296.5, 4320.5, "overhead", "all", "Elder Dragon: a unit at every location"),
+    seg(4316.0, 4345.5, "nackyam", "A", "Nack: Elder Dragon, are you kidding me; the gambit did not pay off", **R),
+    seg(4341.0, 4363.0, "overhead", "all", "into the Conservatory: 10-8"),
+    seg(4380.0, 4392.5, "priskan", "B", "if we can win with Gutter Palace, what a way to end it", **R),
+    seg(4385.0, 4425.5, "nackyam", "A", "Nack digs: Detonate, Void Rush, looking for an Elder answer", **R),
+    seg(4443.0, 4468.5, "table", "cas", "11:30; the immortal Soraka"),
+    seg(4560.0, 4615.0, "nackyam", "A", "Heart of Dark Ice, swing for six at the Jayce; we almost had him", **R),
+    seg(4636.0, 4668.5, "priskan", "B", "for the content: hold it up, it would be hilarious", **R),
+    seg(4668.5, 4690.5, "table", "table", "imagine the clip; that would have been cinema"),
+    seg(4704.5, 4716.0, "priskan", "B", "how much are you willing to offer us to kill our own Elder Dragon?", **R),
+    seg(4722.0, 4731.0, "table", "cas", "six minutes to finish the game"),
+    seg(4855.0, 4880.5, "priskan", "B", "ten runes, eleven energy; we're gonna Invert Timelines", **R),
+    seg(4880.5, 4925.0, "overhead", "all", "everyone gets a new hand, two battlefields; I have no runes"),
+    seg(4925.0, 4962.5, "priskan", "B", "Kangas: we go here, and here: 10-10", **R),
+    seg(5003.0, 5016.5, "nackyam", "A", "N&Y: set up a hold, send it in there", **R),
+    seg(5010.0, 5022.5, "priskan", "B", "they're gonna try to hold; anything that helps against holds?", **R),
+    seg(5022.5, 5035.5, "nackyam", "A", "Nack: I'll go three, choose her with ganking", **R),
+    seg(5048.0, 5064.0, "priskan", "B", "what card at two energy wins you the game? I have to pass", **R),
+    seg(5064.0, 5095.0, "priskan", "B", "if I eat this Elder do we still win? Brynn, buff the Greyback, throw it in", **R),
+    seg(5095.0, 5112.0, "overhead", "all", "GG: 11-10, Prismat and Kangas"),
+    seg(5112.0, 5127.0, "table", "table", "handshakes: Elder Dragon, Lightning Rush"),
+    seg(5131.5, 5200.5, "table", "cas", "outro: ARAM Mayhem, Club 9, see you on the next one"),
+]
+
+# ------------------------------------------------------------------------------------------ V2 TIGHT
+TA = {"levels": {"Nack": 1.0, "Yamato": 1.0, "Prismat": 0.22, "Kangas": 0.22, "Cas": 0.8}}
+TB = {"levels": {"Nack": 0.22, "Yamato": 0.22, "Prismat": 1.0, "Kangas": 1.0, "Cas": 0.8}}
+V2 = [
+    seg(866.0, 896.5, "table", "cas", "everybody plays ARAM; 300 random cards; 2v2"),
+    seg(1074.0, 1078.8, "table", "cas", "flip your legends"),
+    seg(1079.0, 1091.0, "priskan", "B", "Lee Sin to buff; Darius", **R, **TB),
+    seg(1058.5, 1068.0, "nackyam", "A", "Irelia so I can ready stuff", **R, **TA),
+    seg(1619.0, 1630.0, "table", "cas", "Yamato goes first"),
+    seg(1865.0, 1880.0, "priskan", "B", "Lightning Rush: playing Kennen now", **R, **TB),
+    seg(2051.0, 2064.0, "priskan", "B", "go here, we're at one point", **R, **TB),
+    seg(2064.0, 2074.0, "overhead", "all", "0-1"),
+    seg(2152.5, 2172.0, "table", "table", "augment reveal: Irelia with MF"),
+    seg(2255.0, 2273.0, "nackyam", "A", "Bam, I did the thing", **R, **TA),
+    seg(2322.0, 2345.5, "table", "table", "Mr. Punch First, I've got a response: Abandon"),
+    seg(2629.0, 2650.5, "priskan", "B", "we could have ended your career; villain of the table", **R, **TB),
+    seg(2800.0, 2832.0, "nackyam", "A", "we cooked, solved game, the loop", **R, **TA),
+    seg(2832.0, 2860.0, "overhead", "all", "conquer to three, Power Nexus to four"),
+    seg(2924.0, 2944.0, "priskan", "B", "Jayce, two and two power for Falling Star", **R, **TB),
+    seg(2944.0, 2972.0, "overhead", "all", "Abandon is out of the pool: both units die"),
+    seg(3083.0, 3100.0, "priskan", "B", "Scuttle Crab finds Ravenbloom Conservatory", **R, **TB),
+    seg(3100.0, 3130.0, "overhead", "all", "five might on three: 4-4"),
+    seg(3305.0, 3330.0, "nackyam", "A", "Irelia, ready, go; go to five", **R, **TA),
+    seg(3428.0, 3482.0, "overhead", "all", "Jayce in as a seven: board cleared, 6-5"),
+    seg(3514.0, 3528.0, "table", "cas", "augment two"),
+    seg(3611.0, 3645.5, "nackyam", "A", "smoke it; Ahri math; we're cooking", **R, **TA),
+    seg(3736.0, 3760.0, "priskan", "B", "always playing Gutter Palace; conquer for a point", **R, **TB),
+    seg(3884.0, 3928.5, "overhead", "all", "eight, then gank Power Nexus: nine"),
+    seg(3958.0, 3980.0, "priskan", "B", "they win next turn if we do nothing", **R, **TB),
+    seg(4024.0, 4062.0, "overhead", "all", "do both; Punch First into the discard"),
+    seg(4062.0, 4085.5, "nackyam", "A", "Monster Harpoon: we're killing each other", **R, **TA),
+    seg(4150.5, 4177.0, "overhead", "all", "conquer Treasure Hoard and you win"),
+    seg(4177.0, 4212.5, "nackyam", "A", "the Nack and Yamato gambit", **R, **TA),
+    seg(4212.5, 4250.5, "overhead", "all", "no accelerate; Akali"),
+    seg(4262.0, 4296.5, "priskan", "B", "the thing I've been building towards all game", **R, **TB),
+    seg(4296.5, 4320.5, "overhead", "all", "Elder Dragon"),
+    seg(4316.0, 4345.5, "nackyam", "A", "the gambit did not pay off", **R, **TA),
+    seg(4341.0, 4363.0, "overhead", "all", "10-8"),
+    seg(4385.0, 4412.0, "nackyam", "A", "Detonate, Void Rush: an Elder answer", **R, **TA),
+    seg(4590.0, 4615.0, "nackyam", "A", "kill the Jayce; we almost had him", **R, **TA),
+    seg(4688.0, 4716.0, "priskan", "B", "Greyback-ing our own Elder Dragon because it's funny", **R, **TB),
+    seg(4722.0, 4731.0, "table", "cas", "six minutes to finish the game"),
+    seg(4874.0, 4925.0, "overhead", "all", "Invert Timelines: new hands, two battlefields"),
+    seg(4930.0, 4962.5, "priskan", "B", "here, and here: 10-10", **R, **TB),
+    seg(5048.0, 5064.0, "priskan", "B", "what card at two energy wins the game?", **R, **TB),
+    seg(5064.0, 5095.0, "priskan", "B", "eat the Elder? Brynn, Greyback, throw it in", **R, **TB),
+    seg(5095.0, 5112.0, "overhead", "all", "GG, 11-10"),
+    seg(5131.5, 5152.0, "table", "cas", "outro: ARAM Mayhem"),
+    seg(5193.0, 5200.5, "table", "cas", "see you on the next one"),
+]
+
+# ------------------------------------------------------------------------------------------ V3 FACES
+F = "faces"
+V3 = [
+    seg(837.5, 896.5, "table", "cas", "Cas: everybody plays ARAM"),
+    seg(897.0, 963.8, "table", "table", "the four introduce themselves (whole table)"),
+    seg(964.0, 976.5, "table", "cas", "three legends each"),
+    seg(995.0, 1030.0, "overhead", "A", "N&Y deliberate (faces)", F),
+    seg(1058.5, 1078.8, "overhead", "A", "Irelia; flip", F),
+    seg(1079.0, 1098.0, "overhead", "B", "Lee Sin, Darius", F),
+    seg(1112.0, 1145.5, "overhead", "all", "battlefields, roll", F),
+    seg(1186.0, 1207.5, "overhead", "all", "going first costs a battlefield", F),
+    seg(1619.0, 1652.5, "overhead", "all", "Yamato goes first; turn one", F),
+    seg(1708.0, 1730.5, "overhead", "A", "Noxian Demolitionist", F),
+    seg(1742.0, 1768.0, "overhead", "B", "Tideturner, buff giver", F),
+    seg(1786.0, 1822.5, "overhead", "A", "Tornado Warrior, Guardian Angel", F),
+    seg(1821.0, 1906.0, "overhead", "B", "Treasure Hoard line; Lightning Rush; the ruling", F),
+    seg(1906.0, 1976.0, "overhead", "B", "Darius value into Jayce; it goes to 11", F),
+    seg(1993.0, 2012.5, "overhead", "A", "Symbol of the Solari", F),
+    seg(2022.0, 2082.0, "overhead", "B", "go to Treasure Hoard: 0-1", F),
+    seg(2081.5, 2104.0, "table", "cas", "augment selection"),
+    seg(2102.0, 2143.0, "overhead", "all", "both teams pick (faces)", F),
+    seg(2152.5, 2178.5, "table", "table", "reveal"),
+    seg(2224.0, 2241.5, "overhead", "A", "1-1", F),
+    seg(2255.0, 2273.0, "nackyam", "A", "Bam. I did the thing", **R),
+    seg(2273.0, 2323.0, "overhead", "B", "P&K read the bluff; Abandon", F),
+    seg(2322.0, 2345.5, "table", "table", "the response"),
+    seg(2345.5, 2386.5, "overhead", "all", "predict the draw; 1-2", F),
+    seg(2507.0, 2562.0, "overhead", "A", "Dignitary swinging seven", F),
+    seg(2560.0, 2650.5, "overhead", "B", "do I care if it dies; villain of the table; 2-2", F),
+    seg(2658.0, 2683.0, "table", "cas", "slow play call"),
+    seg(2683.0, 2716.5, "overhead", "A", "Irelia readies, it happens again", F),
+    seg(2722.0, 2768.0, "overhead", "B", "three then four and we have nothing", F),
+    seg(2790.0, 2832.0, "nackyam", "A", "solved game, the loop", **R),
+    seg(2832.0, 2866.5, "overhead", "all", "3-3, 4-3", F),
+    seg(2906.0, 2984.5, "overhead", "B", "Jayce, Falling Star; Abandon is out of the pool", F),
+    seg(3036.0, 3068.0, "overhead", "B", "Lightning Rush again; it's a prank", F),
+    seg(3083.0, 3135.5, "overhead", "B", "Scuttle Crab, Ravenbloom; 4-4", F),
+    seg(3244.0, 3262.5, "table", "cas", "the hard out"),
+    seg(3290.0, 3350.0, "overhead", "A", "go to five; six", F),
+    seg(3364.0, 3428.0, "overhead", "B", "Bilgewater, Vanguard Captain, The List", F),
+    seg(3428.0, 3482.0, "overhead", "all", "Jayce as a seven: 6-5", F),
+    seg(3514.0, 3532.5, "table", "cas", "augment two"),
+    seg(3555.0, 3575.5, "table", "table", "shout out to the Void"),
+    seg(3599.0, 3672.5, "overhead", "A", "smoke it; we're cooking; Rek'Sai trigger", F),
+    seg(3698.0, 3785.5, "overhead", "B", "Gutter Palace; 7-7", F),
+    seg(3794.0, 3838.5, "overhead", "A", "Pit Rookie; experience", F),
+    seg(3880.0, 3928.5, "overhead", "all", "eight; gank Power Nexus: nine", F),
+    seg(3958.0, 4005.0, "priskan", "B", "they win next turn if we do nothing", **R),
+    seg(4004.0, 4062.0, "overhead", "all", "do both; Punch First into the discard", F),
+    seg(4062.0, 4100.5, "overhead", "A", "Monster Harpoon; barely alive", F),
+    seg(4139.0, 4177.0, "overhead", "all", "conquer Treasure Hoard and you win", F),
+    seg(4177.0, 4212.5, "nackyam", "A", "the gambit", **R),
+    seg(4212.5, 4250.5, "overhead", "all", "no accelerate; Akali", F),
+    seg(4252.0, 4296.5, "priskan", "B", "since frame one", **R),
+    seg(4296.5, 4363.0, "overhead", "all", "Elder Dragon; the gambit did not pay off; 10-8", F),
+    seg(4385.0, 4425.5, "overhead", "A", "Detonate, Void Rush", F),
+    seg(4443.0, 4468.5, "table", "cas", "11:30; immortal Soraka"),
+    seg(4560.0, 4615.0, "overhead", "A", "swing for six; almost had him", F),
+    seg(4636.0, 4690.5, "overhead", "B", "for the content; cinema", F),
+    seg(4704.5, 4731.0, "overhead", "all", "offer us something; six minutes", F),
+    seg(4855.0, 4925.0, "overhead", "B", "Invert Timelines; new hands", F),
+    seg(4925.0, 4962.5, "overhead", "B", "here, and here: 10-10", F),
+    seg(5003.0, 5035.5, "overhead", "A", "set up a hold", F),
+    seg(5048.0, 5095.0, "priskan", "B", "two energy; eat the Elder? Brynn, Greyback", **R),
+    seg(5095.0, 5127.0, "overhead", "all", "GG 11-10; handshakes", F),
+    seg(5131.5, 5200.5, "table", "cas", "outro"),
+]
+
+BED = "ES_thoitintheback (Instrumental Version) - Keegan Konsor.mp3"  # a bare name is found in $TES_MUSIC_DIR, project.json "music_dir" or <project>/assets/music
+CUTS = {
+    "v1": dict(short="V1", name="Broadcast", game="game.json",
+               blurb="The full game as a broadcast edit. Every decision is heard on the team's own camera with the Sideways Studio "
+                     "score bug on top, then the play resolves on the overhead with the full SS 2v2 sidebar. The host frames the format, "
+                     "the augments and the ending on the table cam.",
+               audio="the deciding team at 0 dB, the other team -9 dB, the host always in; beds under the slate, cold open and outro",
+               slate=dict(seconds=2.5, title="Riftbound ARAM", sub="Nack & Yamato  vs  Prismat & Kangas"), segments=V1,
+               highlights={str(k): v for k, v in HIGHLIGHTS.items()},
+               music=[dict(file=BED, label="thoitintheback (Instrumental) - Keegan Konsor", **{"in": 40.0}, start=0.0, end=29.0,
+                           levels=[[0.0, -12], [3.0, -12], [4.5, -22], [24.0, -22], [29.0, -60]]),
+                      dict(file=BED, label="thoitintheback (Instrumental) - Keegan Konsor", **{"in": 100.0}, start=2689.4, end=2758.4,
+                           levels=[[2689.4, -60], [2692.0, -21], [2754.0, -21], [2756.5, -14], [2757.6, -14], [2758.4, -60]])]),
+    "v2": dict(short="V2", name="Tight", game="game.json",
+               blurb="Decision, then outcome, nothing else: the same beats trimmed to the sentence that commits and the shot that pays "
+                     "it off. Shorter holds, more fly-ins per minute, no setup talk beyond the format and the legend flip.",
+               audio="the deciding team at 0 dB, the other team -13 dB",
+               slate=dict(seconds=2.0, title="Riftbound ARAM", sub="Nack & Yamato  vs  Prismat & Kangas"), segments=V2,
+               highlights={str(k): v for k, v in HIGHLIGHTS.items()}),
+    "v3": dict(short="V3", name="Faces", game="game.json",
+               blurb="The table never leaves: the overhead stays up in SS webcam mode, where the four holder windows are the live faces "
+                     "cropped out of the team cams, so a decision is heard and seen while the board is visible. Team cams only for the "
+                     "biggest moments.",
+               audio="same focus as the broadcast cut, with more segments at 'all'",
+               slate=dict(seconds=2.5, title="Riftbound ARAM", sub="Nack & Yamato  vs  Prismat & Kangas"), segments=V3,
+               highlights={str(k): v for k, v in HIGHLIGHTS.items()}),
+}
+if __name__ == "__main__":
+    for k, v in CUTS.items():
+        json.dump(v, open(os.path.join(HERE, k + ".json"), "w", encoding="utf-8"), indent=1)
+        tot = sum(s["out"] - s["in"] for s in v["segments"])
+        print(f"{k}: {len(v['segments'])} segments, {tot / 60:.1f} min")

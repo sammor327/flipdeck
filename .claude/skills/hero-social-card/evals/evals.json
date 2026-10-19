@@ -1,0 +1,23 @@
+{
+  "skill_name": "hero-social-card",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you make a hero social card for Ghosterdriver? Same style as the ones we did for NoVeggies and the batch today.",
+      "expected_output": "Ghosterdriver resolved to the Registry id with the RQ career (not a one-event namesake), added to src/lib/players/roster.ts with the right team name, rendered to out/players/ghosterdriver.png, the PNG sent inline, and a recap naming any merged ids, missing headshot, unknown team code or blank legends.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Alanzq's Bologna win was on Ezreal, Prodigal Explorer. Put that on his card and re-render it.",
+      "expected_output": "A `legends: { \"RQ-BOL-2026\": \"Ezreal, Prodigal Explorer\" }` entry on Alanzq's roster row, a re-render of only alanzq, the Bologna dot now showing the Ezreal portrait (and a crown if he was the top Ezreal there), the changed PNG sent, nothing else on the card touched.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "the crowns on prismaticism's card look squished, can you make them bigger",
+      "expected_output": "Explains why they shrink (12 events, consecutive crowned rows, the one-size-per-card rule) and either raises BEST_OF_MIN modestly while keeping crowns from touching, or proposes a trade-off, then re-renders prismaticism and shows the result. Does not reintroduce anything Sam removed and does not scale crowns per row.",
+      "files": []
+    }
+  ]
+}

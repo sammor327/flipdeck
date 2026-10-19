@@ -49,6 +49,7 @@ agree, and the README states what was measured.
 | 6c | `sum_stems.py <out> <time_ref> <desc>` | re-sum every ISOLATED stem into `ALL LAVS - SYNCED - automix sum` after 6b (peak-normalised to 0.99) |
 | 6d | `measure_bleed.py <out> <host name> <players>` | host handheld only: how much of each player is left on the raw and ISOLATED handheld |
 | 6e | `measure_all.py <out> <names,comma,separated (players then host)>` | the raw>isolated bleed matrix for every pair of tracks; the ISOLATED column should read -25 dB or lower on median |
+| 9 | `build_variants.py <manifest> <label> <out> <dest> <host name> <host atem wav> <host shift samples>` then `verify_variants.py <dest> <ref> <host atem wav>` | when an edit already exists on the raw chunks: one ISOLATED file per original chunk with the original's sample count, in two layouts (A keeps each chunk's start, B assumes chunks dropped at the cam start) plus a host drop-in for the ATEM WAV, for Replace Footage in Premiere |
 | 7 | `pad_fix.py <out> <ref> <time_ref> <desc>` | automix outputs padded to the exact reference length |
 | 8 | `make_delivery.py <manifest> <out>` | `premiere_spec.json` + `README.txt` pointing at the final Drive paths |
 | 9 | `build_xml.py <out>/premiere_spec.json "<out>/<title>.xml"` | FCP7 xmeml v5 sequence, everything at 0 |

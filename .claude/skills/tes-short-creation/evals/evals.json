@@ -1,0 +1,35 @@
+{
+  "skill_name": "tes-short-creation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I dropped the new Radiance calm review into video review/radiance-shorts as calm-shorts-v1.mp4 (1080x1920, same template as always). Can you clip the segment where I talk about the new Soraka card into a short? I think I gave it a 4. Her name's probably butchered in the transcript lol",
+      "expected_output": "Transcribes the full video with small.en, finds the Soraka segment despite name mishears, picks a cold-open/hard-cut boundary from word tokens, writes a cut config with caption fixes, prep-builds, renders, and verifies frames",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "The ven-018-rage-amplifier short feels too long and there's a caption that says 'various' when I said 'Darius'. Can you tighten it to under 60s and fix that?",
+      "expected_output": "Edits only the existing props/ven-018-rage-amplifier.json (new endSec or startSec from token peeks, adds a wordFix), re-runs build-short without re-transcribing, verifies the new duration and the fixed caption in extracted frames",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you write the titles and descriptions file for the three shorts sitting in video review/radiance-shorts/exports?",
+      "expected_output": "Produces exports/TITLES-AND-DESCRIPTIONS.txt following the shorts-packaging reference: one ALL-CAPS word per title, titles traceable to spoken lines, Sideways Scale ratings, long-form funnel placeholders, 3 hashtags, global conventions block",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "New Winning Point episode is in! I put the recordings in video review/8-01 WPEP57 Short Editing/wp57 isolated footage — same setup as last time (one file per host plus the program feed). Give me 6 shorts.",
+      "expected_output": "Reads the podcast-pipeline reference first; audits feeds (ffprobe, isolation check, truncated feeds, frame per feed); runs speaker-activity once and sanity-checks offsets; transcribes only the program feed; picks moments with token-peeked boundaries and interior trims; writes configs with thumbs and inserts; does the --cuts-only face-centering pass reading midpoint frames; renders sequentially; verifies per the checklist; asks the user before any Epidemic downloads",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "On wp56-06-ban-ekko the caption says 'has already said' but Anu says 'Riot has already said', and his face is cut off around the 30 second mark. Can you fix both?",
+      "expected_output": "Verifies the garble by mini-transcribing the isolated anu feed for that window (does not invent text); adds/edits a phraseFix; extracts the ~30s midpoint frame, reads it, adds a cropKeyframe or tunes the feed crop (raising zoom if the face sits low); re-runs build-podcast-short on that one config only; re-mixes music; verifies frames and duration",
+      "files": []
+    }
+  ]
+}

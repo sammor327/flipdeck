@@ -1,0 +1,23 @@
+{
+  "skill_name": "best-of-race-video",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you set up Kennen, Heart of the Tempest as the next legend and show me its race card? Just the card for now, not the video.",
+      "expected_output": "A roster entry in src/lib/players/legend-roster.ts with the Registry's full legend name, the right art file from public/legends/ (Kennen.png) and the focal point from the Registry pipeline's focal_points.json; a build whose log is read for race winners, missing photos and missing decks; both race card stills rendered with --card-only; the PNGs sent inline; a recap naming the anchor used and any blanks. No video rendered.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "The Master Yi evolution video feels slow, can we make each list about a second shorter and re-render?",
+      "expected_output": "SCENE_FRAMES reduced by about 30 in LegendEvolution.tsx with the exit window (T.exit) still relative to it so the OUT block leaves at the end; check frames rendered and inspected before the video; the video rendered in the background through legendcard:video; the MP4 sent with its new duration. No change to the still's geometry.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "why does wojtek's bologna run have a question mark on round 12",
+      "expected_output": "Explains without re-rendering: the export's pairings for Bologna have no match for that pilot in round 12 (a lost pairing in the older imports), so the run keeps a grey ? dot in place rather than closing up, so the numbering still matches the 11-2-0 record; points at data-rules.md's known-blanks list.",
+      "files": []
+    }
+  ]
+}

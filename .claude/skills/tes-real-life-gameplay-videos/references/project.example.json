@@ -1,0 +1,62 @@
+{
+  "title": "C9 ARAM Game 2",
+  "short": "C9G2",
+  "fps": 59.94,
+  "tc": "10:16:18;04",
+  "duration": 5230.058,
+  "angles": {
+    "overhead": {"kind": "top", "short": "OVR", "label": "Overhead Cam",
+                 "local": "F:\\RQ-LA\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Aram Game 2 Video ISO Files\\C9 Game 2 - Overhead Cam.mp4",
+                 "drive": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Aram Game 2 Video ISO Files\\C9 Game 2 - Overhead Cam.mp4"},
+    "table": {"kind": "wide", "short": "TBL", "label": "Full Table Cam",
+              "local": "F:\\RQ-LA\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Aram Game 2 Video ISO Files\\C9 Game 2 - Cas\uf022Full Table Cam.mp4",
+              "drive": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Game 2 Audio Sources (Cleaned)\\TEMP 1\\C9 Game 2 - Full Table Cam.mp4"},
+    "nackyam": {"kind": "team", "team": "A", "short": "NY", "label": "Nack & Yamato Cam",
+                "local": "F:\\RQ-LA\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Aram Game 2 Video ISO Files\\C9 Game 2 - Nack & Yamato Cam.mp4",
+                "drive": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Aram Game 2 Video ISO Files\\C9 Game 2 - Nack & Yamato Cam.mp4"},
+    "priskan": {"kind": "team", "team": "B", "short": "PK", "label": "Prismat & Kangas Cam",
+                "local": "F:\\RQ-LA\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Aram Game 2 Video ISO Files\\C9 Game 2 - Prismat & Kangas Cam.mp4",
+                "drive": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Aram Game 2 Video ISO Files\\C9 Game 2 - Prismat & Kangas Cam.mp4"}
+  },
+  "stems": {
+    "local_dir": "C:\\Users\\sammo\\AppData\\Local\\Temp\\claude\\C--Users-sammo-source-repos-sammor327-flipdeck\\60350ba6-7db9-4651-85d1-7424eba4d043\\scratchpad\\stems",
+    "drive_dir": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Game 2 Audio Sources (Cleaned)\\SYNCED LAVS\\Game 2 - Yamato table",
+    "files": {
+      "Nack": "Nack - SYNCED - ISOLATED (own voice, bleed ducked).wav",
+      "Yamato": "Yamato - SYNCED - ISOLATED (own voice, bleed ducked).wav",
+      "Prismat": "Prismat - SYNCED - ISOLATED (own voice, bleed ducked).wav",
+      "Kangas": "Kangas - SYNCED - ISOLATED (own voice, bleed ducked).wav",
+      "Cas": "Cas HOST handheld (ATEM MIC 2) - SYNCED - ISOLATED (own voice, bleed ducked).wav"
+    }
+  },
+  "speakers": ["Nack", "Yamato", "Prismat", "Kangas", "Cas"],
+  "host": "Cas",
+  "teams": {
+    "A": {"name": "Nack & Yamato", "short": "N&Y", "players": ["Nack", "Yamato"]},
+    "B": {"name": "Prismat & Kangas", "short": "P&K", "players": ["Prismat", "Kangas"]}
+  },
+  "faces": {
+    "Nack": ["nackyam", [640, 108, 480, 444]],
+    "Yamato": ["nackyam", [860, 58, 480, 444]],
+    "Prismat": ["priskan", [1020, 278, 480, 444]],
+    "Kangas": ["priskan", [560, 108, 480, 444]]
+  },
+  "closeups": {
+    "Cas": ["table", [640, 70, 640, 360]],
+    "Nack": ["nackyam", [400, 60, 960, 540]],
+    "Yamato": ["nackyam", [620, 10, 960, 540]],
+    "Prismat": ["priskan", [780, 230, 960, 540]],
+    "Kangas": ["priskan", [320, 60, 960, 540]]
+  },
+  "delivery": {
+    "local": "F:\\RQ-LA\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\EDIT Auto 10-18",
+    "drive": "G:\\Shared drives\\TES-CONTENT\\Live Streams + Events\\2026\\2026-09 Riftbound RQ Los Angeles\\Footage\\C9 Aram - Game 2 (Nack, Yamato, Cas, Kangas, Prismat)\\C9 Game 2 Audio Sources (Cleaned)\\SYNCED LAVS\\Game 2 - Yamato table\\EDIT Auto 10-18"
+  },
+  "focus": {
+    "A": {"Nack": 1.0, "Yamato": 1.0, "Prismat": 0.35, "Kangas": 0.35, "Cas": 0.9},
+    "B": {"Nack": 0.35, "Yamato": 0.35, "Prismat": 1.0, "Kangas": 1.0, "Cas": 0.9},
+    "all": {"Nack": 1.0, "Yamato": 1.0, "Prismat": 1.0, "Kangas": 1.0, "Cas": 1.0},
+    "cas": {"Nack": 0.6, "Yamato": 0.6, "Prismat": 0.6, "Kangas": 0.6, "Cas": 1.0},
+    "table": {"Nack": 0.85, "Yamato": 0.85, "Prismat": 0.85, "Kangas": 0.85, "Cas": 1.0}
+  }
+}
