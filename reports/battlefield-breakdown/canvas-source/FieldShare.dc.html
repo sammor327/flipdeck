@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Legend share of the field</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/6fc30d7473ff858687081eecdcc75c07" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<div style="position: absolute; left: 20px; top: 20px; width: 613px; height: 1040px; overflow: hidden; background: #972a2a">
+<img src="/_blob/494e77dd36695bdf6bf52e5210ac0fb8" alt="" style="position: absolute; left: 0; top: 0; width: 613px; height: 214px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 44px; top: 250px; width: 300px; height: 61px">
+<span style="position: absolute; left: 40px; top: 330px; font-weight: 700; font-size: 30px; letter-spacing: 4px; color: #4b0f0f">SHOWDOWN MURCIA</span>
+<span style="position: absolute; left: 36px; top: 366px; width: 560px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 132px; line-height: 0.98">THE FIELD</span>
+<span style="position: absolute; left: 42px; top: 510px; width: 540px; font-weight: 700; font-size: 32px; line-height: 1.25; letter-spacing: 2px">705 LISTS · 40 LEGENDS<br>SHARE OF REGISTERED LISTS</span>
+<div style="position: absolute; left: 40px; top: 690px; width: 533px; display: flex; flex-direction: column; gap: 8px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 150px; line-height: 1; color: #f6fcff">7.7%</span>
+<span style="font-weight: 700; font-size: 34px; line-height: 1.2; letter-spacing: 1px">IRELIA WAS 1 IN 13 DECKS<br>AND TOOK 4 OF THE 8 SEATS</span>
+</div></div>
+<div style="position: absolute; left: 680px; top: 44px; width: 1160px; height: 40px; display: flex">
+<sc-for list="{{strip}}" as="s" hint-placeholder-count="13">
+<div style="height: 40px; width: {{s.w}}; background: {{s.c}}; border-right: 2px solid #4b0f0f; box-sizing: border-box"></div>
+</sc-for>
+</div>
+<div style="position: absolute; left: 680px; top: 92px; width: 1160px; display: flex; justify-content: space-between; font-weight: 700; font-size: 20px; letter-spacing: 3px; color: #baa58f">
+<span>THE TOP 12 LEGENDS</span>
+<span>28 OTHERS · 41.0% · FIORA FROM HERE TOOK 1 SEAT</span>
+</div>
+<div style="position: absolute; left: 680px; top: 140px; width: 1160px; display: grid; grid-template-columns: 66px 170px 1fr 90px 200px; column-gap: 16px; align-items: center; font-weight: 700; font-size: 18px; letter-spacing: 3px; color: #baa58f">
+<span></span><span>LEGEND</span><span>SHARE OF THE FIELD</span><span style="text-align: right">LISTS</span><span>TOP 8 SEATS</span>
+</div>
+<div style="position: absolute; left: 680px; top: 172px; width: 1160px; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="12">
+<div style="display: grid; grid-template-columns: 66px 170px 1fr 90px 200px; column-gap: 16px; align-items: center; height: 62px; background: #2c0909; overflow: hidden">
+<img src="{{r.por}}" alt="" style="width: 66px; height: 62px; object-fit: cover">
+<span style="font-style: italic; font-weight: 800; font-size: 32px; text-transform: uppercase; white-space: nowrap">{{r.s}}</span>
+<div style="display: flex; align-items: center; gap: 12px">
+<div style="height: 26px; width: {{r.w}}; background: #f6fcff"></div>
+<span style="font-weight: 800; font-size: 30px">{{r.pct}}</span>
+</div>
+<span style="text-align: right; font-weight: 700; font-size: 28px; color: #e9c9c3">{{r.n}}</span>
+<div style="display: flex; gap: 5px">
+<sc-for list="{{r.pips}}" as="p" hint-placeholder-count="8">
+<div style="width: 20px; height: 30px; background: {{p.c}}"></div>
+</sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const data = [
+['Irelia', 54, 7.66, 4, 'b2474e0e66c853af5664af0ee3a80aef'],
+['LeBlanc', 52, 7.38, 1, '5429e91f13ebac6e84b6992b5c6068d9'],
+['Kennen', 40, 5.67, 1, '9c7f68fec556e99a6fdbaa63a1523f91'],
+['Jayce', 40, 5.67, 0, '74006238e3b43140026a2ba803420530'],
+['Akali', 38, 5.39, 0, 'cd1a692ec215dfe369989bcea3814a15'],
+['Rengar', 37, 5.25, 1, 'f58c5984ba4ac17712b8190abfae55cc'],
+["Rek'Sai", 30, 4.26, 0, '79cd9c5c450a19c26efa18d3612ed827'],
+['Vex', 28, 3.97, 0, '10f4c64693e8c59421395ce575e870eb'],
+['Lillia', 26, 3.69, 0, '36d10b1a16c14bbf60a61560b5a5c1bb'],
+['Azir', 24, 3.40, 0, 'f95ed2186a0f1a8598f12e2e31b9bcfe'],
+["Kha'Zix", 24, 3.40, 0, '7d75f4184ebea83d9a5b0f807c18537c'],
+['Ornn', 23, 3.26, 0, 'ce2221e5794640e33fc87e411e7d671e']
+];
+const max = 7.66;
+const shades = ['#f6fcff', '#e9d9c9', '#d8c3ae', '#c8ad94', '#baa58f', '#a98f78', '#9a7c66', '#8a6a56', '#7a5a48', '#6b4c3c', '#5d4033', '#50362b'];
+const strip = data.map((d, i) => ({ w: (d[2] / 100 * 1160).toFixed(1) + 'px', c: shades[i] }));
+strip.push({ w: (41.0 / 100 * 1160).toFixed(1) + 'px', c: '#972a2a' });
+return {
+strip,
+rows: data.map(([s, n, pct, t8, por]) => ({
+s, n, pct: pct.toFixed(1) + '%', por: '/_blob/' + por,
+w: Math.round(pct / max * 440) + 'px',
+pips: Array.from({ length: 8 }, (_, i) => ({ c: i < t8 ? '#baa58f' : '#4b1515' }))
+}))
+};
+}
+}
+</script>
+</body>
+</html>

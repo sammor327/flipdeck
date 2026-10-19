@@ -1,0 +1,86 @@
+episodes                 76
+with raw footage         60
+without any raw footage  16
+total raw footage        4.11 TB in 3843 files
+files over 4 GB          130  (zip64 required)
+
+--- episodes WITH raw footage ---
+EPISODE                         FOLDERS  FILES        GB  NAMES
+2025-06-13_WP-EP01                    1      8      8.09  Imported Files (8GB)
+2025-06-19_WP-EP02                    1     18     11.68  VODs (12GB)
+2025-06-27_WP-EP03                    1     41     44.24  VODS (44GB)
+2025-07-03_WP-EP04                    1     27     24.17  VOD (24GB)
+2025-07-09_WP-EP05                    1     32     29.44  VODS (29GB)
+2025-07-17_WP-EP06                    1     40     92.06  VODS (92GB)
+2025-07-22_WP-EP07                    1     33     28.36  VODS (28GB)
+2025-07-29_WP-EP08                    1     41     81.77  VOD (82GB)
+2025-08-07_WP-EP09                    1     41    152.32  VODS (152GB)
+2025-08-15_WP-EP10                    1     35    130.63  VOD (131GB)
+2025-08-21_WP-EP11                    1     43    116.96  VODS (117GB)
+2025-08-28_WP-EP12                    1     47    107.28  VODS (107GB)
+2025-09-04_WP-EP13                    1     66     97.10  VODS (97GB)
+2025-09-08_WP-EP14                    1     38    102.93  VODS (103GB)
+2025-09-15_WP-EP15                    1     50     57.38  VODS (57GB)
+2025-09-16_WP-Yuuj                    1     16     22.55  VODs (23GB)
+2025-09-22_WP-EP16                    1    138     85.94  VODS (86GB)
+2025-09-30_WP-EP17                    1    136     91.38  VODS (91GB)
+2025-10-06_WP-EP18                    1    143    112.42  VODS (112GB)
+2025-12-01_WP-EP26                    1     85     79.01  VODS (79GB)
+2025-12-09_WP-EP27                    1     73     87.80  VODS (88GB)
+2025-12-16_WP-EP28                    1    120     81.09  VODS (81GB)
+2026-01-05_WP-EP29                    1     47     72.32  VODS (72GB)
+2026-01-12_WP-EP30                    1     53     70.08  VODS (70GB)
+2026-01-20_WP-EP31                    1     93     75.93  VODS (76GB)
+2026-01-27_WP-EP32                    1    210     72.93  VODS (73GB)
+2026-02-03_WP-EP33                    1     63     72.28  VODS (72GB)
+2026-02-11_WP-EP34                    1     53     92.11  VODS (92GB)
+2026-02-17_WP-EP35                    1     47     71.77  VODS (72GB)
+2026-03-04_WP-EP36                    1     61     69.26  VODS (69GB)
+2026-03-10_WP-EP37                    1     36     56.04  VODS (56GB)
+2026-03-17_WP-EP38                    1     55     84.97  VODS (85GB)
+2026-03-24_WP-EP39                    1     47     68.25  VODS (68GB)
+2026-03-31_WP-EP40                    1     67     81.30  VODS (81GB)
+2026-04-07_WP-EP41                    1     41     55.16  VODS (55GB)
+2026-04-14_WP-EP42                    2     49     71.04  Talent VODS (6GB), vmix vods (65GB)
+2026-04-21_WP-EP43                    1    244     60.04  VODS (60GB)
+2026-04-28_WP-EP44                    1     48     62.55  VODS (63GB)
+2026-05-05_WP-EP45                    1     46     53.98  VODS (54GB)
+2026-05-12_WP-EP46                    1     69     91.49  VODS (91GB)
+2026-05-19_WP-EP47                    1    191     67.27  VODS (67GB)
+2026-05-26_WP-EP48                    1     33     55.33  VODS (55GB)
+2026-06-01_WP-EP49                    2     67     55.84  Talent VODS (5GB), vMix VOD (51GB)
+2026-06-09_WP-EP50                    2     41     57.90  TALENT VODS (3GB), VMIX VODS (55GB)
+2026-06-16_WP-EP51                    1    339     62.60  VODS (63GB)
+2026-06-23_WP-EP52                    1     61     85.24  VODS (85GB)
+2026-06-30_WP-EP53                    1     37     59.49  VODS (59GB)
+2026-07-07_WP-EP54                    1     49     76.05  VODS (76GB)
+2026-07-14_WP-EP55                    1     55     72.89  VODS (73GB)
+2026-07-21_WP-EP56                    1     46     62.90  VODS (63GB)
+2026-07-28_WP-EP57                    1     74     74.22  VODS (74GB)
+2026-08-05_WP-EP58                    1     16     44.00  VODS (44GB)
+2026-08-11_WP-EP59                    1     46     68.79  VODS (69GB)
+2026-08-18_WP-EP60                    1     21     45.58  VODS (46GB)
+2026-08-27_WP-EP61                    3     62     81.14  Multicorder (71GB), Talent VODS (7GB), VMIX (3GB)
+2026-09-09_WP-EP62                    1     13     33.54  VODS (34GB)
+2026-09-16_WP-EP63                    1     17     42.56  FOOTAGE (43GB)
+2026-09-30_WP-EP65                    1     29     73.52  VODS (74GB)
+2026-10-06_WP-EP66                    1     16     78.12  VODS (78GB)
+2026-10-14_WP-EP67                    1     30     88.09  VODS (88GB)
+
+--- episodes with NO raw-footage folder ---
+2025-06-06_WP-EP00            children: Drafts, Resources  loose files: 8
+2025-10-12_WP-EP19            children: Resources
+2025-10-19_WP-EP20            children: RESOURCES
+2025-10-21_WP-EP21            children: Quotes
+2025-11-03_WP-EP22            children: Resources
+2025-11-10_WP-EP23            children: Resources
+2025-11-17_WP-EP24            children: Finals, Resources
+2025-11-20_WP-EP25-Bonus      children: FINALS
+8-7-2025                      children: Project Files
+2026-06-02_WP-EP49-CHECKME    children: logs  loose files: 39
+2026-09-23_WP-EP64            children: FINALS, Thumbnails
+2026-10-20_WP-EP68            children: Adobe Premiere Pro Audio Previews, Adobe Premiere Pro Video Previews, Media Cache  loose files: 10
+2026-10-27_WP-EP69            children: Adobe Premiere Pro Audio Previews, Adobe Premiere Pro Video Previews, Media Cache  loose files: 10
+2026-11-03_WP-EP70            children: Adobe Premiere Pro Audio Previews, Adobe Premiere Pro Video Previews, Media Cache  loose files: 10
+2026-11-10_WP-EP71            children: Adobe Premiere Pro Audio Previews, Adobe Premiere Pro Video Previews, Media Cache  loose files: 10
+2026-11-17_WP-EP72            children: Adobe Premiere Pro Audio Previews, Adobe Premiere Pro Video Previews, Media Cache  loose files: 10

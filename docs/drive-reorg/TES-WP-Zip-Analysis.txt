@@ -1,0 +1,53 @@
+=== WHAT IS ACTUALLY IN THE 60 VOD FOLDERS ===
+
+BUCKET                    FILES         SIZE SHARE OF SIZE
+sidecar / cache            1322     195.92 GB      4.65%
+media (no gain)            2516       3.92 TB     95.33%
+other                        65       0.68 GB      0.02%
+TOTAL                      3903       4.11 TB
+
+sidecar files are 33.9% of all files but only 4.652% of the bytes
+
+--- sidecar extensions (these zip to a few percent) ---
+  .log        1026 files       0.00 GB
+  .pek         104 files       0.17 GB
+  .xml          88 files       0.01 GB
+  .wav          58 files      84.61 GB
+  .sesx         24 files       0.01 GB
+  .tmp          14 files     110.65 GB
+  .cfa           7 files       0.46 GB
+  .txt           1 files       0.00 GB
+
+--- media extensions (zipping these is a no-op) ---
+  .mp4        2204 files    3670.47 GB
+  .mkv         125 files     136.39 GB
+  .mp3         114 files       7.29 GB
+  .mov          44 files      45.53 GB
+  .aac          14 files       2.10 GB
+  .m4v          14 files     108.58 GB
+  .avi           1 files      44.76 GB
+
+--- unclassified ---
+  .zip          60 files
+  .pkf           5 files
+
+--- episodes with the most sidecar clutter ---
+EPISODE                       SIDECAR SIDECAR GB    MEDIA
+2026-06-16_WP-EP51                163      0.00 GB      176
+2026-04-21_WP-EP43                114      0.00 GB      130
+2026-01-27_WP-EP32                 96      0.00 GB      114
+2026-05-19_WP-EP47                 85      0.00 GB      106
+2025-10-06_WP-EP18                 75      5.77 GB       68
+2025-12-16_WP-EP28                 72      0.04 GB       48
+2025-12-01_WP-EP26                 50      4.51 GB       35
+2026-01-20_WP-EP31                 43      0.00 GB       50
+2025-09-30_WP-EP17                 42      4.08 GB       94
+2026-07-28_WP-EP57                 28      0.00 GB       46
+2025-09-22_WP-EP16                 25      4.79 GB      113
+2025-12-09_WP-EP27                 24      0.00 GB       49
+2026-06-01_WP-EP49                 24      0.00 GB       43
+2026-05-12_WP-EP46                 23      0.00 GB       46
+2026-03-04_WP-EP36                 22      0.00 GB       39
+2025-09-15_WP-EP15                 19      5.87 GB       30
+2026-02-03_WP-EP33                 19      0.00 GB       44
+2026-06-23_WP-EP52                 19      0.00 GB       42

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Battlefield Breakdown title slate</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/6b1f4afd1d9b3fd678862398c98effd9" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<sc-if value="{{showInfo}}" hint-placeholder-val="{{ true }}">
+<div style="position: absolute; left: 60px; top: 690px; width: 1540px; display: flex; flex-direction: column; gap: 14px">
+<div style="align-self: flex-start; padding: 10px 28px 8px 24px; background: #4b0f0f; border-bottom: 10px solid #baa58f; font-style: italic; font-weight: 700; font-size: 46px; letter-spacing: 1px; text-transform: uppercase">Showdown Houston · RQ Los Angeles · Showdown Murcia</div>
+<div style="font-weight: 600; font-size: 28px; letter-spacing: 3px; text-transform: uppercase; color: #f2d9d4">3,237 decklists · 11,451 matches · Sep 19 to Oct 3</div>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showInfo":{"editor":"boolean","default":true},"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+return { showInfo: this.props.showInfo ?? true };
+}
+}
+</script>
+</body>
+</html>

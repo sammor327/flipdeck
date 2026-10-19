@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seat map of every top 8</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/6fc30d7473ff858687081eecdcc75c07" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 60px; top: 46px; width: 280px; height: 57px">
+<span style="position: absolute; left: 370px; top: 34px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 70px; line-height: 1">EVERY TOP 8 SEAT OF VENDETTA</span>
+<span style="position: absolute; left: 372px; top: 110px; font-weight: 700; font-size: 24px; letter-spacing: 4px; color: #baa58f">12 EVENTS WITH A TOP CUT · AUG 8 TO OCT 3 · 96 SEATS</span>
+<div style="position: absolute; left: 60px; top: 158px; display: grid; grid-template-columns: 250px repeat(8, 76px); column-gap: 8px; font-weight: 700; font-size: 18px; letter-spacing: 3px; color: #baa58f">
+<span></span><span style="text-align: center">WIN</span><span style="text-align: center">2ND</span><span style="text-align: center">T4</span><span style="text-align: center">T4</span><span style="text-align: center">T8</span><span style="text-align: center">T8</span><span style="text-align: center">T8</span><span style="text-align: center">T8</span>
+</div>
+<div style="position: absolute; left: 60px; top: 186px; display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{events}}" as="e" hint-placeholder-count="12">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<sc-if value="{{e.ban}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 10px; height: 18px">
+<div style="width: 250px; height: 4px; background: #baa58f"></div>
+<span style="font-weight: 800; font-size: 18px; letter-spacing: 3px; color: #baa58f; white-space: nowrap">BAN: STACKED DECK + EKKO, RECURRENT · 09-18</span>
+</div>
+</sc-if>
+<div style="display: grid; grid-template-columns: 250px repeat(8, 76px); column-gap: 8px; align-items: center; height: 62px">
+<div style="display: flex; flex-direction: column; line-height: 1.05">
+<span style="font-style: italic; font-weight: 800; font-size: 27px; text-transform: uppercase; white-space: nowrap">{{e.name}}</span>
+<span style="font-weight: 600; font-size: 17px; letter-spacing: 2px; color: #e9c9c3">{{e.meta}}</span>
+</div>
+<sc-for list="{{e.seats}}" as="s" hint-placeholder-count="8">
+<img src="{{s.img}}" alt="{{s.legend}}" style="width: 62px; height: 62px; object-fit: cover; box-sizing: border-box; border: {{s.border}}; opacity: {{s.op}}; justify-self: center">
+</sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="position: absolute; left: 1090px; top: 166px; width: 790px; display: flex; flex-direction: column; gap: 6px">
+<div style="background: #972a2a; padding: 22px 26px 20px; border-bottom: 10px solid #baa58f; display: flex; flex-direction: column; gap: 6px">
+<span style="font-weight: 700; font-size: 24px; letter-spacing: 4px; color: #4b0f0f">KENNEN, THE SEASON</span>
+<div style="display: flex; align-items: baseline; gap: 18px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 120px; line-height: 1">29</span>
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 52px; line-height: 1">OF 96 SEATS</span>
+<span style="margin-left: auto; white-space: nowrap; font-family: Anton, sans-serif; font-size: 52px; line-height: 1; color: #f3d27a">2 TITLES</span>
+</div>
+<span style="font-weight: 700; font-size: 26px; line-height: 1.25">From 9.7% of the field: 3.1 times its share. 8 finals, 1-5 in them against other legends; its other title was a Kennen mirror.</span>
+</div>
+<span style="margin-top: 8px; font-weight: 700; font-size: 20px; letter-spacing: 3px; color: #baa58f">TOP 8 SEATS AND TITLES BY LEGEND</span>
+<sc-for list="{{board}}" as="b" hint-placeholder-count="10">
+<div style="display: grid; grid-template-columns: 44px 150px 1fr 120px; column-gap: 12px; align-items: center; height: 44px; background: #2c0909">
+<img src="{{b.img}}" alt="" style="width: 44px; height: 44px; object-fit: cover">
+<span style="font-style: italic; font-weight: 800; font-size: 26px; text-transform: uppercase; white-space: nowrap">{{b.s}}</span>
+<div style="display: flex; align-items: center; gap: 10px">
+<div style="height: 20px; width: {{b.w}}; background: #f6fcff"></div>
+<span style="font-weight: 800; font-size: 26px">{{b.seats}}</span>
+</div>
+<span style="font-weight: 800; font-size: 24px; letter-spacing: 1px; color: {{b.tc}}; text-align: right; padding-right: 14px">{{b.titles}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"highlight":{"editor":"enum","options":["Kennen","Irelia","Rengar","none"],"default":"Kennen"},"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const P = {
+Rengar: 'f58c5984ba4ac17712b8190abfae55cc', Kennen: '9c7f68fec556e99a6fdbaa63a1523f91', "Rek'Sai": '79cd9c5c450a19c26efa18d3612ed827',
+Ezreal: '04b4b6b908e0e7ae62f731bf47e4bc14', Azir: 'f95ed2186a0f1a8598f12e2e31b9bcfe', Diana: 'bf65c54aa80f91b809df5c52ab09ba5a',
+Irelia: 'b2474e0e66c853af5664af0ee3a80aef', Lillia: '36d10b1a16c14bbf60a61560b5a5c1bb', Yi: 'bbfbfbbf325154086ac61f0432052b6e',
+Ornn: 'ce2221e5794640e33fc87e411e7d671e', Draven: 'b91c0a6fb160e4cfe1169f794d25f413', Akali: 'cd1a692ec215dfe369989bcea3814a15',
+Fiora: '2192647c686131f829c556171634a4cb', Lux: '91ca9fe2c4e6630bbb431b98e7a3c7ad', Lucian: '6e9eed4b457dbf447dcae6ac1712dafc',
+LeBlanc: '5429e91f13ebac6e84b6992b5c6068d9', Vex: '10f4c64693e8c59421395ce575e870eb', "Kha'Zix": '7d75f4184ebea83d9a5b0f807c18537c',
+Jayce: '74006238e3b43140026a2ba803420530'
+};
+const hl = this.props.highlight ?? 'Kennen';
+const ev = [
+['Ottawa', '08-08 · 599', ['Rengar', 'Kennen', "Rek'Sai", 'Kennen', "Rek'Sai", 'Kennen', 'Ezreal', "Rek'Sai"]],
+['Auckland', '08-14 · 302', ['Kennen', 'Kennen', 'Azir', 'Kennen', 'Azir', 'Rengar', 'Kennen', 'Diana']],
+['Gen.G LA', '08-15 · 129', ['Rengar', 'Kennen', 'Irelia', 'Kennen', 'Diana', 'Rengar', 'Lillia', "Rek'Sai"]],
+['Germany', '08-15 · 627', ['Azir', 'Kennen', 'Yi', 'Kennen', 'Kennen', 'Kennen', 'Kennen', 'Irelia']],
+['RQ Barcelona', '08-22 · 2,230', ['Ornn', 'Kennen', 'Azir', 'Kennen', 'Kennen', 'Rengar', 'Yi', 'Yi']],
+['Milwaukee', '08-22 · 711', ['Rengar', 'Yi', 'Rengar', 'Kennen', 'Irelia', 'Draven', 'Ornn', 'Kennen']],
+['RQ Singapore', '09-05 · 2,065', ['Akali', 'Kennen', 'Yi', 'Kennen', 'Kennen', 'Kennen', 'Yi', 'Fiora']],
+['Baltimore', '09-12 · 949', ['Lux', 'Lucian', 'Kennen', 'Rengar', 'Kennen', 'LeBlanc', 'Lucian', 'Yi']],
+['Lucca', '09-12 · 600', ['Irelia', 'Diana', 'Lucian', 'Rengar', 'Kennen', 'Vex', "Kha'Zix", 'Kennen']],
+['Houston', '09-19 · 603', ['LeBlanc', 'Azir', 'Jayce', 'Fiora', 'LeBlanc', 'Akali', 'Kennen', 'Irelia']],
+['RQ Los Angeles', '09-26 · 2,179', ['Rengar', 'Irelia', 'Azir', 'Azir', 'Irelia', 'Yi', 'Akali', 'Ornn']],
+['Murcia', '10-03 · 767', ['Kennen', 'Rengar', 'Fiora', 'Irelia', 'Irelia', 'Irelia', 'LeBlanc', 'Irelia']]
+];
+const hlKey = hl === 'Master Yi' ? 'Yi' : hl;
+const board = [
+['Kennen', 29, 2, 'Kennen'], ['Rengar', 11, 4, 'Rengar'], ['Irelia', 11, 1, 'Irelia'], ['Master Yi', 8, 0, 'Yi'], ['Azir', 7, 1, 'Azir'],
+['LeBlanc', 4, 1, 'LeBlanc'], ["Rek'Sai", 4, 0, "Rek'Sai"], ['Akali', 3, 1, 'Akali'], ['Diana', 3, 0, 'Diana'], ['Ornn', 3, 1, 'Ornn']
+];
+return {
+events: ev.map(([name, meta, seats], i) => ({
+name, meta, ban: i === 9,
+seats: seats.map((s, j) => {
+const on = hlKey === 'none' || s === hlKey;
+return {
+legend: s, img: '/_blob/' + P[s],
+op: on ? 1 : 0.38,
+border: (on && hlKey !== 'none') ? '4px solid #baa58f' : (j === 0 ? '4px solid #f3d27a' : '2px solid #2a0808')
+};
+})
+})),
+board: board.map(([s, seats, titles, key]) => ({
+s, seats, img: '/_blob/' + P[key],
+w: Math.round(seats / 29 * 330) + 'px',
+titles: titles === 1 ? '1 TITLE' : titles + ' TITLES',
+tc: titles > 0 ? '#f3d27a' : '#8e5a55'
+}))
+};
+}
+}
+</script>
+</body>
+</html>

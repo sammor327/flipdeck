@@ -1,0 +1,2425 @@
+TES FINAL EXPORTS AND THEIR MATCHING TRANSCRIPTS
+Built 13 Oct 2026 from "Google Shared Drive Audit - Content (10-13-2026) - Inventory.csv"
+(42,911 rows, 14.91 TB).
+
+HOW A "FINAL EXPORT" WAS IDENTIFIED
+  A video inside a FINALS / Finals / FINAL / Exports / DELIVERABLES folder in its
+  project. That is the convention TES has used since the first Winning Point episode.
+  Where a project has no such folder, a video whose own filename says FINAL, MASTER
+  or UPLOAD was accepted and is flagged "inferred from filename".
+  Transcripts, thumbnails and MP3s are matched to a video by filename stem, first in
+  the same folder, then anywhere in the project.
+
+WHAT THIS LIST CANNOT TELL YOU
+  The drive inventory has no YouTube URLs, so nothing here is confirmed against the
+  channel. These are the finished exports the drive holds. Matching them to video IDs
+  needs a channel pull, which the youtube-seo-audit skill already does.
+
+TOTALS
+  Projects scanned ........................ 260
+  Finished videos found ................... 402
+    in a FINALS folder .................... 395
+    inferred from the filename ............ 7
+  Of those, with a matching transcript .... 124
+  With a matching thumbnail ............... 162
+  Complete archive sets ................... 85
+  Video projects with NO finished video ... 132
+  Written Content projects (no video expected) ... 9
+
+
+================================================================================
+Footage and Video Catchall / 2025
+================================================================================
+
+Footage and Video Catchall/2025/2025-09 Deck Techs/2025-11 SCGCON Ryan Miles Kaisa Deck Tech/FINALS/KAISADECKTECH-V4.mp4
+    size ........ 1.09 GB   modified 2025-11-30   (+1 older version(s) in the same folder, 3.48 GB for the set)
+    transcript .. Footage and Video Catchall/2025/2025-09 Deck Techs/2025-11 SCGCON Ryan Miles Kaisa Deck Tech/FINALS/KAISADECKTECH-V1.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-09 Deck Techs/2025-11 SCGCON Ryan Miles Kaisa Deck Tech/FINALS/RyanMiles-DeckTech-Thumbnail.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Bo1-LeeSinJinxiCasCharmer-Starterdeck/FINALS/LeeSinJinxCasCharmer-Starterdeck-v1.22200.49548.m4v
+    size ........ 2.41 GB   modified 2025-10-31
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Bo1-LeeSinJinxiCasCharmer-Starterdeck/FINALS/Thumbnail-StarterDecks Gameplay.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Bo1-LeeSinJinxiCasCharmer-Starterdeck/FINALS/Ruling_1.mp4
+    size ........ 4.12 GB   modified 2025-10-31   (+1 older version(s) in the same folder, 4.18 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Bo1-LeeSinJinxiCasCharmer-Starterdeck/FINALS/Thumbnail-StarterDecks Gameplay.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Bo1-LeeSinJinxiCasCharmer-Starterdeck/FINALS/StarterDeckGameplay-v2.mp4
+    size ........ 4.12 GB   modified 2025-10-31
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Bo1-LeeSinJinxiCasCharmer-Starterdeck/FINALS/Thumbnail-StarterDecks Gameplay.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Bo3-LeonaTeemoCasCharmer/FINALS/TurnEmSideways_BO3LeonaTeemoCasCharmer_1920x1080.mp4
+    size ........ 6.65 GB   modified 2025-12-15
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Bo3-LeonaTeemoCasCharmer/FINALS/THUMBNAIL-TEEMOLEONA.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/1500PackOpening-Draft-v2.mp4
+    size ........ 7.7 GB   modified 2025-10-31   (+1 older version(s) in the same folder, 15.39 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/Thumbnail-1500packs.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/1500PackOpening-DraftIntro-v1.mp4
+    size ........ 0.12 GB   modified 2025-10-31
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/Thumbnail-1500packs.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/1500PackOpening-Final-V1-NOGIVEAWAY.mp4
+    size ........ 7.6 GB   modified 2025-11-01
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/Thumbnail-1500packs.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/1500PackOpening-Final-V1-WITHGIVEAWAY.mp4
+    size ........ 7.7 GB   modified 2025-10-31
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/Thumbnail-1500packs.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/Shorts/Lee Sin Signature Pull.mp4
+    size ........ 0.06 GB   modified 2025-11-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/Shorts/Looking for the Last Overnumber.mp4
+    size ........ 0.09 GB   modified 2025-11-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/1500PackOpening/Finals/Shorts/Nghia Beating Charmer.mp4
+    size ........ 0.06 GB   modified 2025-11-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/Day1/Untitled 4/Finals/Untitled 4+5 Part 1 V5.mp4
+    size ........ 2.33 GB   modified 2025-10-29   (+3 older version(s) in the same folder, 7.62 GB for the set)
+    transcript .. Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/Day1/Untitled 4/Finals/StarterDeckReview-Transcript.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/Day1/Untitled 4/Finals/Thumbnail-StarterDecks.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/Day1/Untitled 4/Finals/Untitled 4+5 V1.mp4
+    size ........ 2.43 GB   modified 2025-10-25
+    transcript .. Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/Day1/Untitled 4/Finals/StarterDeckReview-Transcript.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/Day1/Untitled 4/Finals/Thumbnail-StarterDecks.jpg
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Raw Footage/ProvingGroundsOpening/Finals/Proving Grounds - Product ReviewV1.mp4
+    size ........ 1.66 GB   modified 2025-11-12
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Shorts/Finals/0012 CENSOR THIS.mp4
+    size ........ 0.03 GB   modified 2025-10-31
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Shorts/Finals/0044 CAS INTRO.mp4
+    size ........ 0.03 GB   modified 2025-10-31
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Shorts/Finals/0056 NGHIA'S HITS_1.mp4
+    size ........ 0.05 GB   modified 2025-11-01   (+1 older version(s) in the same folder, 0.08 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-10 Invasion Release Event/Shorts/Finals/0060 AFTERMATH.mp4
+    size ........ 0.04 GB   modified 2025-11-01
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-11 Charmer Worlds Bundle Review/Project Files/WORLDS BUNDLE/Finals/Worlds Bundle Final V1.mp4
+    size ........ 0.66 GB   modified 2025-12-13   (+1 older version(s) in the same folder, 1.34 GB for the set)
+    transcript .. Footage and Video Catchall/2025/2025-11 Charmer Worlds Bundle Review/Project Files/WORLDS BUNDLE/Finals/WorldsBundleTranscript.txt
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-11 SamsShortBin/1800Riftbound/Finals/1800_3.mp4
+    size ........ 0.09 GB   modified 2025-11-11
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-11 Tier List/RENDERS/TIERLIST-FINAL.mp4   (inferred)
+    size ........ 2.05 GB   modified 2025-11-18
+    transcript .. Footage and Video Catchall/2025/2025-11 Tier List/RENDERS/TIERLIST-TRANSCRIPT.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-11 Tier List/RENDERS/TIERLIST-THUMBNAIL.jpg
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Body/BODY-V1.mp4
+    size ........ 4.76 GB   modified 2026-01-01
+    transcript .. Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Body/BODY-V1.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Body/BODY-THUMBNAIL.jpg
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Calm/CALM-V1.mp4
+    size ........ 5.65 GB   modified 2025-12-22
+    transcript .. Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Calm/CALM-V1.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Calm/CALM-THUMBNAIL.jpg
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Chaos/CHAOS-V1.mp4
+    size ........ 3.79 GB   modified 2026-01-01
+    transcript .. Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Chaos/CHAOS-V1.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Chaos/CHAOS-THUMBNAIL.jpg
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Fury/FURY-V1.mp4
+    size ........ 6.89 GB   modified 2025-12-22
+    transcript .. Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Fury/FURY-V1.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Fury/FURY-THUMBNAIL.jpg
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Mind/MIND-V1.mp4
+    size ........ 5.46 GB   modified 2025-12-29
+    transcript .. Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Mind/MIND-V1.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Mind/MIND-THUMBNAIL.jpg
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Order/ORDER-V1.mp4
+    size ........ 3.69 GB   modified 2026-01-06
+    transcript .. Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Order/ORDER-V1.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/ORDER-THUMBNAIL.jpg
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Other/OTHER-V1.mp4
+    size ........ 3.94 GB   modified 2026-01-06
+    transcript .. Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/Other/OTHER-V1.txt
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/BODY/BODY-S1.mp4
+    size ........ 0.09 GB   modified 2026-01-01
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/BODY/BODY-S2.mp4
+    size ........ 0.06 GB   modified 2026-01-01
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/BODY/BODY-S3.mp4
+    size ........ 0.06 GB   modified 2026-01-01
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/BODY/BODY-S4.mp4
+    size ........ 0.06 GB   modified 2026-01-01
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/CHAOS/CHAOS-S1.mp4
+    size ........ 0.09 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/CHAOS/CHAOS-S2.mp4
+    size ........ 0.07 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/CHAOS/CHAOS-S3.mp4
+    size ........ 0.07 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/CHAOS/CHAOS-S4.mp4
+    size ........ 0.07 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/CHAOS/CHAOS-S5.mp4
+    size ........ 0.05 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/CHAOS/CHAOS-S6.mp4
+    size ........ 0.1 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/MIND/MIND-S1-v3.mp4
+    size ........ 0.11 GB   modified 2025-12-30   (+2 older version(s) in the same folder, 0.33 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/MIND/MIND-S2.mp4
+    size ........ 0.09 GB   modified 2025-12-29
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/MIND/MIND-S3.mp4
+    size ........ 0.06 GB   modified 2025-12-29
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/MIND/MIND-S4.mp4
+    size ........ 0.1 GB   modified 2025-12-29
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/MIND/MIND-S5.mp4
+    size ........ 0.11 GB   modified 2025-12-29
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/ORDER/ORDER-S1.mp4
+    size ........ 0.05 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/ORDER/ORDER-S2.mp4
+    size ........ 0.09 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/ORDER/ORDER-S3.mp4
+    size ........ 0.06 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/ORDER/ORDER-S4.mp4
+    size ........ 0.11 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-12 Spiritforged Review/FINALS/SHORTS/ORDER/ORDER-S5.mp4
+    size ........ 0.1 GB   modified 2026-01-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/AnnieDeckGameplay-v5.mp4
+    size ........ 3.38 GB   modified 2025-10-07   (+6 older version(s) in the same folder, 12.08 GB for the set)
+    transcript .. Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/AnnieDeckGameplay-Transcript.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/Thumbnail.png
+
+Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/MainSetup-SecondCut-Sample.mp4
+    size ........ 0.07 GB   modified 2025-09-30
+    transcript .. Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/AnnieDeckGameplay-Transcript.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/Thumbnail.png
+
+Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/MainSetup-SecondCut-Sample2.mp4
+    size ........ 0.04 GB   modified 2025-09-30
+    transcript .. Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/AnnieDeckGameplay-Transcript.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/Thumbnail.png
+
+Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/MainSetup-SecondCut-Sample3.mp4
+    size ........ 0.13 GB   modified 2025-09-30
+    transcript .. Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/AnnieDeckGameplay-Transcript.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/Thumbnail.png
+
+Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/MainSetup-SecondCut.mp4
+    size ........ 0.04 GB   modified 2025-09-30
+    transcript .. Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/AnnieDeckGameplay-Transcript.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-9 Anu vs David/FINALS/Thumbnail.png
+
+Footage and Video Catchall/2025/2025-9 George Interview/FINALS/GeorgeInterview.mp4
+    size ........ 4.74 GB   modified 2025-09-22
+    transcript .. Footage and Video Catchall/2025/2025-9 George Interview/FINALS/GeorgeInterview.txt
+    thumbnail ... Footage and Video Catchall/2025/2025-9 George Interview/FINALS/ThumbnailGeorge922.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-02 Randy Interivew and Deck Tech
+================================================================================
+
+Footage and Video Catchall/2026-02 Randy Interivew and Deck Tech/RANDY DECKTECH/Randy Deck Tech Working File/Exports/TES_RandyDeckTech-SivirShovel_1920x1080.mp4
+    size ........ 4.24 GB   modified 2026-02-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-02 Randy Interivew and Deck Tech/RANDY INTERVIEW/FINALS/RANDYINTERVIEW-V1.mp4
+    size ........ 5.21 GB   modified 2026-03-04
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2026-02 Randy Interivew and Deck Tech/RANDY INTERVIEW/FINALS/RandyInterview.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-1 2v2-CasBlevvsAnuCharmer
+================================================================================
+
+Footage and Video Catchall/2026-1 2v2-CasBlevvsAnuCharmer/FINALS/TurnEmSideways_2v2-CasBlev-VS-AnuCharmer_1920x1080.mp4
+    size ........ 6.35 GB   modified 2025-12-26
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-1 2v2-CasBlevvsAnuCharmer/Project Files/Exports/TurnEmSideways_2v2-CasBlev-VS-AnuCharmer_1920x1080.mp4
+    size ........ 6.35 GB   modified 2025-12-26
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Footage and Video Catchall / 2026-10-12_CasWeekLivestream
+================================================================================
+
+Footage and Video Catchall/2026-10-12_CasWeekLivestream/2026-10-13/Footage/Shorts/exports/rad-043-riven-broken-blade.mp4
+    size ........ 0.02 GB   modified 2026-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-10-12_CasWeekLivestream/2026-10-13/Footage/Shorts/exports/rad-073-pillaged-armory.mp4
+    size ........ 0.04 GB   modified 2026-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-10-12_CasWeekLivestream/2026-10-13/Footage/Shorts/exports/rad-107-bedeviling-stranger.mp4
+    size ........ 0.04 GB   modified 2026-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-10-12_CasWeekLivestream/2026-10-13/Footage/Shorts/exports/rad-112-ziggs-explosive.mp4
+    size ........ 0.03 GB   modified 2026-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-10-12_CasWeekLivestream/2026-10-13/Footage/Shorts/exports/rad-129-trifarian-captain.mp4
+    size ........ 0.03 GB   modified 2026-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-10-12_CasWeekLivestream/2026-10-13/Footage/Shorts/exports/rad-144-realm-of-death.mp4
+    size ........ 0.04 GB   modified 2026-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-10-12_CasWeekLivestream/2026-10-13/Footage/Shorts/exports/rad-149-the-exile.mp4
+    size ........ 0.01 GB   modified 2026-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-10-12_CasWeekLivestream/2026-10-13/Footage/Shorts/exports/rad-167-neeko-blending-in.mp4
+    size ........ 0.02 GB   modified 2026-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Footage and Video Catchall / 2026-2 Blevins Blog Bologna
+================================================================================
+
+Footage and Video Catchall/2026-2 Blevins Blog Bologna/Bologna Blevins Blog/Exports/TES_Bologna_AkshanTrinityForce_1080x1920.mp4
+    size ........ 0.13 GB   modified 2026-03-10
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-2 Blevins Blog Bologna/Bologna Blevins Blog/Exports/TES_Bologna_PackOpening_1080x1920.mp4
+    size ........ 0.06 GB   modified 2026-03-10
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-2 Blevins Blog Bologna/Bologna Blevins Blog/Exports/TES_Bologna_VIPWorthIt_1080x1920.mp4
+    size ........ 0.12 GB   modified 2026-03-10
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Footage and Video Catchall / 2026-2 SpiritforgedTierlist
+================================================================================
+
+Footage and Video Catchall/2026-2 SpiritforgedTierlist/Finals/SpiritforgedTierList.mp4
+    size ........ 2.34 GB   modified 2026-02-18
+    transcript .. Footage and Video Catchall/2026-2 SpiritforgedTierlist/Finals/SpiritforgedTierList.txt
+    thumbnail ... Footage and Video Catchall/2026-2 SpiritforgedTierlist/Finals/SPIRITFORGED-TIERLIST-THUMBNAIL.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-2-RoadmapSotGRipandShip
+================================================================================
+
+Footage and Video Catchall/2026-2-RoadmapSotGRipandShip/STATEOFGAME-FINAL-V2.mp4   (inferred)
+    size ........ 1.37 GB   modified 2026-02-05   (+1 older version(s) in the same folder, 1.37 GB for the set)
+    transcript .. Footage and Video Catchall/2026-2-RoadmapSotGRipandShip/STATEOFGAME-transcript.txt
+    thumbnail ... Footage and Video Catchall/2026-2-RoadmapSotGRipandShip/Roadmap-Thumbnail.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-3 L3 Judge
+================================================================================
+
+Footage and Video Catchall/2026-3 L3 Judge/FINALS/L3JUDGE-V2.mp4
+    size ........ 6.01 GB   modified 2026-03-31   (+1 older version(s) in the same folder, 6.06 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2026-3 L3 Judge/FINALS/L3JUDGE-THUMB.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-3 Reaction to Bans
+================================================================================
+
+Footage and Video Catchall/2026-3 Reaction to Bans/FINALS/BANREACTIONS-V1.mp4
+    size ........ 2.33 GB   modified 2026-03-31
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2026-3 Reaction to Bans/FINALS/BANNEDTHUMBNAIL.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-3-ADReads
+================================================================================
+
+Footage and Video Catchall/2026-3-ADReads/FINALS/AD-READS-CHANNELINTRO.mp4
+    size ........ 0.13 GB   modified 2026-04-20
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-3-ADReads/FINALS/ADREAD-Website_3.mp4
+    size ........ 0.08 GB   modified 2026-04-20   (+3 older version(s) in the same folder, 2.07 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-3-ADReads/FINALS/WEBSITE-READ.mp4
+    size ........ 0.08 GB   modified 2026-04-08
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Footage and Video Catchall / 2026-4 Spiritforged 2 Tierlist
+================================================================================
+
+Footage and Video Catchall/2026-4 Spiritforged 2 Tierlist/FINALS/SPIRITFORGED2TIERLIST-V1.mp4
+    size ........ 1.94 GB   modified 2026-04-09
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2026-4 Spiritforged 2 Tierlist/FINALS/SPIRITFORGED2-TIERLIST-THUMBNAIL.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-4 Unleashed Pre-Rift
+================================================================================
+
+Footage and Video Catchall/2026-4 Unleashed Pre-Rift/FINALS/UNLEASHED-PRE-RIFT-v1.mp4
+    size ........ 2.71 GB   modified 2026-05-01
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2026-4 Unleashed Pre-Rift/FINALS/Unboxing-Unleashed.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-4-LilleRecap
+================================================================================
+
+Footage and Video Catchall/2026-4-LilleRecap/FINALS/Cas Lille.mp4
+    size ........ 0.68 GB   modified 2026-04-23
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2026-4-LilleRecap/FINALS/LilleRecap-THUMBNAIL.jpg
+
+================================================================================
+Footage and Video Catchall / 2026-6-InfiniteDecks
+================================================================================
+
+Footage and Video Catchall/2026-6-InfiniteDecks/FINALS/Infinites 1.mp4
+    size ........ 1.16 GB   modified 2026-06-30
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2026-6-InfiniteDecks/FINALS/INFINITEDECKS_THUMB_FINAL.png
+
+================================================================================
+Footage and Video Catchall / 2026-7 AnuSam-PreRift
+================================================================================
+
+Footage and Video Catchall/2026-7 AnuSam-PreRift/7-24/DELIVERABLES/ANUSAM-NasusKennen.mp4
+    size ........ 5.33 GB   modified 2026-07-23
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-7 AnuSam-PreRift/7-24/DELIVERABLES/ANUSAM-NasusReneketon.mp4
+    size ........ 3.24 GB   modified 2026-07-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-7 AnuSam-PreRift/7-24/DELIVERABLES/ANUSAM-PreRiftDecks.mp4
+    size ........ 5.45 GB   modified 2026-07-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-7 AnuSam-PreRift/7-24/DELIVERABLES/ANUSAM-Prerift-NasusZed.mp4
+    size ........ 2.46 GB   modified 2026-07-23
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Footage and Video Catchall / 2026-8 VendettaJudgeFAQ
+================================================================================
+
+Footage and Video Catchall/2026-8 VendettaJudgeFAQ/FINALS/judgereview-vendetta.mp4
+    size ........ 9.74 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... Footage and Video Catchall/2026-8 VendettaJudgeFAQ/FINALS/VendettaJudgeFAQ_Thumbnail-v1.jpg
+
+Footage and Video Catchall/2026-8 VendettaJudgeFAQ/FINALS/shorts/judge-akali-correction.mp4
+    size ........ 0.02 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Footage and Video Catchall/2026-8 VendettaJudgeFAQ/FINALS/shorts/judge-ki-barrier-order.mp4
+    size ........ 0.01 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Live Streams + Events / 2025
+================================================================================
+
+Live Streams + Events/2025/2025-11 SCG Event/PHOTOS AND POST PRODUCTION/Day 1/Video/G2-JIMDAVISCASANOVAJINXTEEMO/Finals/TES JimDavisvsCas-FIRST CUT.mp4
+    size ........ 8.23 GB   modified 2025-11-28
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2025/2025-11 SCG Event/PHOTOS AND POST PRODUCTION/Day 2/WORLDS BUNDLE/Finals/Worlds Bundle Final V1.mp4
+    size ........ 0.66 GB   modified 2025-12-13   (+1 older version(s) in the same folder, 1.34 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Live Streams + Events / 2026-07 Convergence #1
+================================================================================
+
+Live Streams + Events/2026-07 Convergence #1/VODS/05 - Round 5 - Sevbash (Master Yi) vs Gotachi (Azir).mp4   (inferred)
+    size ........ 0.12 GB   modified 2026-08-11
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-07 Convergence #1/VODS/10 - Grand Finals - Sevbash (Master Yi) vs Aa Matmatu (Rengar).mp4   (inferred)
+    size ........ 0.13 GB   modified 2026-08-11
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Live Streams + Events / 2026-08 Convergence #2
+================================================================================
+
+Live Streams + Events/2026-08 Convergence #2/VODS/08 - Top 8 - Hi Imjozo (Master Yi) vs Construct (Irelia).mp4   (inferred)
+    size ........ 1.77 GB   modified 2026-08-16
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-08 Convergence #2/VODS/Partials/19 - Top 4 Partial - Hiimjozo (Master Yi) vs Subops Peninha (Kennen).mp4   (inferred)
+    size ........ 0.61 GB   modified 2026-08-16
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Live Streams + Events / 2026-09 Riftbound RQ Singapore
+================================================================================
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0010.MP4.mp4
+    size ........ 18.3 GB   modified 2018-10-16
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0012.MP4.mp4
+    size ........ 9.27 GB   modified 2018-10-16
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0013.MP4.mp4
+    size ........ 21.88 GB   modified 2018-10-16
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0023.MP4.mp4
+    size ........ 0.12 GB   modified 2018-10-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0024.MP4.mp4
+    size ........ 0.64 GB   modified 2018-10-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0026.MP4.mp4
+    size ........ 1.48 GB   modified 2018-10-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0027.MP4.mp4
+    size ........ 0.44 GB   modified 2018-10-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0028.MP4.mp4
+    size ........ 0.13 GB   modified 2018-10-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/C0029.MP4.mp4
+    size ........ 0.16 GB   modified 2018-10-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/DJI_20260904024604_0061_D.MP4.mp4
+    size ........ 1.35 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/DJI_20260904025957_0062_D.MP4.mp4
+    size ........ 0.4 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/DJI_20260904030443_0063_D.MP4.mp4
+    size ........ 0.19 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/DJI_20260905031106_0064_D.MP4.mp4
+    size ........ 0.81 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/DJI_20260906010838_0066_D.MP4.mp4
+    size ........ 15.41 GB   modified 2026-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/DJI_20260906015219_0067_D.MP4.mp4
+    size ........ 12.04 GB   modified 2026-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260902_004233_004.mp4
+    size ........ 0.99 GB   modified 2026-09-02
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260902_013249_005.mp4
+    size ........ 0.0 GB   modified 2026-09-02
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260902_041940_006.mp4
+    size ........ 1.76 GB   modified 2026-09-02
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260903_105202_008.mp4
+    size ........ 0.04 GB   modified 2026-09-03
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260903_105213_009.mp4
+    size ........ 0.13 GB   modified 2026-09-03
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260903_105250_010.mp4
+    size ........ 0.15 GB   modified 2026-09-03
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260903_105332_011.mp4
+    size ........ 0.15 GB   modified 2026-09-03
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260903_105406_012.mp4
+    size ........ 0.16 GB   modified 2026-09-03
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260903_105519_013.mp4
+    size ........ 0.15 GB   modified 2026-09-03
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_152305_014.mp4
+    size ........ 0.52 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_153121_015.mp4
+    size ........ 0.53 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_154457_016.mp4
+    size ........ 0.09 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_154841_017.mp4
+    size ........ 0.13 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_155626_018.mp4
+    size ........ 0.17 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_161635_019.mp4
+    size ........ 0.08 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_170610_020.mp4
+    size ........ 0.05 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190422_021.mp4
+    size ........ 0.07 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190422_021_001.mp4
+    size ........ 0.07 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190439_022.mp4
+    size ........ 0.07 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190439_022_001.mp4
+    size ........ 0.07 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190504_023.mp4
+    size ........ 0.08 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190504_023_001.mp4
+    size ........ 0.08 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190535_024.mp4
+    size ........ 0.06 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190556_025.mp4
+    size ........ 0.03 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190556_025_001.mp4
+    size ........ 0.03 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190610_026.mp4
+    size ........ 0.04 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190610_026_001.mp4
+    size ........ 0.04 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190629_027.mp4
+    size ........ 0.04 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190629_027_001.mp4
+    size ........ 0.04 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190716_028.mp4
+    size ........ 0.04 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190716_028_001.mp4
+    size ........ 0.04 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190728_029.mp4
+    size ........ 0.07 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190728_029_001.mp4
+    size ........ 0.07 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190806_030.mp4
+    size ........ 0.09 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190806_030_001.mp4
+    size ........ 0.09 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190919_031.mp4
+    size ........ 0.1 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_190919_031_001.mp4
+    size ........ 0.1 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_194549_032.mp4
+    size ........ 0.27 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_194707_033.mp4
+    size ........ 0.56 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_194900_034.mp4
+    size ........ 0.76 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_195325_036.mp4
+    size ........ 0.11 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_195404_037.mp4
+    size ........ 0.13 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_195447_038.mp4
+    size ........ 0.06 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_195539_039.mp4
+    size ........ 0.15 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260904_195637_040.mp4
+    size ........ 0.13 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_074953_041.mp4
+    size ........ 0.34 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_075347_042.mp4
+    size ........ 0.17 GB   modified 2026-09-04
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_081328_043.mp4
+    size ........ 0.24 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_081516_044.mp4
+    size ........ 0.05 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_084007_045.mp4
+    size ........ 0.12 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_085229_046.mp4
+    size ........ 0.35 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_085521_047.mp4
+    size ........ 1.17 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_085905_048.mp4
+    size ........ 0.0 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_090014_049.mp4
+    size ........ 0.09 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_090118_050.mp4
+    size ........ 0.75 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_091923_051.mp4
+    size ........ 0.4 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_092232_053.mp4
+    size ........ 0.6 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_171301_055.mp4
+    size ........ 0.8 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_183011_056.mp4
+    size ........ 0.68 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_213030_057.mp4
+    size ........ 0.61 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_215709_058.mp4
+    size ........ 0.14 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_220201_059.mp4
+    size ........ 0.31 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_220304_060.mp4
+    size ........ 0.01 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_225008_061.mp4
+    size ........ 1.01 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_230949_062.mp4
+    size ........ 0.65 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_231234_063.mp4
+    size ........ 0.08 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260905_231343_064.mp4
+    size ........ 0.68 GB   modified 2026-09-05
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260906_081748_065.mp4
+    size ........ 0.2 GB   modified 2026-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260906_210533_066.mp4
+    size ........ 0.41 GB   modified 2026-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260906_210716_067.mp4
+    size ........ 0.41 GB   modified 2026-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260906_210844_068.mp4
+    size ........ 0.14 GB   modified 2026-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260906_235804_069.mp4
+    size ........ 3.69 GB   modified 2026-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/BLOG/9-14 UPLOAD/VID_20260907_001021_070.mp4
+    size ........ 0.22 GB   modified 2026-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/EXPORT/A ROLL.mp4
+    size ........ 3.89 GB   modified 2026-09-15
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/EXPORT/B ROLL.mp4
+    size ........ 8.18 GB   modified 2026-09-15
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/EXPORT/C ROLL.mp4
+    size ........ 0.95 GB   modified 2026-09-15
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/EXPORT/DORAN'S.mp4
+    size ........ 1.06 GB   modified 2026-09-15
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Live Streams + Events/2026-09 Riftbound RQ Singapore/EXPORT/INTERIVEWS.mp4
+    size ........ 12.95 GB   modified 2026-09-15
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Reoccurring Content / 2025-06 TheWinningPoint Podcast
+================================================================================
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/1-12-2026 EP 30/FINALS/EP30-V1.mp4
+    size ........ 7.83 GB   modified 2026-01-16   (+1 older version(s) in the same folder, 15.88 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/1-12-2026 EP 30/FINALS/EP30-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-12-2026 EP 30/FINALS/MainThumbnail-116.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-12-2026 EP 30/FINALS/EP30-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/1-20-2026 EP31/FINALS/EP30-V1DRAFT.mp4
+    size ........ 7.73 GB   modified 2026-01-21
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/1-20-2026 EP31/FINALS/EP31-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-20-2026 EP31/FINALS/MainThumbnail-123-Alt2.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-20-2026 EP31/FINALS/EP31-V1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/1-20-2026 EP31/FINALS/EP31-V1.mp4
+    size ........ 7.73 GB   modified 2026-01-21
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/1-20-2026 EP31/FINALS/EP31-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-20-2026 EP31/FINALS/MainThumbnail-123-Alt2.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-20-2026 EP31/FINALS/EP31-V1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/1-27-2025 EP32/FINALS/EP32-V2.mp4
+    size ........ 7.7 GB   modified 2026-01-30   (+1 older version(s) in the same folder, 15.43 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/1-27-2025 EP32/FINALS/EP32-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-27-2025 EP32/FINALS/MainThumbnail-129.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-27-2025 EP32/FINALS/EP32-V2.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V1-DRAFT.mp4
+    size ........ 7.86 GB   modified 2026-01-06
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/MainThumbnail-15.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V2-INTRO.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V1-NOINTRO.mp4
+    size ........ 7.56 GB   modified 2026-01-08
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/MainThumbnail-15.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V1-NOINTRO_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V2-INTRO.mp4
+    size ........ 7.55 GB   modified 2026-01-08
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/MainThumbnail-15.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/1-5-2026 EP29/FINALS/EP29-V2-INTRO.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/EP34-V1.mp4
+    size ........ 8.07 GB   modified 2026-02-12   (+1 older version(s) in the same folder, 16.11 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/EP34-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/EP34-Thumbnail-v2.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/EP34-V1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/subs/ep56-v1-anu.mp4
+    size ........ 5.83 GB   modified 2026-07-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/subs/ep56-v1-blevins.mp4
+    size ........ 5.84 GB   modified 2026-07-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/subs/ep56-v1-charmer.mp4
+    size ........ 5.82 GB   modified 2026-07-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/subs/ep56-v1-pastry.mp4
+    size ........ 4.23 GB   modified 2026-07-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2-11-2026 EP34/Finals/subs/ep56-v1-program.mp4
+    size ........ 5.74 GB   modified 2026-07-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2-3-2026 EP33/FINALS/EP33.mp4
+    size ........ 7.39 GB   modified 2026-02-06   (+1 older version(s) in the same folder, 14.87 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2-3-2026 EP33/FINALS/EP33-TRANSCRIPT.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2-3-2026 EP33/FINALS/EP33-Thumbnail-v1.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2-3-2026 EP33/FINALS/EP33_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/FINALS/EP18.mp4
+    size ........ 8.55 GB   modified 2025-10-09
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/FINALS/EP18-Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/FINALS/MainThumbnail-106.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/FINALS/EP18.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/FINALS/WPEP18-v2.mp4
+    size ........ 7.51 GB   modified 2025-10-09
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/FINALS/EP18-Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/FINALS/MainThumbnail-106.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/FINALS/EP18.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/SHORTS/FINALS/18-1 Holographics.mp4
+    size ........ 0.13 GB   modified 2025-10-09
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/SHORTS/FINALS/Houston.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/SHORTS/FINALS/18-2 Frankenstein.mp4
+    size ........ 0.08 GB   modified 2025-10-09
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/SHORTS/FINALS/Houston.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/SHORTS/FINALS/18-3 Vegas Announcement.mp4
+    size ........ 0.11 GB   modified 2025-10-10
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/SHORTS/FINALS/Houston.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/SHORTS/FINALS/18-4 Signup Soldout.mp4
+    size ........ 0.09 GB   modified 2025-10-10
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-6-2025 EP18/SHORTS/FINALS/Houston.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-1-2025 EP26/FINALS/EP26-FIRSTCUT-DRAFT.mp4
+    size ........ 5.22 GB   modified 2025-12-02
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-1-2025 EP26/FINALS/EP26-SECONDCUT.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-1-2025 EP26/FINALS/MainThumbnail-121.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-1-2025 EP26/FINALS/EP26-SECONDCUT_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-1-2025 EP26/FINALS/EP26-SECONDCUT.mp4
+    size ........ 8.01 GB   modified 2025-12-03
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-1-2025 EP26/FINALS/EP26-SECONDCUT.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-1-2025 EP26/FINALS/MainThumbnail-121.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-1-2025 EP26/FINALS/EP26-SECONDCUT_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-16-2025 EP28/FINALS/WPEP28-V1.mp4
+    size ........ 7.11 GB   modified 2025-12-18   (+2 older version(s) in the same folder, 21.58 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-16-2025 EP28/FINALS/WPEP28-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-16-2025 EP28/FINALS/MainThumbnail-1218.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-16-2025 EP28/FINALS/WPEP28-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/EP27-V2.mp4
+    size ........ 8.31 GB   modified 2025-12-11   (+1 older version(s) in the same folder, 16.65 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/EP27-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/MainThumbnail-129.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/EP27-V2_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/Hello.mp4
+    size ........ 0.01 GB   modified 2025-12-11
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/EP27-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/MainThumbnail-129.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/EP27-V2_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/SHORTS/EP27-2.mp4
+    size ........ 0.05 GB   modified 2025-12-11   (+1 older version(s) in the same folder, 0.17 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/EP27-V1.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/12-9-2025 EP27/FINALS/EP27-V2_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-13-2025 EP1/Finals/Shorts/Hidden/6-13-25 Hidden.mp4
+    size ........ 0.03 GB   modified 2025-06-16
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-13-2025 EP1/Finals/Shorts/Hidden/6-13-25 Hidden.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-13-2025 EP1/Finals/WPEP1-TRailer.mp4
+    size ........ 0.05 GB   modified 2025-06-16
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-13-2025 EP1/Finals/WPEP1 Transcript.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-13-2025 EP1/Finals/WPEP1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-13-2025 EP1/Finals/WPEP1.mp4
+    size ........ 4.22 GB   modified 2025-06-16
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-13-2025 EP1/Finals/WPEP1 Transcript.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-13-2025 EP1/Finals/WPEP1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-19-2025 EP2/Finals/WPEP2 - Trailer.mp4
+    size ........ 0.07 GB   modified 2025-06-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-19-2025 EP2/Finals/Winning Point Episode 2 - Final.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-19-2025 EP2/Finals/Winning Point Episode 2 - Final.mp4
+    size ........ 9.46 GB   modified 2025-06-24
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-19-2025 EP2/Finals/Winning Point Episode 2 - Final.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-17-2025 EP6/Finals/WPEP6 - Trailer.mp4
+    size ........ 0.06 GB   modified 2025-07-21
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-17-2025 EP6/Finals/MainThumbnail 7172025.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-17-2025 EP6/Finals/WPEP6.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-17-2025 EP6/Finals/WPEP6.mp4
+    size ........ 8.32 GB   modified 2025-07-21
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-17-2025 EP6/Finals/MainThumbnail 7172025.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-17-2025 EP6/Finals/WPEP6.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-22-2025 EP7/Finals/WPEP7 - FINAL.mp4
+    size ........ 9.86 GB   modified 2025-07-29
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-22-2025 EP7/WPEP7 - Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-22-2025 EP7/Finals/MainThumbnail-7222025.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-22-2025 EP7/Finals/WPEP7 - FINAL_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-29-2025 EP8/Finals/WPEP8.mp4
+    size ........ 9.66 GB   modified 2025-08-05
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-29-2025 EP8/Finals/WPEP8 - Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-29-2025 EP8/Finals/72925 MainThumbNail2.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-29-2025 EP8/Finals/WPEP8 - AUDIO.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-3-2025 EP4/Finals/Trailer.mp4
+    size ........ 0.07 GB   modified 2025-07-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-3-2025 EP4/Finals/WPEP4.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-3-2025 EP4/Finals/WPEP4.mp4
+    size ........ 9.52 GB   modified 2025-07-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-3-2025 EP4/Finals/WPEP4.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-9-2025 EP5/FINALS/WPEP6 - Trailer.mp4
+    size ........ 0.06 GB   modified 2025-07-21
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-9-2025 EP5/FINALS/WPEP6.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-9-2025 EP5/FINALS/WPEP6.mp4
+    size ........ 8.32 GB   modified 2025-07-21
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/7-9-2025 EP5/FINALS/WPEP6.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-15-2025 EP10/Finals/WPEP10 - FinalCut.mp4
+    size ........ 10.37 GB   modified 2025-08-24   (+1 older version(s) in the same folder, 20.58 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-15-2025 EP10/Finals/Blev-Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-15-2025 EP10/Finals/MainThumbnail-815.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-15-2025 EP10/Finals/WPEP10 - FinalCut_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-21-2025 EP11/Final/WPEP11 - FinalCut.mp4
+    size ........ 10.22 GB   modified 2025-08-26   (+1 older version(s) in the same folder, 20.28 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-21-2025 EP11/Final/Pastry.prtranscript
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-21-2025 EP11/Final/MainThumbnail-821.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-21-2025 EP11/Final/WPEP11 - FinalCut_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/12.4.mp4
+    size ........ 0.14 GB   modified 2025-09-19
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/Thumbnail3.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/Annie vs Darius Matchup Insights.mp4
+    size ........ 0.14 GB   modified 2025-09-07   (+1 older version(s) in the same folder, 0.14 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/Thumbnail3.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/The Debate on Expensive Collector Cards and Pricing in TCGs.mp4
+    size ........ 0.1 GB   modified 2025-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/Thumbnail3.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/ViRat the Wind Combo Analysis.mp4
+    size ........ 0.04 GB   modified 2025-09-08
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/Thumbnail3.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/Why Kaisa Deck is Considered Overpowered.mp4
+    size ........ 0.06 GB   modified 2025-09-07   (+1 older version(s) in the same folder, 0.12 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/Shorts/Thumbnail3.png
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/WPEP12 - FINAL CUT.mp4
+    size ........ 9.6 GB   modified 2025-09-05   (+1 older version(s) in the same folder, 19.04 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/MainThumbnail-828.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-28-2025 EP12/Finals/WPEP12 - FINAL CUT_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-7-2025 EP9/Finals/WPEP9 - SecondCut.mp4
+    size ........ 10.15 GB   modified 2025-08-12   (+1 older version(s) in the same folder, 20.14 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-7-2025 EP9/Finals/2-MainThumbnail-8725.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-7-2025 EP9/Finals/WPEP9 - SecondCut_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-15-2025 EP15/FINALS/Shorts/15.1/15_1-v2.mp4
+    size ........ 0.05 GB   modified 2025-09-21   (+1 older version(s) in the same folder, 0.15 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-15-2025 EP15/FINALS/Shorts/15.1/15.1.jpg
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-15-2025 EP15/FINALS/Shorts/15.2/15-2.mp4
+    size ........ 0.06 GB   modified 2025-09-21
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-15-2025 EP15/FINALS/Shorts/15.2/15.2 Thumb.jpg
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-15-2025 EP15/FINALS/WPEP15.mp4
+    size ........ 8.09 GB   modified 2025-09-19
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-15-2025 EP15/FINALS/WPEP15-SecondCut.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-15-2025 EP15/FINALS/MainThumbnail-915.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-15-2025 EP15/FINALS/WPEP15.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-16-2025 Yuuj/FINALS/Yuuj Interview.mp4
+    size ........ 2.48 GB   modified 2025-09-21
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-16-2025 Yuuj/FINALS/Yuuj Interview.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-16-2025 Yuuj/FINALS/ThumbnailYuuj916.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-16-2025 Yuuj/FINALS/Yuuj Interview_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/SHORTS/16-1 Salvage.mp4
+    size ........ 0.06 GB   modified 2025-09-28
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/SHORTS/16-1 Salvage.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/WPEP16 - Final V1_Video.mp4
+    size ........ 5.5 GB   modified 2025-09-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/WPEP16 - Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/MainThumbnail-922.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/WPEP16 - Final V1_Audio Only.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/WPEP16 - Final V1_VideoWithIntro-2.mp4
+    size ........ 5.53 GB   modified 2025-09-26   (+2 older version(s) in the same folder, 5.53 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/WPEP16 - Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/MainThumbnail-922.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-22-2025 EP16/FINAL/WPEP16 - Final V1_Video-WithIntro_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/17.1.mp4
+    size ........ 0.1 GB   modified 2025-10-06
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/EP17-Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/MainThumbnail-930.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/EP17-Firstcut.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/17.2.mp4
+    size ........ 0.08 GB   modified 2025-10-06
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/EP17-Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/MainThumbnail-930.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/EP17-Firstcut.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/WPEP17.mp4
+    size ........ 7.25 GB   modified 2025-10-01
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/EP17-Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/MainThumbnail-930.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-30-2025 EP17/FINALS/EP17-Firstcut.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/Discussion on Jinx Card Strategy and Meta_2.mp4
+    size ........ 0.19 GB   modified 2025-09-11
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 - FIRSTCUT Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/MainThumbnail-94.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 FinalV1 AudioOnly.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/Epic Game Moment and Strategic Depth.mp4
+    size ........ 0.09 GB   modified 2025-09-21
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 - FIRSTCUT Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/MainThumbnail-94.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 FinalV1 AudioOnly.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/Is Kaisa's Dominance a Problem-.mp4
+    size ........ 0.08 GB   modified 2025-09-11
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 - FIRSTCUT Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/MainThumbnail-94.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 FinalV1 AudioOnly.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 FinalV1.mp4
+    size ........ 7.62 GB   modified 2025-09-10
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 - FIRSTCUT Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/MainThumbnail-94.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-4-2025 EP13/Finals/WPEP13 FinalV1 AudioOnly.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-8-2025 EP 14/Finals/WPEP14 - FinalCut-v3.mp4
+    size ........ 7.97 GB   modified 2025-09-12   (+2 older version(s) in the same folder, 20.18 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-8-2025 EP 14/Finals/BlevEP14.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-8-2025 EP 14/Finals/MainThumbnail-98.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/9-8-2025 EP 14/Finals/WPEP14 - FinalCut_1-v2.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/3-10-2026 EP37/FINALS/WPEP37-V2.mp4
+    size ........ 7.28 GB   modified 2026-03-12   (+1 older version(s) in the same folder, 14.62 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-10-2026 EP37/FINALS/EP37-v2-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-10-2026 EP37/FINALS/WPEP37-DRAFT.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/3-17-2026 EP38/FINALS/EP38-V1.mp4
+    size ........ 9.07 GB   modified 2026-03-19
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-17-2026 EP38/FINALS/EP38-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-17-2026 EP38/FINALS/EP38-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/3-24-2026 EP39/FINALS/EP39-V1.mp4
+    size ........ 7.57 GB   modified 2026-03-25
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-24-2026 EP39/FINALS/EP39-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-24-2026 EP39/FINALS/EP39-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/3-24-2026 EP39/FINALS/SHORTS/39.1-FutureVideoSpoiler.mp4
+    size ........ 0.05 GB   modified 2026-03-25
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/3-24-2026 EP39/FINALS/SHORTS/39.2-PurpleDraven.mp4
+    size ........ 0.06 GB   modified 2026-03-31
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/3-31-2026 EP40/FINALS/WPEP40-V1.mp4
+    size ........ 7.85 GB   modified 2026-04-01
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-31-2026 EP40/FINALS/EP40-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-31-2026 EP40/FINALS/WPEP40-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/3-4-2026 EP36/FINALS/EP36-V2.mp4
+    size ........ 6.9 GB   modified 2026-03-06   (+1 older version(s) in the same folder, 13.77 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-4-2026 EP36/FINALS/EP36-THUMBNAIL.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/3-4-2026 EP36/FINALS/EP36-V2_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/4-14-2026 EP42/FINALS/WPEP-42-V1.mp4
+    size ........ 6.82 GB   modified 2026-04-15
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/4-14-2026 EP42/FINALS/EP42-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/4-14-2026 EP42/FINALS/WPEP-42-V1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/4-21-2026 EP43/FINALS/EP43-V1.mp4
+    size ........ 6.05 GB   modified 2026-04-22
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/4-21-2026 EP43/FINALS/EP43-V1.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/4-21-2026 EP43/FINALS/EP43-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/4-28-2026 EP44/FINALS/EP44-V1.mp4
+    size ........ 6.38 GB   modified 2026-04-29
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/4-28-2026 EP44/FINALS/EP44-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/4-28-2026 EP44/FINALS/EP44-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/4-7-2026 EP41/FINALS/EP41.mp4
+    size ........ 5.86 GB   modified 2026-04-08
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/4-7-2026 EP41/FINALS/EP41-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/4-7-2026 EP41/FINALS/EP41_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-12-2026 EP46/Finals/EP46-Shorts-1.mp4
+    size ........ 0.11 GB   modified 2026-05-21   (+2 older version(s) in the same folder, 0.42 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-12-2026 EP46/Finals/WP46-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-12-2026 EP46/Finals/EP46-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-12-2026 EP46/Finals/WP46-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-12-2026 EP46/Finals/WP46-V1.mp4
+    size ........ 7.96 GB   modified 2026-05-13
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-12-2026 EP46/Finals/WP46-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-12-2026 EP46/Finals/EP46-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-12-2026 EP46/Finals/WP46-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-Short-1.mp4
+    size ........ 0.12 GB   modified 2026-05-21
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-V3_2.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-Shorts-2.mp4
+    size ........ 0.1 GB   modified 2026-05-21
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-V3_2.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-V3_1.mp4
+    size ........ 7.21 GB   modified 2026-05-21   (+3 older version(s) in the same folder, 28.8 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-19-2026 EP47/FINALS/EP47-V3_2.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-Shorts-1.mp4
+    size ........ 0.04 GB   modified 2026-05-27
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-Shorts-2-pt1.mp4
+    size ........ 0.1 GB   modified 2026-05-28
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-Shorts-3-pt2.mp4
+    size ........ 0.08 GB   modified 2026-05-28
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1.mp4
+    size ........ 6.08 GB   modified 2026-05-27
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-26-2026 EP48/FINALS/EP48-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/5-5-2026 WP45/FINALS/EP45-V1.mp4
+    size ........ 6.34 GB   modified 2026-05-07
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-5-2026 WP45/FINALS/EP45-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/5-5-2026 WP45/FINALS/EP45-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/6-01-2026 EP49/Finals/EP49-Shorts-3.mp4
+    size ........ 0.1 GB   modified 2026-06-11   (+2 older version(s) in the same folder, 0.26 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-01-2026 EP49/Finals/EP49-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-01-2026 EP49/Finals/EP49-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/6-01-2026 EP49/Finals/EP49-V1.mp4
+    size ........ 7.02 GB   modified 2026-06-03
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-01-2026 EP49/Finals/EP49-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-01-2026 EP49/Finals/EP49-V1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/6-16-2026 EP51/FINALS/EP51-V1.mp4
+    size ........ 7.0 GB   modified 2026-06-17
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/6-16-2026 EP51/FINALS/EP50-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-16-2026 EP51/FINALS/EP50-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-16-2026 EP51/FINALS/EP51-V1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/6-23-2026 EP52/FINALS/ep52-v1.mp4
+    size ........ 6.88 GB   modified 2026-06-24
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/6-23-2026 EP52/FINALS/ep52-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-23-2026 EP52/FINALS/EP52-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-23-2026 EP52/FINALS/ep52-v1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/6-30-2026 EP53/FINALS/ep53-v1.mp4
+    size ........ 6.57 GB   modified 2026-07-01
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/6-30-2026 EP53/FINALS/EP53-Transcript.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-30-2026 EP53/FINALS/EP53-Thumbnail_Final.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-30-2026 EP53/FINALS/ep53-v1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/6-9-2026 EP50/FINALS/EP50-V2.mp4
+    size ........ 7.25 GB   modified 2026-06-10   (+1 older version(s) in the same folder, 14.43 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/6-9-2026 EP50/FINALS/EP50-V1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-9-2026 EP50/FINALS/EP50-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/6-9-2026 EP50/FINALS/EP50-V3.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-14-2026 EP55/FINALS/EP55_Short_2.mp4
+    size ........ 0.09 GB   modified 2026-07-22   (+1 older version(s) in the same folder, 0.21 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-14-2026 EP55/FINALS/ep55-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-14-2026 EP55/FINALS/EP55-Thumbnail_R1.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-14-2026 EP55/FINALS/ep55-v1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-14-2026 EP55/FINALS/ep55-v1.mp4
+    size ........ 8.13 GB   modified 2026-07-15
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-14-2026 EP55/FINALS/ep55-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-14-2026 EP55/FINALS/EP55-Thumbnail_R1.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-14-2026 EP55/FINALS/ep55-v1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/wp56-01-three-dads.mp4
+    size ........ 0.06 GB   modified 2026-07-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/wp56-02-climb-abuser.mp4
+    size ........ 0.04 GB   modified 2026-07-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/wp56-03-doom-blade.mp4
+    size ........ 0.05 GB   modified 2026-07-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/wp56-04-snapcaster-fizz.mp4
+    size ........ 0.07 GB   modified 2026-07-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/wp56-05-worse-than-yuumi.mp4
+    size ........ 0.06 GB   modified 2026-07-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/wp56-06-ban-ekko.mp4
+    size ........ 0.05 GB   modified 2026-07-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/wp56-07-six-am.mp4
+    size ........ 0.07 GB   modified 2026-07-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/wp56-08-spiderlings.mp4
+    size ........ 0.06 GB   modified 2026-07-25
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/ep56-v1.mp4
+    size ........ 5.75 GB   modified 2026-07-22
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/ep56-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/EP56-Thumbnail_Final.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-21-2026 EP56/FINALS/ep56-v1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/FINALS/ep57-v2.mp4
+    size ........ 5.63 GB   modified 2026-07-30   (+1 older version(s) in the same folder, 11.25 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/FINALS/ep57-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/FINALS/EP57-Thumbnail_Final.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/FINALS/ep57-v1_1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/VODS/EXPORTS/ep57-v1-Blevins.mp4
+    size ........ 5.97 GB   modified 2026-07-29
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/VODS/EXPORTS/ep57-v1-Cas.mp4
+    size ........ 5.53 GB   modified 2026-07-29
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/VODS/EXPORTS/ep57-v1-Pastry.mp4
+    size ........ 4.2 GB   modified 2026-07-29
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/VODS/EXPORTS/ep57-v1.mp4
+    size ........ 5.57 GB   modified 2026-07-29
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/FINALS/ep57-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/FINALS/EP57-Thumbnail_Final.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-28-2026 EP57/FINALS/ep57-v1_1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-7-2026 EP54/FINALS/EP54_Short_3.mp4
+    size ........ 0.11 GB   modified 2026-07-20   (+2 older version(s) in the same folder, 0.33 GB for the set)
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-7-2026 EP54/FINALS/ep54-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-7-2026 EP54/FINALS/EP54-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-7-2026 EP54/FINALS/ep54-v1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/7-7-2026 EP54/FINALS/ep54-v1.mp4
+    size ........ 7.24 GB   modified 2026-07-09
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/7-7-2026 EP54/FINALS/ep54-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-7-2026 EP54/FINALS/EP54-Thumbnail.jpg
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/7-7-2026 EP54/FINALS/ep54-v1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SEGMENTS/ep59-blev.mp4
+    size ........ 6.96 GB   modified 2026-08-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SEGMENTS/ep59-cas.mp4
+    size ........ 6.57 GB   modified 2026-08-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SEGMENTS/ep59-charmer.mp4
+    size ........ 5.55 GB   modified 2026-08-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SEGMENTS/ep59-pastry.mp4
+    size ........ 6.42 GB   modified 2026-08-13
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SEGMENTS/judgereview-vendetta.mp4
+    size ........ 9.74 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SHORTS/wp59-01-rengar-25-1-1.mp4
+    size ........ 0.05 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SHORTS/wp59-03-otterpus-denied-three.mp4
+    size ........ 0.04 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SHORTS/wp59-04-crack-mel.mp4
+    size ........ 0.03 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SHORTS/wp59-05-diana-51.mp4
+    size ........ 0.04 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SHORTS/wp59-06-kennen-nobody-knows.mp4
+    size ........ 0.04 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SHORTS/wp59-07-draft-crash-out.mp4
+    size ........ 0.05 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/SHORTS/wp59-08-charmer-draft-defense.mp4
+    size ........ 0.05 GB   modified 2026-08-14
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/ep59-v2.mp4
+    size ........ 6.63 GB   modified 2026-08-13   (+1 older version(s) in the same folder, 13.22 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/EP59-Thumbnail_FinalA.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/8-11-2026 EP59/FINALS/ep59_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/ep58-v1.mp4
+    size ........ 7.57 GB   modified 2026-08-07
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/ep58-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/EP58-Thumbnail_Final.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/ep58-v1_1.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/segments/ep58-v1-blevins.mp4
+    size ........ 8.22 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/segments/ep58-v1-cas.mp4
+    size ........ 7.58 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/segments/ep58-v1-charmer.mp4
+    size ........ 8.16 GB   modified 2026-08-06
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/segments/ep58-v1-program.mp4
+    size ........ 7.55 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/shorts/wp58-01-kennen-ban.mp4
+    size ........ 0.05 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/shorts/wp58-03-the-minion.mp4
+    size ........ 0.03 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/shorts/wp58-04-legacy-not-radiance.mp4
+    size ........ 0.03 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/shorts/wp58-05-chogath-monster-poster.mp4
+    size ........ 0.04 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/shorts/wp58-06-garen-awarded-to-no-one.mp4
+    size ........ 0.04 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/8-5-2026 EP58/FINALS/shorts/wp58-08-skirmish-fomo.mp4
+    size ........ 0.03 GB   modified 2026-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+    mp3 ......... *** MISSING ***
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/9-16-2026 EP63/FINALS/WPEP63.mp4
+    size ........ 5.13 GB   modified 2026-09-17
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/9-16-2026 EP63/FINALS/EP63-Thumbnail_Final.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/9-16-2026 EP63/FINALS/WPEP63.mp3
+
+Reoccurring Content/2025-06 TheWinningPoint Podcast/9-9-2026 EP62/FINAL/ep62-v1.mp4
+    size ........ 4.79 GB   modified 2026-09-10
+    transcript .. Reoccurring Content/2025-06 TheWinningPoint Podcast/9-9-2026 EP62/FINAL/ep62-v1.txt
+    thumbnail ... Reoccurring Content/2025-06 TheWinningPoint Podcast/9-9-2026 EP62/FINAL/EP62-Thumbnail_Final.png
+    mp3 ......... Reoccurring Content/2025-06 TheWinningPoint Podcast/9-9-2026 EP62/FINAL/ep62-v1_1.mp3
+
+================================================================================
+Reoccurring Content / 2025-08 BattlefieldBreakdown
+================================================================================
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/05-18-2026 EP11/FINALS/BB-11-V1.mp4
+    size ........ 2.91 GB   modified 2026-05-19
+    transcript .. Reoccurring Content/2025-08 BattlefieldBreakdown/05-18-2026 EP11/FINALS/BB-11-V1.txt
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/05-18-2026 EP11/FINALS/BB-EP11-FINAL.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/11-29-2025 EP8/Finals/BB-8-V1.mp4
+    size ........ 3.9 GB   modified 2025-11-29
+    transcript .. Reoccurring Content/2025-08 BattlefieldBreakdown/11-29-2025 EP8/Finals/BB-8-V1.txt
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/11-29-2025 EP8/Finals/BB-MainThumbnail112912025-2.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/12-8-2025 EP9/FINALS/BB-8-V1.mp4
+    size ........ 3.69 GB   modified 2025-12-10
+    transcript .. Reoccurring Content/2025-08 BattlefieldBreakdown/12-8-2025 EP9/FINALS/BB-9-V1.txt
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/12-8-2025 EP9/FINALS/BB-MainThumbnail1282025.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/8-11-2025 EP2/Final/BB2-Final.mp4
+    size ........ 4.27 GB   modified 2025-08-16   (+1 older version(s) in the same folder, 8.47 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/8-11-2025 EP2/Final/811 Thumbnail.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/8-11-2025 EP2/Final/DeckDeepDive-MasterYi.mp4
+    size ........ 0.54 GB   modified 2025-08-16   (+3 older version(s) in the same folder, 3.35 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/8-11-2025 EP2/Final/811 Thumbnail.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/8-11-2025 EP2/Final/DeckDeepDive-MissFortune.mp4
+    size ........ 0.6 GB   modified 2025-08-16   (+1 older version(s) in the same folder, 1.19 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/8-11-2025 EP2/Final/811 Thumbnail.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/8-20-2025 EP3/Finals/BB3-Final.mp4
+    size ........ 3.37 GB   modified 2025-08-21   (+1 older version(s) in the same folder, 6.68 GB for the set)
+    transcript .. Reoccurring Content/2025-08 BattlefieldBreakdown/8-20-2025 EP3/Finals/BB-3Transcript.txt
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/8-20-2025 EP3/Finals/820Thumbnail.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/8-25-2025 EP4/Finals/BB4-Final.mp4
+    size ........ 3.72 GB   modified 2025-08-26   (+1 older version(s) in the same folder, 7.38 GB for the set)
+    transcript .. Reoccurring Content/2025-08 BattlefieldBreakdown/8-25-2025 EP4/Finals/BB-4.txt
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/8-25-2025 EP4/Finals/Thumbnail2.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/8-7-2025 EP1/Final/BB1-Final.mp4
+    size ........ 3.52 GB   modified 2025-08-07
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/8-7-2025 EP1/Final/MainThumbnail.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/8-7-2025 EP1/Final/The Debate on Expensive Collector Cards and Pricing in TCGs.76232.31764.m4v
+    size ........ 0.1 GB   modified 2025-09-06
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/8-7-2025 EP1/Final/MainThumbnail.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/9-15-2025 EP6/FINALS/BB-6.mp4
+    size ........ 2.05 GB   modified 2025-09-18
+    transcript .. Reoccurring Content/2025-08 BattlefieldBreakdown/9-15-2025 EP6/FINALS/BB-6.txt
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/9-15-2025 EP6/FINALS/BB-MainThumbnail-915.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/9-15-2025 EP6/FINALS/Shorts/6.1/6.1.mp4
+    size ........ 0.16 GB   modified 2025-09-21
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/9-15-2025 EP6/FINALS/Shorts/6.1/6.1Thumbnail.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/9-15-2025 EP6/FINALS/Shorts/6.2/6.2.mp4
+    size ........ 0.09 GB   modified 2025-09-21
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/9-15-2025 EP6/FINALS/Shorts/6.2/6.2.jpg
+
+Reoccurring Content/2025-08 BattlefieldBreakdown/9-8-2025 EP5/Finals/BB-5.mp4
+    size ........ 4.15 GB   modified 2025-09-10
+    transcript .. Reoccurring Content/2025-08 BattlefieldBreakdown/9-8-2025 EP5/Finals/BB-5 Transcript.txt
+    thumbnail ... Reoccurring Content/2025-08 BattlefieldBreakdown/9-8-2025 EP5/Finals/Thumbnail.jpg
+
+================================================================================
+Reoccurring Content / 2025-08 Co-Streams
+================================================================================
+
+Reoccurring Content/2025-08 Co-Streams/2025/Shanghai National Open Co-Stream/VODS/Shanghai National Open Final - Missing beginning need splyce from stream.mkv   (inferred)
+    size ........ 0.78 GB   modified 2025-11-02
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Reoccurring Content / 2025-12 Set Review
+================================================================================
+
+Reoccurring Content/2025-12 Set Review/Unleashed Set Release/FINALS/SHORTS/BLIGHTEDBATTLEAXE.mp4
+    size ........ 0.08 GB   modified 2026-04-08
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Unleashed Set Release/FINALS/SHORTS/HEEDLESSRESURRECTION.mp4
+    size ........ 0.07 GB   modified 2026-04-08
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Unleashed Set Release/FINALS/SHORTS/INVIOLUSVOX.mp4
+    size ........ 0.06 GB   modified 2026-04-08
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Unleashed Set Release/FINALS/SHORTS/MISTERROOT.mp4
+    size ........ 0.07 GB   modified 2026-04-08
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Unleashed Set Release/FINALS/SHORTS/VILEMAW.mp4
+    size ........ 0.05 GB   modified 2026-04-08
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Unleashed Set Release/FINALS/UNLEASHED-SETREVIEW-V1.mp4
+    size ........ 20.46 GB   modified 2026-04-05
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-12 Set Review/Unleashed Set Release/FINALS/SetReviewUnleashed-v1.jpg
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/BODY/Finals/Body Review 1.mp4
+    size ........ 2.24 GB   modified 2026-07-20
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-12 Set Review/Vendetta Set Release/BODY/Finals/THUMBNAIL_BodyB_Final.png
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/CALM/Final/calm-v1.mp4
+    size ........ 1.32 GB   modified 2026-07-20
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/CHAOS/FINALS/chaos-v1.mp4
+    size ........ 3.38 GB   modified 2026-07-22
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-12 Set Review/Vendetta Set Release/CHAOS/FINALS/THUMBNAIL-ChaosC_Final.png
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/FURY/Finals/fury-v1.mp4
+    size ........ 2.81 GB   modified 2026-07-20
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-12 Set Review/Vendetta Set Release/FURY/Thumbnails/Final Thumbnails/THUMBNAIL_FURY_Final.png
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/MIND/Finals/Mind Review 1.mp4
+    size ........ 2.33 GB   modified 2026-07-20
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-12 Set Review/Vendetta Set Release/MIND/Finals/THUMBNAIL-MindB_Final.png
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/ORDER/FINALS/order-v1.mp4
+    size ........ 3.22 GB   modified 2026-07-22
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2025-12 Set Review/Vendetta Set Release/ORDER/FINALS/THUMBNAIL-OrderB_Final.png
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-011-pendulum-blade.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-018-rage-amplifier.mp4
+    size ........ 0.03 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-020-twilight-reveler.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-023-endless-riches.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-031-twilight-shroud.mp4
+    size ........ 0.03 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-033-pakaa-protector.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-035-sanction.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-040-decree-of-focus.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-057-covert-informant.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-058-patched-porobot.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-064-plaza-guardian.mp4
+    size ........ 0.03 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-066-temporal-breach.mp4
+    size ........ 0.03 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-069-mel-newly-awakened.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-072-guttural-roar.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-082-profiteer.mp4
+    size ........ 0.03 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-086-gangplank-naval.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-104-tail-cloaked-matriarch.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-109-illaoi.mp4
+    size ........ 0.01 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-113-kennen.mp4
+    size ........ 0.01 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-125-hungry-wolf.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/ven-133-glowstone.mp4
+    size ........ 0.02 GB   modified 2026-07-24
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/SHORTS/DELIVERED SHORTS/TITLES-AND-DESCRIPTIONS.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2025-12 Set Review/Vendetta Set Release/WHICH LEGEND SHOULD YOU CHOOSE/FINALS/Legends-v1.mp4
+    size ........ 5.28 GB   modified 2026-07-23
+    transcript .. Reoccurring Content/2025-12 Set Review/Vendetta Set Release/WHICH LEGEND SHOULD YOU CHOOSE/FINALS/legends-v1.txt
+    thumbnail ... Reoccurring Content/2025-12 Set Review/Vendetta Set Release/WHICH LEGEND SHOULD YOU CHOOSE/FINALS/THUMBNAIL-Legend_Final.png
+
+================================================================================
+Reoccurring Content / 2026-1 First40
+================================================================================
+
+Reoccurring Content/2026-1 First40/1-12 Draven/FINALS/DRAVEN-V1.mp4
+    size ........ 2.27 GB   modified 2026-01-15
+    transcript .. Reoccurring Content/2026-1 First40/1-12 Draven/DRAVEN-V1.txt
+    thumbnail ... Reoccurring Content/2026-1 First40/1-12 Draven/FINALS/First40-Thumbnail-Draven.jpg
+
+Reoccurring Content/2026-1 First40/1-12 Ornn/FINALS/ORNN-V1.mp4
+    size ........ 1.65 GB   modified 2026-01-15
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-1 First40/1-12 Ornn/FINALS/First40-Thumbnail-Ornn.jpg
+
+Reoccurring Content/2026-1 First40/1-5 Fiora/FINALS/F40-FIORA-V2.mp4
+    size ........ 3.21 GB   modified 2026-01-07   (+1 older version(s) in the same folder, 6.38 GB for the set)
+    transcript .. Reoccurring Content/2026-1 First40/1-5 Fiora/FINALS/F40-FIORA-V1.txt
+    thumbnail ... Reoccurring Content/2026-1 First40/1-5 Fiora/FINALS/First40-Thumbnail.jpg
+
+Reoccurring Content/2026-1 First40/1-9 Reksai/FINALS/REKSAI-V1.mp4
+    size ........ 3.16 GB   modified 2026-01-11
+    transcript .. Reoccurring Content/2026-1 First40/1-9 Reksai/FINALS/REKSAI-V1.txt
+    thumbnail ... Reoccurring Content/2026-1 First40/1-9 Reksai/FINALS/First40-Thumbnail-Rek'Sai.jpg
+
+Reoccurring Content/2026-1 First40/1-9 Renta Glasc/FINALS/RENATA-V1.mp4
+    size ........ 2.3 GB   modified 2026-01-11
+    transcript .. Reoccurring Content/2026-1 First40/1-9 Renta Glasc/FINALS/RENATA-V1.txt
+    thumbnail ... Reoccurring Content/2026-1 First40/1-9 Renta Glasc/FINALS/First40-Thumbnail-RenataGlasc.jpg
+
+Reoccurring Content/2026-1 First40/5-14 Diana/FINALS/FIRST40-DIANA-V1.mp4
+    size ........ 1.55 GB   modified 2026-05-21
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-1 First40/5-14 Diana/FINALS/First40-Thumbnail-Diana.jpg
+
+Reoccurring Content/2026-1 First40/5-7 Leblanc/FINALS/LEBLANC-INTRO-V1.mp4
+    size ........ 0.07 GB   modified 2026-05-07
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-1 First40/5-7 Leblanc/FINALS/First40-Thumbnail-Leblanc.jpg
+
+Reoccurring Content/2026-1 First40/5-7 Leblanc/FINALS/LEBLANC-V2.mp4
+    size ........ 2.74 GB   modified 2026-05-08
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-1 First40/5-7 Leblanc/FINALS/First40-Thumbnail-Leblanc.jpg
+
+Reoccurring Content/2026-1 First40/Vendetta F40s/7-15 Nasus/Finals/First 40 Nass.mp4
+    size ........ 0.84 GB   modified 2026-08-11
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-1 First40/Vendetta F40s/7-15 Nasus/Finals/First40-Thumbnail_Nasus_FinalsB.png
+
+Reoccurring Content/2026-1 First40/Vendetta F40s/F40-AKALI/FINALS/First40 Akali.mp4
+    size ........ 1.35 GB   modified 2026-08-02
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+================================================================================
+Reoccurring Content / 2026-1 Sideways Showdown
+================================================================================
+
+Reoccurring Content/2026-1 Sideways Showdown/EP2 Bears vs Pirates/FINALS/TurnEmSideways_2v2-CasBlev-VS-AnuCharmer_1920x1080.mp4
+    size ........ 6.35 GB   modified 2025-12-26
+    transcript .. Reoccurring Content/2026-1 Sideways Showdown/EP2 Bears vs Pirates/TurnEmSideways_2v2-CasBlev-VS-AnuCharmer_1920x1080.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2026-1 Sideways Showdown/EP2 Bears vs Pirates/Project Files/Exports/TurnEmSideways_2v2-CasBlev-VS-AnuCharmer_1920x1080.mp4
+    size ........ 6.35 GB   modified 2025-12-26
+    transcript .. Reoccurring Content/2026-1 Sideways Showdown/EP2 Bears vs Pirates/TurnEmSideways_2v2-CasBlev-VS-AnuCharmer_1920x1080.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2026-1 Sideways Showdown/EP3 SilentKnight vs Blevins/Exports/TurnEmSideways_Bo3-Blevins-VS-SilentKnight_1920x1080.mp4
+    size ........ 6.3 GB   modified 2026-01-16
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2026-1 Sideways Showdown/EP3 SilentKnight vs Blevins/FINALS/Showing SilentKnight a DIFFERENT Type of Miss Fortune Deck.mp4
+    size ........ 0.2 GB   modified 2026-01-28
+    transcript .. Reoccurring Content/2026-1 Sideways Showdown/EP3 SilentKnight vs Blevins/FINALS/SilentKnight-Blevins-Transcript.txt
+    thumbnail ... Reoccurring Content/2026-1 Sideways Showdown/EP3 SilentKnight vs Blevins/FINALS/SilentKnightvsBlevins-Thumbnail.jpg
+
+================================================================================
+Reoccurring Content / 2026-3 DeckTechs
+================================================================================
+
+Reoccurring Content/2026-3 DeckTechs/Agresia Kaisa Deck Tech/FINALS/Agresia Kaisa Deck Tech v1.mp4
+    size ........ 3.66 GB   modified 2026-03-14
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 DeckTechs/Agresia Kaisa Deck Tech/FINALS/Agresia Kaisa Deck Tech.jpg
+
+Reoccurring Content/2026-3 DeckTechs/Alex Shans Irelia/FINALS/ALEXSHAN-IRELIA-V1.mp4
+    size ........ 2.11 GB   modified 2026-05-11
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 DeckTechs/Alex Shans Irelia/FINALS/AlexShansThumbnail.jpg
+
+Reoccurring Content/2026-3 DeckTechs/Boky Yasuo Deck Tech/Finals/BOKYINTERVIEW-v1.mp4
+    size ........ 2.05 GB   modified 2026-04-22
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 DeckTechs/Boky Yasuo Deck Tech/Finals/Boky Yasuo DeckTech.jpg
+
+Reoccurring Content/2026-3 DeckTechs/Daemon Lucian Deck Tech/Finals/Daemon Lucian Deck Tech v1.mp4
+    size ........ 4.01 GB   modified 2026-03-14
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 DeckTechs/Daemon Lucian Deck Tech/Finals/Daemon Lucian Deck Tech.jpg
+
+Reoccurring Content/2026-3 DeckTechs/Gorica Akali Deck Tech/FINALS/GORCIADECKTECH.mp4
+    size ........ 5.78 GB   modified 2026-09-12
+    transcript .. Reoccurring Content/2026-3 DeckTechs/Gorica Akali Deck Tech/FINALS/GORCIA-TRANSCRIPT.txt
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2026-3 DeckTechs/Knightingale Ahri Deck Tech/FINALS/Knightingale Ahri Deck Tech v1.mp4
+    size ........ 3.54 GB   modified 2026-03-10
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 DeckTechs/Knightingale Ahri Deck Tech/FINALS/Knightingale Ahri Deck Tech Thumbnail.jpg
+
+Reoccurring Content/2026-3 DeckTechs/Linsanity Diana/EXPORTS/Linsanity-SoulGorgerDiana_1.mp4
+    size ........ 0.0 GB   modified 2026-09-16   (+1 older version(s) in the same folder, 0.0 GB for the set)
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2026-3 DeckTechs/Prismatism Draven Deck Tech/FINALS/DRAVEN-DECKTECH.mp4
+    size ........ 2.32 GB   modified 2026-03-06
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 DeckTechs/Prismatism Draven Deck Tech/FINALS/Prismat-Draven-DeckTech.jpg
+
+Reoccurring Content/2026-3 DeckTechs/Prismatism Draven Deck Tech/FINALS/DRAVEN-DECKTECH2.mp4
+    size ........ 2.32 GB   modified 2026-03-06
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 DeckTechs/Prismatism Draven Deck Tech/FINALS/Prismat-Draven-DeckTech.jpg
+
+Reoccurring Content/2026-3 DeckTechs/Samdsherman Rengar Deck Tech/FINALS/SAMDSHERMAN-V1-DRAFT.mp4
+    size ........ 3.23 GB   modified 2026-06-10
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2026-3 DeckTechs/Tee Garen Decktech/FINALS/Tee Garen Decktech.mp4
+    size ........ 4.01 GB   modified 2026-03-14
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 DeckTechs/Tee Garen Decktech/FINALS/TeeDeckTech.jpg
+
+================================================================================
+Reoccurring Content / 2026-3 Interviews
+================================================================================
+
+Reoccurring Content/2026-3 Interviews/2026-06 NoVeggies Poppy Interview/FINALS/NOVEGGIESPOPPY-V1.mp4
+    size ........ 2.6 GB   modified 2026-06-10
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 Interviews/2026-06 NoVeggies Poppy Interview/FINALS/NOVEGGIESINTERVIEW-THUMBNAIL.jpg
+
+Reoccurring Content/2026-3 Interviews/2026-06 Vi Interview/FINALS/VIINTERVIEW-V1.mp4
+    size ........ 3.53 GB   modified 2026-06-10
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 Interviews/2026-06 Vi Interview/FINALS/VIINTERVIEW-V1.00_00_16_11.Still001.jpg
+
+Reoccurring Content/2026-3 Interviews/2026-07 Factor Interview/FINALS/Factor Interview 1.mp4
+    size ........ 1.08 GB   modified 2026-07-06
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 Interviews/2026-07 Factor Interview/FINALS/FACTOR-Thumbnail.jpg
+
+Reoccurring Content/2026-3 Interviews/2026-07 Squirtle Interview/FINALS/Squirtle 1.mp4
+    size ........ 1.35 GB   modified 2026-07-07
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 Interviews/2026-07 Squirtle Interview/FINALS/Squirtle-Thumbnail.jpg
+
+Reoccurring Content/2026-3 Interviews/Grenton FAQ Interview/FINALS/V1.mp4
+    size ........ 5.63 GB   modified 2026-04-29
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 Interviews/Grenton FAQ Interview/FINALS/GRENTON-FAQREVIEW.jpg
+
+Reoccurring Content/2026-3 Interviews/Lille Interview Project Files/Lille Strats/Exports/TES_LillePlayerVideo_1920x1080.mp4
+    size ........ 6.59 GB   modified 2026-04-15
+    transcript .. *** MISSING ***
+    thumbnail ... *** MISSING ***
+
+Reoccurring Content/2026-3 Interviews/SAMDSHERMAN INTERVIEW/FINALS/SAMDSHERMANINTERVIEW-V1.mp4
+    size ........ 2.62 GB   modified 2026-03-06
+    transcript .. *** MISSING ***
+    thumbnail ... Reoccurring Content/2026-3 Interviews/SAMDSHERMAN INTERVIEW/FINALS/SAMDSHERMAN-Thumbnail.jpg
+
+
+================================================================================
+VIDEO PROJECTS WITH NO FINISHED VIDEO ON THE DRIVE (132)
+================================================================================
+Each of these published from someone's machine, or the finished cut only ever existed
+on YouTube. Every one needs its published MP4 pulled back down before its project files
+can be zipped and its raws dropped.
+
+     946.68 GB  Live Streams + Events/2026-09 Las Angeles Regional Qualifier       
+     316.21 GB  Live Streams + Events/2026-07 PPG Dallas                           has 2 thumbnail(s), 9 transcript(s)
+     281.13 GB  Live Streams + Events/2026-08 Riftbound RQ Barcelona               
+     171.77 GB  Live Streams + Events/2026-02 Riftbound RQ Vegas                   
+     152.61 GB  Reoccurring Content/2025-08 Co-Streams/2026-01 Fuzhou              has 6 thumbnail(s)
+     139.38 GB  Footage and Video Catchall/2026-3 Las Vegas Deck Techs             
+     138.15 GB  Reoccurring Content/2025-08 Co-Streams/2026-03 Shenzhen National Open has 4 thumbnail(s)
+     118.62 GB  Live Streams + Events/2025/2025-12 Houston Regional Qualifier      
+     118.62 GB  Live Streams + Events/2025/2025-12 Riftbound RQ Houston            
+      117.6 GB  Live Streams + Events/2026-06 Riftbound RQ Sydney                  
+     108.83 GB  Reoccurring Content/2026-1 Sideways Showdown/EP0 Cas Vs Jim Davis  has 1 thumbnail(s), 2 transcript(s)
+     104.27 GB  Reoccurring Content/2025-08 Co-Streams/2026-01 Chengdu             
+      96.01 GB  Reoccurring Content/2025-08 Co-Streams/2025/Guangzhao Co-Stream    
+      90.81 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/8-27-2026 EP61 has 1 thumbnail(s)
+      85.59 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/10-6-2026 EP66 has 2 thumbnail(s)
+      80.59 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/9-30-2026 EP65 has 2 thumbnail(s)
+       77.9 GB  Reoccurring Content/2026-3 Interviews/Primatisism Interview        has 1 thumbnail(s)
+      77.85 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2-17-2025 EP35 has 2 thumbnail(s)
+      67.08 GB  Footage and Video Catchall/2026-08 Promising Future                has 1 thumbnail(s)
+      65.28 GB  Reoccurring Content/2026-05 The Sixth Gig/2026-05-25 EP0           
+      62.59 GB  Footage and Video Catchall/2025/2025-08-OGS Rating                 has 1 thumbnail(s), 1 transcript(s)
+      61.24 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-27-2025 EP3 has 6 thumbnail(s), 4 transcript(s)
+      59.09 GB  Reoccurring Content/2025-08 Co-Streams/2026-01 Dalian              
+      58.11 GB  Reoccurring Content/2025-08 Co-Streams/2026-02 Nanjing             
+       53.0 GB  Reoccurring Content/2025-08 Co-Streams/2025/Chongqing Co-Stream    has 1 thumbnail(s), 2 transcript(s)
+      52.15 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/8-18-2026 EP60 has 3 thumbnail(s)
+      51.22 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/6-2-2026 EP49  
+      50.15 GB  Footage and Video Catchall/2026-4-AtlantaRecap                     
+       46.3 GB  Live Streams + Events/2025/2025-08 Riftlab Stream                  has 7 transcript(s)
+       41.2 GB  Reoccurring Content/2025-08 Co-Streams/2026-05 Xian                has 1 thumbnail(s)
+      35.53 GB  Footage and Video Catchall/2026-8 Cas Sliced                       has 8 thumbnail(s)
+      34.67 GB  Reoccurring Content/2025-08 BattlefieldBreakdown/10-13-2025 EP 7   
+      33.03 GB  Live Streams + Events/2026-04 Riftbound RQ Atlanta                 
+      27.78 GB  Reoccurring Content/2026-1 First40/F40-Seraphine                   has 1 thumbnail(s)
+       26.7 GB  Reoccurring Content/2026-1 First40/5-22 Pyke                       
+      25.46 GB  Reoccurring Content/2026-1 First40/4-30 Vex                        has 1 thumbnail(s)
+      25.41 GB  Reoccurring Content/2026-1 First40/5-22 Vex                        
+      23.96 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-6-2025 EP0 has 2 thumbnail(s), 6 transcript(s)
+      21.68 GB  Reoccurring Content/2026-1 First40/F40-MORDE                       has 1 thumbnail(s)
+      20.28 GB  Reoccurring Content/2026-1 First40/F40-EKKO                        has 1 thumbnail(s)
+       17.6 GB  Footage and Video Catchall/20-09 Riftatlas Ads                     has 11 thumbnail(s)
+       16.3 GB  Footage and Video Catchall/2026-6-JhinGutterPalace                 
+       7.51 GB  Footage and Video Catchall/2026-10 Cecilia Interview               has 1 thumbnail(s)
+       7.13 GB  Live Streams + Events/2026 Casanova Channel                        
+       7.04 GB  Reoccurring Content/2025-08 BattlefieldBreakdown/1-26-2025 EP10    
+       6.94 GB  Footage and Video Catchall/2026-07 Ursii Goes to Pittsburgh        
+       6.51 GB  Footage and Video Catchall/2026-07 July Rules Update Vendetta      has 1 transcript(s)
+       6.24 GB  Footage and Video Catchall/2026-09 Cas Nova Tournament             has 3 thumbnail(s)
+       5.58 GB  Footage and Video Catchall/2026-2 RandomGameplay                   
+       5.27 GB  Footage and Video Catchall/2026-08 Cube Explainer                  has 2 thumbnail(s)
+       4.62 GB  Footage and Video Catchall/2025/2025-11 StockMarket                
+       4.22 GB  Footage and Video Catchall/2025/2025-11 Cas and Savjz Play Riftbound 
+       3.87 GB  Footage and Video Catchall/2026-4-LillePlayerPredictions           has 18 transcript(s)
+       3.67 GB  Footage and Video Catchall/2026-8 Vendetta Deck Techs              
+       3.43 GB  Footage and Video Catchall/2026-07 Cards to Buy                    has 4 thumbnail(s)
+       3.21 GB  Reoccurring Content/2026-3 DeckTechs/Jhin Gutter Palace            
+       3.03 GB  Live Streams + Events/2025/2025-04 TCG Stream                      has 2 transcript(s)
+       2.86 GB  Reoccurring Content/2026-3 DeckTechs/AshenOCE Teemo Deck Tech      has 2 thumbnail(s)
+       2.78 GB  Reoccurring Content/2025-08 BattlefieldBreakdown/8-2-2026 EP12     has 1 thumbnail(s)
+       2.73 GB  Reoccurring Content/2026-3 DeckTechs/TheVeryBestGamer Jax Deck Tech  
+       2.58 GB  Footage and Video Catchall/2025/2025-11 Card Reveal                
+       2.36 GB  Reoccurring Content/2026-1 Sideways Showdown/CNvsWorld             has 1 thumbnail(s)
+       2.15 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/9-23-2026 EP64 has 2 thumbnail(s)
+       1.95 GB  Reoccurring Content/2026-3 DeckTechs/Ashen Teemo Decktech          
+       1.92 GB  Footage and Video Catchall/2026-07 Poll the Pros                   
+       1.86 GB  Footage and Video Catchall/2026-9StackedEkkoBanReaction            has 1 thumbnail(s)
+       1.66 GB  Footage and Video Catchall/2025/2025-11 Spiritforged Reactions     has 1 thumbnail(s), 1 transcript(s)
+       1.55 GB  Live Streams + Events/2026-08 RQ Singapore                         
+       1.29 GB  Reoccurring Content/2026-3 DeckTechs/Ricemaster Fiora Deck Tech    has 3 thumbnail(s)
+       1.27 GB  Live Streams + Events/2026-08 Magma Chamber 2v2                    
+       1.26 GB  Footage and Video Catchall/2026-10-02 Cas Livestream               has 4 thumbnail(s)
+       1.25 GB  Footage and Video Catchall/2026-07 July BNR Reaction               has 1 thumbnail(s)
+       1.25 GB  Footage and Video Catchall/2026-07-PreRiftBlevins                  
+       1.23 GB  Footage and Video Catchall/2025/2025-11 Are Seals Actually Good?   has 1 transcript(s)
+       1.22 GB  Footage and Video Catchall/2026-9 CasVsFreshlobster                has 1 thumbnail(s)
+       1.22 GB  Reoccurring Content/2025-08 BattlefieldBreakdown/9-14-2026 EP13    has 1 thumbnail(s)
+        1.2 GB  Live Streams + Events/2026-07 CNvsTheWorld                         
+       1.12 GB  Footage and Video Catchall/2026-5-Unleashed Tierlist               has 2 thumbnail(s)
+        0.8 GB  Footage and Video Catchall/2026-10-05 Singapore Vlog               has 1 thumbnail(s)
+       0.79 GB  Reoccurring Content/2026-3 DeckTechs/MaijiinBae Ezreal Deck Tech   has 1 thumbnail(s)
+       0.75 GB  Reoccurring Content/2026-3 DeckTechs/Live Deck Techs               
+       0.67 GB  Footage and Video Catchall/2026-9 Bag Check                        has 1 thumbnail(s)
+       0.64 GB  Live Streams + Events/2025/2025-10 BroadcastPackage (OLD)          has 2 thumbnail(s)
+       0.64 GB  Reoccurring Content/2026-3 DeckTechs/Alanzq Mel Deck Tech          has 2 thumbnail(s)
+       0.62 GB  Footage and Video Catchall/2026-07 Vendetta Keywords               
+       0.52 GB  Reoccurring Content/2026-3 DeckTechs/Gonkra Kennen Deck Tech       has 1 thumbnail(s)
+       0.43 GB  Footage and Video Catchall/2026-3-UnleashedSpoiler                 has 1 transcript(s)
+       0.41 GB  Live Streams + Events/2025/2025-08 FightNight                      has 2 transcript(s)
+       0.34 GB  Reoccurring Content/2025-12 Set Review/1_Rating                    
+       0.31 GB  Reoccurring Content/2026-1 First40/F40-Riven                       has 1 thumbnail(s)
+       0.29 GB  Reoccurring Content/2026-1 First40/F40-K'sante                     has 1 thumbnail(s)
+       0.29 GB  Reoccurring Content/2026-1 First40/F40-Orianna                     has 1 thumbnail(s)
+       0.28 GB  Reoccurring Content/2026-1 First40/F40-Evelynn                     has 1 thumbnail(s)
+       0.28 GB  Reoccurring Content/2026-1 First40/F40-Ziggs                       has 1 thumbnail(s)
+       0.19 GB  Reoccurring Content/2026-3 DeckTechs/Linsanity Diana Deck Tech     has 1 thumbnail(s)
+       0.16 GB  Footage and Video Catchall/2026-10 Blevins Prerift                 
+       0.15 GB  Reoccurring Content/2026-1 Sideways Showdown/EP1 Sunlight vs Darkness has 1 thumbnail(s)
+       0.08 GB  Footage and Video Catchall/2026-07-CNvWorldPromo                   
+       0.05 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/8-7-2025  
+       0.03 GB  Footage and Video Catchall/2026-8 Vegas Singles AD                 
+       0.03 GB  Footage and Video Catchall/2026-9 Endgame Ad Read                  
+       0.02 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-19-2025 EP20 
+       0.01 GB  Reoccurring Content/2025-12 Set Review/Card 12-1                   has 1 transcript(s)
+        0.0 GB  Footage and Video Catchall/2025/2025-11Charmer Discusses Tempo     
+        0.0 GB  Footage and Video Catchall/2026-07 Banned Card Speculation Video   
+        0.0 GB  Footage and Video Catchall/2026-07 Fake Decklist Review            
+        0.0 GB  Footage and Video Catchall/2026-09 LA Riftbound RQ                 
+        0.0 GB  Footage and Video Catchall/2026-10 Best of Celebration             has 2 transcript(s)
+        0.0 GB  Footage and Video Catchall/2026-6 BestofDeckReview                 
+        0.0 GB  Footage and Video Catchall/2026-8 7 Riftbound Rules You're Playing WRONG (Yes, Even You) 
+        0.0 GB  Footage and Video Catchall/2026-8 How to Play Riftbound in 15 Minutes (The Only Guide You Need) 
+        0.0 GB  Footage and Video Catchall/2026-8 Stop Recycling Your Runes WRONG (Riftbound's Real Resource Game) 
+        0.0 GB  Footage and Video Catchall/2026-8 Which Riftbound Legend Should YOU Play First? 
+        0.0 GB  Footage and Video Catchall/2026-8 Your First $50 of Riftbound (Don't Waste It) 
+        0.0 GB  Footage and Video Catchall/2026-8 Your First Riftbound Night at a Game Store (What Actually Happens) 
+        0.0 GB  Footage and Video Catchall/Shorts/08-03 DeckTech-Ace               
+        0.0 GB  Live Streams + Events/2026-04 Cas Live Streams                     
+        0.0 GB  Live Streams + Events/2026-04 Riftbound RQ Lille                   
+        0.0 GB  Live Streams + Events/2026-06 Riftbound RQ Vancouver               
+        0.0 GB  Live Streams + Events/2026-09 Riftbound RQ Los Angeles             
+        0.0 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-12-2025 EP19 
+        0.0 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-21-2025 EP21 
+        0.0 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/11-10-2025 EP23 
+        0.0 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/11-17-2025 EP24 
+        0.0 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/11-20-2025 EP25 BONUS 
+        0.0 GB  Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/11-3-2025 EP22 
+        0.0 GB  Reoccurring Content/2025-08 Co-Streams/2025/Hangzhou Co-Stream     has 1 thumbnail(s)
+        0.0 GB  Reoccurring Content/2025-08 Co-Streams/2025/Houston Co-Stream      
+        0.0 GB  Reoccurring Content/2026-1 First40/5-14 Lucian                     
+        0.0 GB  Reoccurring Content/2026-1 First40/5-14 Pyke                       
+        0.0 GB  Reoccurring Content/2026-1 First40/5-14 Rengar                     
+        0.0 GB  Reoccurring Content/2026-3 Interviews/2026-07 HousesareBig Interview 

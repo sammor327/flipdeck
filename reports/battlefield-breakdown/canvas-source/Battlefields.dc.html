@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Battlefield picks</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/6fc30d7473ff858687081eecdcc75c07" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<div style="position: absolute; left: 20px; top: 20px; width: 613px; height: 1040px; overflow: hidden; background: #972a2a">
+<img src="/_blob/d9cbbc0c173d7eccf17943ba32ab834f" alt="" style="position: absolute; left: 0; top: 0; width: 613px; height: 214px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 44px; top: 250px; width: 300px; height: 61px">
+<span style="position: absolute; left: 40px; top: 330px; font-weight: 700; font-size: 30px; letter-spacing: 4px; color: #4b0f0f">WHERE THEY FIGHT</span>
+<span style="position: absolute; left: 36px; top: 372px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 92px; line-height: 1; white-space: nowrap">BATTLEFIELDS</span>
+<span style="position: absolute; left: 42px; top: 486px; width: 540px; font-weight: 700; font-size: 32px; line-height: 1.25; letter-spacing: 2px">3,237 LISTS · LAST 30 DAYS<br>SHARE OF LISTS THAT BRING IT</span>
+<div style="position: absolute; left: 40px; top: 660px; width: 533px; display: flex; flex-direction: column; gap: 8px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 170px; line-height: 1">91.7%</span>
+<span style="font-weight: 700; font-size: 32px; line-height: 1.2; letter-spacing: 1px">OF RENGAR LISTS (143 OF 156) RUN THE SAME THREE BATTLEFIELDS.</span>
+</div>
+<span style="position: absolute; left: 42px; bottom: 34px; font-weight: 600; font-size: 20px; letter-spacing: 3px; color: #4b0f0f">PICKS PER GAME ARE NOT PUBLIC</span>
+</div>
+<div style="position: absolute; left: 672px; top: 44px; width: 1208px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 22px; row-gap: 22px">
+<sc-for list="{{bfs}}" as="b" hint-placeholder-count="8">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<img src="{{b.img}}" alt="{{b.n}}" style="width: 285px; height: 204px; object-fit: cover; border-radius: 8px; box-shadow: 0 5px 0 #2a0808">
+<div style="display: flex; justify-content: space-between; align-items: baseline">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 40px; line-height: 1">{{b.pct}}</span>
+<span style="font-weight: 700; font-size: 20px; letter-spacing: 1px; color: #baa58f; text-transform: uppercase; white-space: nowrap">{{b.n}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="position: absolute; left: 672px; top: 636px; width: 1208px; height: 400px; box-sizing: border-box; padding: 24px 28px; background: #2c0909; border-bottom: 10px solid #baa58f; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 18px">
+<img src="/_blob/f58c5984ba4ac17712b8190abfae55cc" alt="Rengar" style="width: 72px; height: 72px; object-fit: cover; border: 3px solid #972a2a">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 54px; line-height: 1">RENGAR'S LOCKED TRIO</span>
+<span style="margin-left: auto; font-weight: 700; font-size: 24px; letter-spacing: 3px; color: #baa58f">143 OF 156 LISTS</span>
+</div>
+<div style="display: flex; gap: 26px">
+<sc-for list="{{trio}}" as="t" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<img src="{{t.img}}" alt="{{t.n}}" style="width: 360px; height: 220px; object-fit: cover; border-radius: 8px">
+<span style="font-style: italic; font-weight: 800; font-size: 26px; text-transform: uppercase">{{t.n}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const bf = (n, pct, id) => ({ n, pct: pct.toFixed(1) + '%', img: '/_blob/' + id });
+return {
+bfs: [
+bf('Star Spring', 21.4, 'c0c553232cc4da120f8b5455ecce8a7f'),
+bf('Sigil of the Storm', 18.9, '412972e914c45b5ed60a5e8100850b7d'),
+bf('Seat of Power', 18.1, '398d345b3f7ac6f17dc1dfed852cd3a9'),
+bf('Forbidding Waste', 17.2, '2a71bd54f4548a22112b4f39cc92e365'),
+bf('Zaun Warrens', 14.9, 'c59384358ebc44f825c503a1895bcb1f'),
+bf("Targon's Peak", 14.3, 'cd1f8155334c5e0481a8375979b04c86'),
+bf('Forgotten Monument', 14.1, '8e6094de03f8f651439e7592c6c62adb'),
+bf('Sunken Temple', 11.6, 'f0483ef15a32ed5d9ac46ac30113d062')
+],
+trio: [
+{ n: "Emperor's Dais", img: '/_blob/c98dd4e63357f43cc54d2c56191ff8a9' },
+{ n: 'Seat of Power', img: '/_blob/398d345b3f7ac6f17dc1dfed852cd3a9' },
+{ n: 'Star Spring', img: '/_blob/c0c553232cc4da120f8b5455ecce8a7f' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

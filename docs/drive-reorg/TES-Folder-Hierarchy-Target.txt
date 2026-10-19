@@ -1,0 +1,303 @@
+TES-CONTENT target folder hierarchy
+Built 13 Oct 2026 from the Google Shared Drive audit of 13 Oct 2026 (42,911 rows)
+laid over the NAS Folder-Hierarchy export of the same day.
+
+Folders only, down to the project folder. What lives inside a project does not change here.
+Tags:
+  [NEW LAYER]  structural folder the Drive does not have yet
+  [NEW ...]    project the NAS hierarchy has never seen
+  [RENAME ...] same project, different name on Drive
+  [DUPLICATE]  filed more than once
+  [EMPTY ...]  folder with zero files
+
+Turn'em Sideways/
+    Footage and Video Catchall/
+        2025/
+            2025-08-OGS Rating/
+            2025-09 Anu vs David/
+            2025-09 George Interview/
+            2025-10 Invasion Release Event/
+            2025-11 Are Seals Actually Good?/
+            2025-11 Card Reveal/
+            2025-11 Cas and Savjz Play Riftbound/
+            2025-11 Charmer Worlds Bundle Review/
+            2025-11 SamsShortBin/
+            2025-11 Spiritforged Reactions/
+            2025-11 StockMarket/
+            2025-11 Tier List/
+            2025-11Charmer Discusses Tempo/
+            2025-12 Spiritforged Review/
+        2026/
+            2026-01 2v2-CasBlevvsAnuCharmer/
+            2026-02 Blevins Blog Bologna/
+            2026-02 RandomGameplay/
+            2026-02 SpiritforgedTierlist/
+            2026-02-RoadmapSotGRipandShip/
+            2026-03 L3 Judge/
+            2026-03 Reaction to Bans/
+            2026-03-UnleashedSpoiler/
+            2026-04 Spiritforged 2 Tierlist/
+            2026-04-AtlantaRecap/
+            2026-04-LillePlayerPredictions/
+            2026-04-LilleRecap/
+            2026-05-Unleashed Tierlist/
+            2026-06 BestofDeckReview/
+            2026-06-InfiniteDecks/
+            2026-07 Banned Card Speculation Video/
+            2026-07 Cards to Buy/
+            2026-07 Fake Decklist Review/
+            2026-07 July BNR Reaction/
+            2026-07 July Rules Update Vendetta/
+            2026-07 Poll the Pros/
+            2026-07 Ursii Goes to Pittsburgh/
+            2026-07 Vendetta Keywords/
+            2026-07-CNvWorldPromo/
+            2026-08 7 Riftbound Rules You're Playing WRONG (Yes, Even You)/   [EMPTY FOLDER]
+            2026-08 Cube Explainer/
+            2026-08 How to Play Riftbound in 15 Minutes (The Only Guide You Need)/   [EMPTY FOLDER]
+            2026-08 Promising Future/
+            2026-08 Shorts Bin/   [NEW LAYER]
+                08-03 DeckTech-Ace/   [EMPTY FOLDER]
+            2026-08 Stop Recycling Your Runes WRONG (Riftbound's Real Resource Game)/   [EMPTY FOLDER]
+            2026-08 VendettaJudgeFAQ/   [NEW (not on NAS)]
+            2026-08 Which Riftbound Legend Should YOU Play First?/   [EMPTY FOLDER]
+            2026-08 Your First $50 of Riftbound (Don't Waste It)/   [EMPTY FOLDER]
+            2026-08 Your First Riftbound Night at a Game Store (What Actually Happens)/   [EMPTY FOLDER]
+            2026-09 Bag Check/   [NEW (not on NAS)]
+            2026-09StackedEkkoBanReaction/   [NEW (not on NAS)]
+            2026-10 Best of Celebration/   [NEW (not on NAS)]
+            2026-10-05 Singapore Vlog/   [NEW (not on NAS)]
+    Live Streams + Events/
+        2025/
+            2025-04 TCG Stream/
+            2025-08 FightNight/   [NEW (not on NAS)]
+            2025-08 Riftlab Stream/
+            2025-10 BroadcastPackage (OLD)/
+            2025-11 SCG Event/
+            2025-12 Riftbound RQ Houston/
+        2026/
+            2026-02 Riftbound RQ Vegas/
+            2026-04 Riftbound RQ Atlanta/
+            2026-04 Riftbound RQ Lille/
+            2026-06 Riftbound RQ Sydney/
+            2026-06 Riftbound RQ Vancouver/
+            2026-07 CNvsTheWorld/
+            2026-07 PPG Dallas/
+            2026-08 Riftbound RQ Barcelona/   [NEW (not on NAS)]
+            2026-09 Riftbound RQ Los Angeles/
+            2026-09 Riftbound RQ Singapore/   [MERGE: confirm first]
+    Recurring Content/
+        Live Broadcast Event/
+            Co-Streams/
+                2025/
+                    Chongqing Co-Stream/
+                    Guangzhao Co-Stream/
+                    Hangzhou Co-Stream/
+                    Houston Co-Stream/
+                    Shanghai National Open Co-Stream/
+                2026-01 Chengdu/
+                2026-01 Dalian/
+                2026-01 Fuzhou/
+                2026-02 Nanjing/
+                2026-03 Shenzhen National Open/
+                2026-05 Xian/
+            Convergence/
+                2026-07 Convergence #1/
+                2026-08 Convergence #2/   [NEW (not on NAS)]
+            Magma Chamber/
+                2026-08 Magma Chamber 2v2/
+        Live Personal Streams/
+            Casanova Channel/
+                2026-04 Cas Live Streams/   [EMPTY FOLDER]
+                2026-08 Cas Sliced/   [NEW (not on NAS)]
+                2026-09 Cas Nova Tournament/   [NEW (not on NAS)]
+                2026-09 Cas vs Freshlobster/   [NEW (not on NAS)]
+                2026-10-02 Cas Livestream/   [NEW (not on NAS)]
+                2026-10-12 Cas Week Livestream/   [NEW (not on NAS)]
+            Charmer Channel/
+        Main Shows/
+            Battlefield Breakdown/
+                05-18-2026 EP11/
+                1-26-2026 EP10/   [WRONG YEAR]
+                10-13-2025 EP7/   [RENAME]
+                11-29-2025 EP8/
+                12-8-2025 EP9/
+                8-11-2025 EP2/
+                8-2-2026 EP12/
+                8-20-2025 EP3/
+                8-25-2025 EP4/
+                8-7-2025 EP1/
+                9-14-2026 EP13/   [NEW (not on NAS)]
+                9-15-2025 EP6/
+                9-8-2025 EP5/
+            DeckTechs/
+                2025-09 Deck Techs/   [NEW placement]
+                2026-03 Las Vegas Deck Techs/   [NEW placement]
+                2026-08 Vendetta Deck Techs/   [NEW placement]
+                Agresia Kaisa Deck Tech/
+                Alanzq Mel Deck Tech/   [NEW (not on NAS)]
+                Alex Shans Irelia/
+                AshenOCE Teemo Deck Tech/   [DUPLICATE: merge]
+                Boky Yasuo Deck Tech/
+                Daemon Lucian Deck Tech/
+                Gonkra Kennen Deck Tech/   [NEW (not on NAS)]
+                Gorica Akali Deck Tech/   [NEW (not on NAS)]
+                Jhin Gutter Palace/
+                Knightingale Ahri Deck Tech/
+                Linsanity Diana Deck Tech/   [DUPLICATE: merge]
+                Live Deck Techs/
+                MaijiinBae Ezreal Deck Tech/   [NEW (not on NAS)]
+                Prismatism Draven Deck Tech/
+                Ricemaster Fiora Deck Tech/   [NEW (not on NAS)]
+                Samdsherman Rengar Deck Tech/
+                Tee Garen Deck Tech/   [RENAME]
+                TheVeryBestGamer Jax Deck Tech/
+            First40/
+                1-12 Draven/
+                1-12 Ornn/
+                1-5 Fiora/
+                1-9 Reksai/
+                1-9 Renata Glasc/   [RENAME]
+                4-30 Vex/
+                5-14 Diana/
+                5-14 Lucian/
+                5-14 Rengar/
+                5-22 Pyke/
+                5-22 Vex/
+                5-7 Leblanc/
+                F40-Ekko/   [RENAME]
+                F40-Evelynn/   [NEW (not on NAS)]
+                F40-K'Sante/   [RENAME]
+                F40-Mordekaiser/   [RENAME]
+                F40-Orianna/   [NEW (not on NAS)]
+                F40-Riven/   [NEW (not on NAS)]
+                F40-Seraphine/   [NEW (not on NAS)]
+                F40-Ziggs/   [NEW (not on NAS)]
+                Vendetta F40s/
+            Pre-Rift/   [NEW LAYER]
+                2026-04 Unleashed Pre-Rift/   [NEW SERIES]
+                2026-07 Anu and Sam Pre-Rift/   [NEW SERIES]
+                2026-07 Blevins Pre-Rift/   [NEW SERIES]
+                2026-10 Blevins Pre-Rift/   [NEW SERIES]
+            The Sixth Gig/   [NEW LAYER]
+                2026-05-25 EP0/
+            The Winning Point Podcast/
+                1-12-2026 EP30/   [RENAME]
+                1-20-2026 EP31/
+                1-27-2026 EP32/   [WRONG YEAR]
+                1-5-2026 EP29/
+                10-6-2026 EP66/   [NEW (not on NAS)]
+                2-11-2026 EP34/
+                2-17-2026 EP35/   [WRONG YEAR]
+                2-3-2026 EP33/
+                2025/
+                    10-12-2025 EP19/
+                    10-19-2025 EP20/
+                    10-21-2025 EP21/
+                    10-6-2025 EP18/   [NEW (not on NAS)]
+                    11-10-2025 EP23/
+                    11-17-2025 EP24/
+                    11-20-2025 EP25 BONUS/
+                    11-3-2025 EP22/
+                    12-1-2025 EP26/
+                    12-16-2025 EP28/
+                    12-9-2025 EP27/
+                    6-13-2025 EP1/   [NEW (not on NAS)]
+                    6-19-2025 EP2/   [NEW (not on NAS)]
+                    6-27-2025 EP3/   [NEW (not on NAS)]
+                    6-6-2025 EP0/   [NEW (not on NAS)]
+                    7-17-2025 EP6/   [NEW (not on NAS)]
+                    7-22-2025 EP7/   [NEW (not on NAS)]
+                    7-29-2025 EP8/   [NEW (not on NAS)]
+                    7-3-2025 EP4/   [NEW (not on NAS)]
+                    7-9-2025 EP5/   [NEW (not on NAS)]
+                    8-15-2025 EP10/   [NEW (not on NAS)]
+                    8-21-2025 EP11/   [NEW (not on NAS)]
+                    8-28-2025 EP12/   [NEW (not on NAS)]
+                    8-7-2025 EP9/   [NEW (not on NAS)]
+                    9-15-2025 EP15/   [NEW (not on NAS)]
+                    9-16-2025 Yuuj/   [NEW (not on NAS)]
+                    9-22-2025 EP16/   [NEW (not on NAS)]
+                    9-30-2025 EP17/   [NEW (not on NAS)]
+                    9-4-2025 EP13/   [NEW (not on NAS)]
+                    9-8-2025 EP14/   [RENAME]
+                3-10-2026 EP37/
+                3-17-2026 EP38/
+                3-24-2026 EP39/
+                3-31-2026 EP40/
+                3-4-2026 EP36/
+                4-14-2026 EP42/
+                4-21-2026 EP43/
+                4-28-2026 EP44/
+                4-7-2026 EP41/
+                5-12-2026 EP46/
+                5-19-2026 EP47/
+                5-26-2026 EP48/
+                5-5-2026 EP45/   [RENAME]
+                6-01-2026 EP49/
+                6-16-2026 EP51/
+                6-2-2026 EP49/
+                6-23-2026 EP52/
+                6-30-2026 EP53/
+                6-9-2026 EP50/
+                7-14-2026 EP55/
+                7-21-2026 EP56/
+                7-28-2026 EP57/
+                7-7-2026 EP54/
+                8-11-2026 EP59/   [NEW (not on NAS)]
+                8-18-2026 EP60/   [NEW (not on NAS)]
+                8-27-2026 EP61/   [NEW (not on NAS)]
+                8-5-2026 EP58/   [NEW (not on NAS)]
+                9-16-2026 EP63/   [NEW (not on NAS)]
+                9-23-2026 EP64/   [NEW (not on NAS)]
+                9-30-2026 EP65/   [NEW (not on NAS)]
+                9-9-2026 EP62/   [NEW (not on NAS)]
+        Player Interviews/
+            2026-02 Randy Interview and Deck Tech/
+            2026-03 SamdSherman Interview/   [RENAME: add date prefix]
+            2026-04 Grenton FAQ Interview/
+            2026-05 Primatisism Interview/
+            2026-06 NoVeggies Poppy Interview/
+            2026-06 Vi Interview/
+            2026-07 Factor Interview/
+            2026-07 HousesareBig Interview/
+            2026-07 Squirtle Interview/
+            2026-10 Cecilia Interview/   [NEW (not on NAS)]
+            Lille Interview Project Files/
+        Set Review/
+            1_Rating/
+            Card 12-1/
+            Unleashed Set Release/
+            Vendetta Set Release/
+        Sideways Showdown/
+            EP0 Cas Vs Jim Davis/
+            EP1 Sunlight vs Darkness/
+            EP2 Bears vs Pirates/
+            EP3 SilentKnight vs Blevins/
+    Resources/
+        Advertiments and Reads/
+            2026-03 Ad Reads/
+            2026-08 Vegas Singles Ad/   [NEW (not on NAS)]
+            2026-09 Endgame Ad Read/   [NEW (not on NAS)]
+            2026-09 RiftAtlas Ads/   [NEW (not on NAS)]
+        Brand Assets/
+        Card Library/
+        Graphics and Overlays/
+        Music/
+        Photos/
+        Presets/
+        QuickShow/
+        Riftbound Assets/
+        Social Posts and Templates/
+        Sound Effects/
+    Written Content/
+        2025-07 Bloody Interview/
+        2026-01 Spiritforged First 40/
+        2026-01 Spiritforged Survival Guide/
+        2026-04 Atlanta Post Meta Report/
+        2026-04 Lille Post Meta Report/
+        2026-04 Lille Pre-event Guide/
+        2026-04 Rulings around Combat and Niche Interactions/
+        2026-04 Unleashed Survival Guide/
+        2026-05 Nips Interview/
+        Resources/

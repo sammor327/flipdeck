@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Matchup spotlight</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/6fc30d7473ff858687081eecdcc75c07" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<div style="position: absolute; left: 20px; top: 20px; width: 613px; height: 1040px; overflow: hidden; background: #972a2a">
+<img src="/_blob/981aa49b93dde9616a858c03bdc6fe76" alt="" style="position: absolute; left: 0; top: 0; width: 613px; height: 214px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 44px; top: 250px; width: 300px; height: 61px">
+<span style="position: absolute; left: 36px; top: 322px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 160px; line-height: 1">KENNEN</span>
+<span style="position: absolute; left: 42px; top: 498px; width: 540px; font-weight: 700; font-size: 32px; line-height: 1.25; letter-spacing: 2px">VS THE FIELD SINCE THE BAN<br>SWISS MATCHES, MIRRORS OUT</span>
+<div style="position: absolute; left: 40px; top: 630px; width: 533px; display: flex; flex-direction: column; gap: 8px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 150px; line-height: 1">99-13</span>
+<span style="font-weight: 700; font-size: 32px; line-height: 1.2; letter-spacing: 1px">AGAINST JAYCE, THE #3 DECK AT RQ LA. 245-62 ACROSS ALL OF VENDETTA.</span>
+</div>
+<span style="position: absolute; left: 42px; bottom: 34px; font-weight: 600; font-size: 20px; letter-spacing: 3px; color: #4b0f0f">11,451 PAIRINGS SINCE THE BAN</span>
+</div>
+<div style="position: absolute; left: 672px; top: 44px; width: 1208px; display: grid; grid-template-columns: 70px 200px 1fr 140px 120px; column-gap: 16px; align-items: end; font-weight: 700; font-size: 20px; letter-spacing: 3px; color: #baa58f">
+<span></span><span>OPPONENT</span><span style="display: flex; justify-content: space-between"><span>KENNEN LOSES</span><span>50%</span><span>KENNEN WINS</span></span><span style="text-align: right">RECORD</span><span style="text-align: right">WIN %</span>
+</div>
+<div style="position: absolute; left: 672px; top: 84px; width: 1208px; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="9">
+<div style="display: grid; grid-template-columns: 70px 200px 1fr 140px 120px; column-gap: 16px; align-items: center; height: 84px; background: #2c0909">
+<img src="{{r.img}}" alt="" style="width: 70px; height: 84px; object-fit: cover">
+<span style="font-style: italic; font-weight: 800; font-size: 32px; text-transform: uppercase; white-space: nowrap">{{r.s}}</span>
+<div style="position: relative; height: 34px">
+<div style="position: absolute; left: 50%; top: -12px; width: 3px; height: 58px; margin-left: -1px; background: #baa58f"></div>
+<div style="position: absolute; top: 4px; height: 26px; left: {{r.left}}; width: {{r.w}}; background: {{r.c}}"></div>
+</div>
+<span style="text-align: right; font-weight: 800; font-size: 32px">{{r.rec}}</span>
+<span style="text-align: right; padding-right: 18px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 44px; color: {{r.c}}">{{r.wr}}</span>
+</div>
+</sc-for>
+</div>
+<span style="position: absolute; left: 672px; top: 1000px; font-weight: 600; font-size: 22px; letter-spacing: 2px; color: #e9c9c3">ALSO SINCE THE BAN: VEX BEAT LEBLANC 49-17 (74%). DRAWS LEFT OUT OF THE PERCENTAGE.</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const data = [
+['Jayce', 99, 13, 88.4, '74006238e3b43140026a2ba803420530'],
+['LeBlanc', 86, 49, 63.7, '5429e91f13ebac6e84b6992b5c6068d9'],
+['Vex', 49, 33, 59.8, '10f4c64693e8c59421395ce575e870eb'],
+['Irelia', 83, 74, 52.9, 'b2474e0e66c853af5664af0ee3a80aef'],
+['Azir', 39, 37, 51.3, 'f95ed2186a0f1a8598f12e2e31b9bcfe'],
+['Akali', 31, 31, 50.0, 'cd1a692ec215dfe369989bcea3814a15'],
+['Rengar', 49, 54, 47.6, 'f58c5984ba4ac17712b8190abfae55cc'],
+['Master Yi', 30, 38, 44.1, 'bbfbfbbf325154086ac61f0432052b6e'],
+["Rek'Sai", 23, 31, 42.6, '79cd9c5c450a19c26efa18d3612ed827']
+];
+return {
+rows: data.map(([s, w, l, wr, id]) => {
+const d = (wr - 50) / 40 * 50;
+return {
+s, img: '/_blob/' + id, rec: w + '-' + l, wr: wr.toFixed(1) + '%',
+left: d >= 0 ? '50%' : (50 + d).toFixed(1) + '%',
+w: Math.max(0.6, Math.abs(d)).toFixed(1) + '%',
+c: wr >= 50 ? '#f6fcff' : '#f08a7e'
+};
+})
+};
+}
+}
+</script>
+</body>
+</html>

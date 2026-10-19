@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deck shift in and out</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/6fc30d7473ff858687081eecdcc75c07" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<div style="position: absolute; left: 20px; top: 20px; width: 613px; height: 1040px; overflow: hidden; background: #972a2a">
+<img src="/_blob/981aa49b93dde9616a858c03bdc6fe76" alt="" style="position: absolute; left: 0; top: 0; width: 613px; height: 214px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 44px; top: 250px; width: 300px; height: 61px">
+<span style="position: absolute; left: 36px; top: 322px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 160px; line-height: 1">KENNEN</span>
+<span style="position: absolute; left: 42px; top: 498px; width: 540px; font-weight: 700; font-size: 32px; line-height: 1.25; letter-spacing: 2px">AFTER THE 09-18 BAN<br>699 LISTS BEFORE · 233 AFTER</span>
+<div style="position: absolute; left: 40px; top: 630px; width: 533px; display: flex; flex-direction: column; gap: 8px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 84px; line-height: 1">11.3% → 7.2%</span>
+<span style="font-weight: 700; font-size: 31px; line-height: 1.2; letter-spacing: 1px">OF THE FIELD. THE CROWD LEFT, THE DECK DIDN'T: SWISS WIN RATE 59.1% BEFORE, 58.7% AFTER.</span>
+</div>
+<span style="position: absolute; left: 42px; bottom: 34px; font-weight: 600; font-size: 20px; letter-spacing: 3px; color: #4b0f0f">30 DAYS EACH SIDE OF THE BAN</span>
+</div>
+<div style="position: absolute; left: 672px; top: 40px; width: 1208px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: baseline; gap: 16px; border-bottom: 10px solid #baa58f; padding-bottom: 8px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 64px; line-height: 1">OUT</span>
+<span style="font-weight: 700; font-size: 22px; letter-spacing: 3px; color: #baa58f">SHARE OF KENNEN LISTS, BEFORE → AFTER</span>
+</div>
+<sc-for list="{{out}}" as="c" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 112px 1fr; column-gap: 18px; align-items: center; height: 158px; background: #2c0909; padding-right: 18px">
+<img src="{{c.img}}" alt="{{c.n}}" style="width: 112px; height: 157px; border-radius: 6px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-style: italic; font-weight: 800; font-size: 30px; text-transform: uppercase; white-space: nowrap">{{c.n}}</span>
+<div style="display: flex; align-items: center; gap: 10px">
+<span style="width: 70px; font-weight: 700; font-size: 18px; letter-spacing: 2px; color: #e9c9c3">BEFORE</span>
+<div style="height: 18px; width: {{c.wPrev}}; background: #8e5a55"></div>
+<span style="font-weight: 800; font-size: 24px">{{c.prev}}%</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<span style="width: 70px; font-weight: 700; font-size: 18px; letter-spacing: 2px; color: #e9c9c3">AFTER</span>
+<div style="height: 18px; width: {{c.wNow}}; background: #f6fcff"></div>
+<span style="font-weight: 800; font-size: 24px">{{c.now}}%</span>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: baseline; gap: 16px; border-bottom: 10px solid #baa58f; padding-bottom: 8px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 64px; line-height: 1">IN</span>
+<span style="font-weight: 700; font-size: 22px; letter-spacing: 3px; color: #baa58f">SHARE OF KENNEN LISTS, BEFORE → AFTER</span>
+</div>
+<sc-for list="{{inn}}" as="c" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 112px 1fr; column-gap: 18px; align-items: center; height: 158px; background: #2c0909; padding-right: 18px">
+<img src="{{c.img}}" alt="{{c.n}}" style="width: 112px; height: 157px; border-radius: 6px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-style: italic; font-weight: 800; font-size: 30px; text-transform: uppercase; white-space: nowrap">{{c.n}}</span>
+<div style="display: flex; align-items: center; gap: 10px">
+<span style="width: 70px; font-weight: 700; font-size: 18px; letter-spacing: 2px; color: #e9c9c3">BEFORE</span>
+<div style="height: 18px; width: {{c.wPrev}}; background: #8e5a55"></div>
+<span style="font-weight: 800; font-size: 24px">{{c.prev}}%</span>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<span style="width: 70px; font-weight: 700; font-size: 18px; letter-spacing: 2px; color: #e9c9c3">AFTER</span>
+<div style="height: 18px; width: {{c.wNow}}; background: #f3d27a"></div>
+<span style="font-weight: 800; font-size: 24px">{{c.now}}%</span>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const row = ([n, prev, now, id]) => ({
+n, prev, now, img: '/_blob/' + id,
+wPrev: Math.max(2, Math.round(prev * 2.7)) + 'px',
+wNow: Math.max(2, Math.round(now * 2.7)) + 'px'
+});
+return {
+out: [
+['Stacked Deck', 100, 0, '72f4e40a94ecdc2ebdb0b34ef1454533'],
+['Nocturne, Horrifying', 97, 6, 'cb1a9bde334d853a3fdda864c6f56530'],
+['Treasure Hunter', 78, 49, 'f970bdfcf6576a09c0d477598866dc68'],
+['Up from the Deep', 73, 38, 'b8923e409dcdaf60c1a7698359f0950f'],
+['Rebuke', 37, 19, '2e72756b8d160155ba599586976694eb']
+].map(row),
+inn: [
+['Ezreal, Prodigy', 3, 84, '2f455782544a095f8e963eed656a8055'],
+['Tornado Warrior', 8, 84, '34790f57437b022ea379fe769e14bc99'],
+['Tail-Cloaked Matriarch', 31, 86, '07c037dce951beb9d91f2d44fbf2f650'],
+['Shadow Order Disciple', 42, 95, 'e4cd89aa9cd99f1b617d72f0c0574d25'],
+['Salvage', 36, 85, 'db9f17d170fc6d57f90968cd4b2a83f9']
+].map(row)
+};
+}
+}
+</script>
+</body>
+</html>

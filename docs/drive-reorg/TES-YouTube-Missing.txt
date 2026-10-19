@@ -1,0 +1,307 @@
+WHAT IS ON YOUTUBE BUT NOT ON THE DRIVE
+Built 13 Oct 2026 from the YouTube exports "Video Table data.csv" (245 videos)
+and "Streams and Live Table data.csv" (74 streams), checked against the Google
+shared drive audit of the same day (42,911 rows, 2,979 folders).
+
+HOW THE MATCH WAS MADE, AND WHERE IT IS WEAK
+  TES video titles are editorial. Drive folders are named after the shoot. The two
+  share almost no words, so a title-similarity match is unreliable here and I did
+  not ship one. Instead:
+    KEYED (176 items)  the title carries a key that is also in a folder name: an
+        episode number, a legend, a player handle, a city, a set, an event. These
+        are as good as deterministic.
+    DATED (53 items)   the weekly long-form shows. Their titles never say which
+        episode they are, but each episode folder maps to exactly one published
+        episode, so these are assigned one-to-one by nearest shoot date before the
+        publish date. TREAT AS A HYPOTHESIS, not a fact. Where two shows shot in
+        the same week, the pairing can be swapped.
+    ABSENT (90 items)  no folder matched. For the named series, sets and cities
+        this is a hard negative: I searched every one of the 2,979 folder names.
+
+  One more thing worth stating plainly: a streamed VOD never had a "final export".
+  The published artifact IS the stream. So a co-stream or a round VOD with no export
+  on the drive is not a gap in the same sense as a First 40 with no export. The two
+  are counted separately below.
+
+TOTALS, 319 published items
+  final export present                                        74
+  final export somewhere in the project, not in this folder   51
+  stream VOD, no export expected                              84
+  NO FINAL EXPORT (edited video)                              42
+  NO FOLDER on the drive                                      63
+  folder is empty                                              5
+
+  Edited videos ........ 168, of which 69 have no finished cut on the drive
+  Stream VODs .......... 151, of which 36 have no folder at all
+
+
+================================================================================
+EDITED VIDEOS WITH NO FOLDER ON THE DRIVE (27)
+================================================================================
+The highest-priority list. These published, and the drive has no project folder
+for them at all: no raws, no export, no thumbnail. The only copy of each is the
+one on YouTube. Nothing can be archived or culled for these until they are
+pulled back down.
+
+   8837 views | Aug 6, 2026 |   957s | What Won and What FLOPPED at Riftbound's First Vendetta Event
+              ABSENT: no matching folder found
+   7472 views | May 1, 2026 |  1294s | How to win your UNLEASHED Pre-Rift (Sealed Deck Building Guide)
+              ABSENT: no matching folder found
+   6435 views | Dec 1, 2025 |  1513s | Is Aurora Finally Dead? Annie: The New Premier Aggro Deck?
+              ABSENT: no matching folder found
+   6050 views | May 8, 2026 |  3069s | Should Aurora be Banned?
+              ABSENT: no matching folder found
+   5591 views | Nov 7, 2025 |  3444s | RIFTBOUND Just Launched… and It’s Already CHAOS
+              ABSENT: no matching folder found
+   4828 views | Jan 30, 2026 |  3964s | WIN Your Spiritforged Pre-Rift
+              ABSENT: no matching folder found
+   4720 views | Feb 18, 2026 |  3471s | We Show Jim Davis our HIDDEN Teemo | Sideways Showdown Ep. 4 | Riftbound Gameplay
+              ABSENT: Sideways Showdown EP4 has no folder
+   4719 views | Oct 8, 2026 |   846s | Riftbound Rotation EXPLAINED: Set 10, Reprints, Your Old Cards
+              ABSENT: no matching folder found
+   4149 views | Sep 25, 2026 |  1570s | Riftbound's Most Played Deck Still Can't Win a REGIONAL
+              ABSENT: no matching folder found
+   4109 views | May 1, 2026 |  3080s | The Best Finals in RQ History... So Far
+              ABSENT: no matching folder found
+   3759 views | Jun 11, 2026 |  1702s | The Best Vi in Vancouver | Deck Tech w/ Violetexe
+              ABSENT: no deck tech folder for violetexe
+   3746 views | Nov 20, 2025 |  4267s | WELCOME TO THE LEAGUE OF DRAVEN
+              ABSENT: no matching folder found
+   3652 views | Apr 22, 2026 |    55s | Welcome to Turn 'em Sideways.
+              ABSENT: no matching folder found
+   3162 views | Jul 24, 2026 |  1519s | The 30 Vendetta Cards You NEED at Your Riftbound Pre-Rift
+              ABSENT: no matching folder found
+   3155 views | Aug 5, 2025 |  3824s | From Pixelborn to Organized Play: Riftbound’s Big Transition
+              ABSENT: no matching folder found
+   3073 views | Jun 17, 2026 |   639s | Winners and Losers of RQ Utrecht
+              ABSENT: no folder for utrecht
+   2742 views | Nov 12, 2025 |  1886s | RIFTBOUND SPIRITFORGED Reveal – Draven Is INSANE?! 🔥
+              ABSENT: no matching folder found
+   2423 views | Jun 19, 2026 |  2658s | EVERY Best-Of Deck from RQ Utrecht | Riftbound Unleashed Decklists
+              ABSENT: no folder for utrecht
+   1477 views | Aug 26, 2025 |  1526s | Over 500 Players?! Guangzhou Regional Recap + New Deck Surprises
+              ABSENT: no folder for guangzhou
+   1101 views | Aug 17, 2025 |   228s | This Miss Fortune deck DESTROYS Kai’Sa
+              ABSENT: no matching folder found
+   1031 views | Jun 10, 2025 |  3612s | Riftbound Spoiler Season STARTS NOW
+              ABSENT: no matching folder found
+    931 views | Aug 28, 2025 |  3855s | Did we ACCURATELY predict the result of Riftbound's Guangzhou Regionals?
+              ABSENT: no folder for guangzhou
+    838 views | Aug 21, 2025 |  1477s | Riftbound Competitive Update – LRCS $1K, Aegis Open, 2v2 format, and Guangzhou Regionals
+              ABSENT: no folder for guangzhou
+    810 views | Aug 18, 2025 |   207s | Master Yi: BROKEN or just Consistent?
+              ABSENT: no matching folder found
+    724 views | Jul 4, 2025 |  1126s | BONUS: Rapidfire Reveals | Riftbound’s New Reveals + Card Reviews
+              ABSENT: no matching folder found
+     30 views | NO DATE     |  1156s | 629 Players: How Battle Bear Ran Riftbound's BIGGEST Showdown
+              ABSENT: no matching folder found
+     12 views | NO DATE     |  1472s | Jarvan IV's 2 Drop Hits for FIVE | Riftbound Radiance First 40
+              ABSENT: no First 40 folder for jarvan
+
+================================================================================
+EDITED VIDEOS WITH A FOLDER BUT NO FINISHED CUT (42)
+================================================================================
+The raws and often the thumbnail are on the drive, but the exported video is not.
+These published straight off an editing machine. Pull the YouTube copy into each
+folder and these become archive-ready.
+
+  32928 views | Sep 2, 2026 |   643s | How Alanzq Won Best-Of with His THIRD Blue Purple Legend
+              folder: Footage and Video Catchall/2026-8 Vendetta Deck Techs/Alanzq-Mel
+  18628 views | Sep 10, 2026 |  1302s | 3 WEEKS Playing Riftbound and he went 10-3 at Barcelona RQ: Majinbae's Ezreal Deck Tech
+              folder: Reoccurring Content/2026-3 DeckTechs/MaijiinBae Ezreal Deck Tech
+  17216 views | Jun 25, 2026 |  1315s | GUTTER PALACE COMBO IS REAL?!?!
+              folder: Reoccurring Content/2026-3 DeckTechs/Jhin Gutter Palace
+  15250 views | Sep 15, 2026 |   563s | Fiora Is BETTER Than You Think | Fiora Deck Tech from RQ Barcelona w/ Ricemaster
+              folder: Reoccurring Content/2026-3 DeckTechs/Ricemaster Fiora Deck Tech
+  12213 views | Sep 1, 2026 |   923s | How Kharox Zed Won the Best-of in Barcelona
+              folder: Live Streams + Events/2026 Casanova Channel/2026-08-27 RQ Barcelona Recap
+  11505 views | Aug 31, 2026 |  1761s | The WORST Legend in Riftbound Went 8-1 at an RQ | Best-of Renekton Deck Tech
+              folder: Footage and Video Catchall/2026-8 Vendetta Deck Techs/Peter-Renekton
+  11399 views | Oct 2, 2026 |  4113s | Radiance Spoilers: Ziggs Is Miracle Draven AGAIN
+              folder: Reoccurring Content/2025-06 TheWinningPoint Podcast/9-30-2026 EP65
+  11216 views | May 13, 2026 |  1552s | The BEST Decks in Unleashed!
+              folder: Footage and Video Catchall/2026-5-Unleashed Tierlist
+  11040 views | Nov 18, 2025 |  1678s | Here's the Tier List. Now Let's Fight in the Comments.
+              folder: Footage and Video Catchall/2025/2025-11 Tier List
+  10286 views | Sep 21, 2026 |   522s | What Riftbound Players ACTUALLY Pack for a Regional Qualifier
+              folder: Footage and Video Catchall/2026-9 Bag Check
+  10275 views | Jul 17, 2026 |  3333s | We read the rules so you don't have to: Vendetta Rules Update
+              folder: Footage and Video Catchall/2026-07 July Rules Update Vendetta
+  10140 views | Sep 25, 2026 |  4653s | RQ Los Angeles Predictions: Who Actually BEATS Jayce? | The Winning Point Ep 64
+              folder: Reoccurring Content/2025-06 TheWinningPoint Podcast/9-23-2026 EP64
+   9343 views | Sep 16, 2026 |   845s | Lux Is DEAD. Purple Isn't. Riftbound Ban List Reaction
+              folder: Footage and Video Catchall/2026-9StackedEkkoBanReaction
+   7672 views | Sep 24, 2026 |  3567s | How Promising Future ACTUALLY Works (A Riftbound Judge Explains)
+              folder: Footage and Video Catchall/2026-08 Promising Future
+   7022 views | Sep 22, 2025 |  1796s | From Waitlist to Champion: How George Won the Chongqing Riftbound Regional Against All Odds
+              folder: Reoccurring Content/2025-08 Co-Streams/2025/Chongqing Co-Stream
+   5995 views | May 14, 2026 |  3792s | Major Rules Change before Sydney RQ - is this ok?
+              folder: Live Streams + Events/2026-06 Riftbound RQ Sydney
+   5433 views | Jul 28, 2026 |   738s | You NEED to Buy These 10 Riftbound Cards
+              folder: Footage and Video Catchall/2026-07 Cards to Buy
+   5091 views | Oct 16, 2025 |  3708s | $9,000 Miss Fortune?! Riftbound’s First Big Money Card Explained
+              folder: Reoccurring Content/2025-08 BattlefieldBreakdown/10-13-2025 EP 7
+   4720 views | Oct 9, 2026 |  4326s | Radiance's Ultimate Rare Doesn't Feel ULTIMATE: Riftbound Reveals | Winning Point Ep. 66
+              folder: Reoccurring Content/2025-06 TheWinningPoint Podcast/10-6-2026 EP66
+   4682 views | Aug 21, 2026 |  3019s | Kennen is 40% of Every Top Cut So Far. Is Barcelona ALREADY Over? | The Winning Point Ep. 60
+              folder: Reoccurring Content/2025-06 TheWinningPoint Podcast/8-18-2026 EP60
+   4536 views | May 19, 2026 |  1220s | No Draven. No Kai’Sa. Is Aurora the new problem? Sydney Meta Breakdown ft. Blevins
+              folder: Live Streams + Events/2026-06 Riftbound RQ Sydney
+   4292 views | Oct 7, 2025 |  1297s | Annie vs Master Yi Beginner Riftbound | Sideways Showdown Ep. 0 | Riftbound Gameplay
+              folder: Reoccurring Content/2026-1 Sideways Showdown/EP0 Cas Vs Jim Davis
+   4228 views | Apr 23, 2026 |   939s | The REAL Winners of Lille (proven with charts and math)
+              folder: Footage and Video Catchall/2026-4-LillePlayerPredictions
+   3705 views | Apr 17, 2026 |  3211s | These Decks Will WIN Lille
+              folder: Footage and Video Catchall/2026-4-LillePlayerPredictions
+   3621 views | Oct 23, 2025 |  3927s | These Metal Prize Cards Could Be Worth THOUSANDS 💰
+              folder: Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/10-19-2025 EP20
+   3540 views | Mar 13, 2026 |  3449s | NEW RIFTBOUND SPOILERS UNLEASHED
+              folder: Footage and Video Catchall/2026-3-UnleashedSpoiler
+   3495 views | Oct 12, 2026 |  1585s | The FIRST Mordekaiser Deck You Should Build | Riftbound Radiance
+              folder: Reoccurring Content/2026-1 First40/F40-MORDE
+   3335 views | Oct 6, 2026 |  1008s | I got paid to fly to Singapore and yap about RIFTBOUND
+              folder: Footage and Video Catchall/2026-10-05 Singapore Vlog
+   3008 views | Feb 5, 2026 |   904s | Riftbound Roadmap has EVERYTHING!
+              folder: Footage and Video Catchall/2026-2-RoadmapSotGRipandShip
+   2842 views | Mar 20, 2026 |  4574s | EVERY LEGEND IN UNLEASHED REVEALED?!
+              folder: Footage and Video Catchall/2026-3-UnleashedSpoiler
+   2692 views | Jul 19, 2026 |  2013s | How I Became the REAL Winner of PPG Dallas 25K | Riftbound Tournament Vlog
+              folder: Live Streams + Events/2026-07 PPG Dallas
+   2641 views | Oct 30, 2025 |  3758s | Riftbound’s Walmart Leak, Pack Errors & Patch Notes — with Jim Davis!
+              folder: Reoccurring Content/2026-1 Sideways Showdown/EP0 Cas Vs Jim Davis
+   2522 views | Jul 17, 2026 |   605s | Riftbound's Latest Bans Change Everything!
+              folder: Footage and Video Catchall/2026-07 July BNR Reaction
+   2406 views | Dec 12, 2025 |  4222s | Houston Regional: Come for the Tournament, Leave with a Down Payment
+              folder: Live Streams + Events/2025/2025-12 Houston Regional Qualifier
+   2312 views | Nov 14, 2025 |  4543s | We got Ubershouts on the Winning point — and he’s already roasting us
+              folder: Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/11-10-2025 EP23
+   2275 views | Dec 10, 2025 |  1420s | Annie Takes Over Houston! Is She the New Best Deck?
+              folder: Live Streams + Events/2025/2025-12 Houston Regional Qualifier
+   2046 views | Jan 2, 2026 |  2515s | SUNLIGHT VS DARKNESS | Sideways Showdown Ep. 1 | Riftbound Gameplay
+              folder: Reoccurring Content/2026-1 Sideways Showdown/EP1 Sunlight vs Darkness
+   1878 views | Sep 19, 2025 |  3850s | Riftbound Judge Threatened with a Chair?! 90-Minute Delay at Hangzhou
+              folder: Reoccurring Content/2025-08 Co-Streams/2025/Hangzhou Co-Stream
+   1867 views | Jul 1, 2025 |  3780s | Teemo & Nocturne: an aggro player's NIGHTMARE
+              folder: Reoccurring Content/2025-06 TheWinningPoint Podcast/2025/6-27-2025 EP3
+    851 views | Nov 28, 2025 |   102s | Battlebot Blevs Emerge! Spiritforged Preview Card
+              folder: Footage and Video Catchall/2025/2025-11 Card Reveal
+     19 views | NO DATE     |  1461s | The FIRST Seraphine Deck You Should Build | Riftbound Radiance
+              folder: Reoccurring Content/2026-1 First40/F40-Seraphine
+     18 views | Oct 13, 2026 |  1362s | The FIRST Ekko Deck You should build | Riftbound Radiance
+              folder: Reoccurring Content/2026-1 First40/F40-EKKO
+
+================================================================================
+STREAM VODS WITH NO FOLDER ON THE DRIVE (36)
+================================================================================
+Co-streams and broadcasts with nothing on the drive. For most of these that was
+probably deliberate: a co-stream produces no media of its own. Worth deciding as
+a policy rather than per event, because the list has a clear pattern in it.
+
+  36122 views | Sep 19, 2026 | 29875s | Convergence #3 LIVE | 256-Player Riftbound Tournament | $5,500 Prize Pool | Swiss Rounds 1-6
+              ABSENT: Convergence #3 has no folder
+  22769 views | Sep 20, 2026 | 16586s | Convergence #3 LIVE | 256-Player Riftbound Tournament | $5,500 Prize Pool | Playoffs, Top 16
+              ABSENT: Convergence #3 has no folder
+  21963 views | Sep 13, 2026 | 42230s | Shenyang Regional Open Day 2 | Co-Stream
+              ABSENT: no folder for shenyang
+  19795 views | Aug 29, 2026 | 37534s | Wuhan Regional Open DAY 1 | Chinese Riftbound Co-Stream
+              ABSENT: no folder for wuhan
+  19748 views | Aug 30, 2026 | 38950s | Wuhan Regional Open DAY 2 | Chinese Riftbound Co-Stream
+              ABSENT: no folder for wuhan
+  13461 views | Jun 6, 2026 | 35906s | Tianjin Regional Open DAY 1 | Chinese Riftbound Co-Stream
+              ABSENT: no folder for tianjin
+  13341 views | Jun 7, 2026 | 34364s | Tianjin Regional Open DAY 2 | Chinese Riftbound Co-Stream
+              ABSENT: no folder for tianjin
+  13006 views | Feb 21, 2026 | 35541s | Star Wars: Unlimited Season 1 Regional Championship – Limited [DAY 1]
+              ABSENT: Star Wars Unlimited co-stream, nothing on the drive
+  12933 views | Dec 14, 2025 | 33628s | Pro-Play Summit Orlando – Riftbound $10,000 Tournament | Co-Stream Coverage
+              ABSENT: no folder for orlando
+  12595 views | Feb 23, 2026 | 38863s | Star Wars: Unlimited Regional Championship – Top 8 (Limited & Constructed)
+              ABSENT: Star Wars Unlimited co-stream, nothing on the drive
+  10757 views | Mar 30, 2026 | 29973s | 🔴 Laughing Dragon Expo - Riftbound $5K
+              ABSENT: Laughing Dragon Expo, nothing on the drive
+  10750 views | Feb 22, 2026 | 29960s | Star Wars: Unlimited Season 1 Regional Championship – Premiere [DAY 2]
+              ABSENT: Star Wars Unlimited co-stream, nothing on the drive
+   9525 views | Feb 19, 2026 |  1454s | The top 4 Decks You MUST Prepare For
+              ABSENT: no matching folder found
+   9209 views | Aug 10, 2026 | 31703s | 🔴Riftbound 2v2 Tournament LIVE: Dual Queue | Grand Finals
+              ABSENT: no matching folder found
+   8940 views | Dec 14, 2025 | 23222s | Pro-Play Summit Orlando Finals– Riftbound $10,000 | Sunday $5,000 Swiss | Co-Stream Coverage
+              ABSENT: no folder for orlando
+   8176 views | Apr 6, 2026 | 11394s | EVERY Unleashed Card in Riftbound… Ranked!
+              ABSENT: no matching folder found
+   7892 views | Sep 24, 2026 |  9510s | Riftbrawl, live from LA
+              ABSENT: Riftbrawl, nothing on the drive
+   7840 views | Jul 19, 2026 | 42897s | Beijing National Open DAY 2 | Chinese Riftbound Co-Stream
+              ABSENT: no folder for beijing
+   7788 views | Jun 14, 2026 | 39566s | Utrecht Regional Qualifier | Day 2 | Co-Stream
+              ABSENT: no folder for utrecht
+   7609 views | Aug 23, 2025 | 36724s | Guangzhou Riftbound Open [ENGLISH CO-STREAM]
+              ABSENT: no folder for guangzhou
+   7460 views | Aug 24, 2025 | 37745s | Guangzhou Riftbound Open Playoffs [ENGLISH CO-STREAM]
+              ABSENT: no folder for guangzhou
+   7364 views | Jul 18, 2026 | 35867s | Beijing National Open DAY 1 | Chinese Riftbound Co-Stream
+              ABSENT: no folder for beijing
+   7131 views | Jun 13, 2026 | 41398s | Utrecht Regional Qualifier | Day 1 | Co-Stream
+              ABSENT: no folder for utrecht
+   6441 views | Sep 3, 2026 |  7891s | 🔴 RIFTBRAWL: Singapore | A pro player invitational Showdown live from Singapore
+              ABSENT: Riftbrawl, nothing on the drive
+   6142 views | Aug 30, 2025 | 38266s | Beijing Riftbound Open [ENGLISH CO-STREAM]
+              ABSENT: no folder for beijing
+   6130 views | Aug 31, 2025 | 39800s | Beijing Riftbound Open Playoffs [ENGLISH CO-STREAM]
+              ABSENT: no folder for beijing
+   5334 views | Sep 3, 2026 |  4870s | 🔴 RIFTBRAWL: Singapore | A pro player invitational Showdown live from Singapore
+              ABSENT: Riftbrawl, nothing on the drive
+   4392 views | Jul 28, 2026 | 16594s | Testing the Best Vendetta Decks in Riftbound w/ SamdSherman & AnzidMTG
+              ABSENT: no matching folder found
+   2974 views | May 7, 2026 |  7361s | 🔴 Let's Build LeBlanc!!
+              ABSENT: no matching folder found
+   2866 views | Jul 23, 2026 | 16241s | Opening Pre-Rift Kits w/ Anu & SamDSherman
+              ABSENT: no matching folder found
+   2611 views | Aug 7, 2025 |  1525s | Build These Decks NOW – Top 8 Meta from Competitive Riftbound
+              ABSENT: no matching folder found
+   2347 views | May 24, 2026 |  7379s | Grand Finals | Xi'an Regional Open | Diana vs Azir | English Co-Stream
+              ABSENT: no matching folder found
+   1912 views | Apr 30, 2026 |  3337s | 🔴 Unboxing UNLEASHED! Riot Gave us a Gift!
+              ABSENT: no matching folder found
+   1831 views | Mar 1, 2026 | 18292s | [DAY 1] Vegas Regional Qualifier Co-Stream [ENGLISH]
+              ABSENT: no folder for vegas
+   1241 views | Mar 17, 2026 |  6500s | The Hunt for Signature Ahri | Spiritforged Pack Opening and AMA
+              ABSENT: no matching folder found
+    994 views | Aug 16, 2025 |  1703s | Sett, Viktor, and… Teemo?! Riftbound’s Wildest Top 8 Yet
+              ABSENT: no matching folder found
+
+================================================================================
+FOLDER EXISTS BUT IS EMPTY (5)
+================================================================================
+   3897 views | Jun 5, 2026 |  3559s | Rengar COULD HAVE Won the Vancouver RQ
+              folder: Live Streams + Events/2026-06 Riftbound RQ Vancouver
+   3667 views | Dec 3, 2025 |   824s | WIN Your Skirmish with Kai'Sa (Ryan Miles Top 4 SCG CON Deck Tech)
+              folder: Footage and Video Catchall/2025/2025-09 Deck Techs/2025-11 SCGCON Ryan Miles Kaisa Deck Tech/Project Files/Adobe Premiere Pro Audio Previews/[SCG CON] Ryan Miles Kaisa Deck Tech.PRV
+   2940 views | Jan 8, 2026 |  1731s | How to Build Fiora in Riftbound | First 40
+              folder: Reoccurring Content/2026-1 First40/1-5 Fiora/Project Files/Adobe Premiere Pro Audio Previews/First40-Fiora.PRV
+   1976 views | Dec 7, 2025 | 26432s | [Day 1] Houston Regional Qualifiers Co-Stream
+              folder: Reoccurring Content/2025-08 Co-Streams/2025/Houston Co-Stream
+    969 views | Dec 8, 2025 | 26718s | [Day 2] Houston Regional Qualifiers Co-Stream
+              folder: Reoccurring Content/2025-08 Co-Streams/2025/Houston Co-Stream
+
+
+================================================================================
+PATTERNS IN THE ABSENT LIST
+================================================================================
+  guangzhou    5 item(s): Aug 21, 2025, Aug 23, 2025, Aug 24, 2025, Aug 26, 2025, Aug 28, 2025
+  utrecht      4 item(s): Jun 13, 2026, Jun 14, 2026, Jun 17, 2026, Jun 19, 2026
+  beijing      4 item(s): Aug 30, 2025, Aug 31, 2025, Jul 18, 2026, Jul 19, 2026
+  wuhan        2 item(s): Aug 29, 2026, Aug 30, 2026
+  tianjin      2 item(s): Jun 6, 2026, Jun 7, 2026
+  orlando      2 item(s): Dec 14, 2025
+  shenyang     1 item(s): Sep 13, 2026
+  vegas        1 item(s): Mar 1, 2026
+
+  ABSENT: no matching folder found  (30)
+  ABSENT: Star Wars Unlimited co-stream, nothing on the drive  (3)
+  ABSENT: Riftbrawl, nothing on the drive  (3)
+  ABSENT: Convergence #3 has no folder  (2)
+  ABSENT: Sideways Showdown EP4 has no folder  (1)
+  ABSENT: no deck tech folder for violetexe  (1)
+  ABSENT: no First 40 folder for jarvan  (1)
+  ABSENT: Laughing Dragon Expo, nothing on the drive  (1)

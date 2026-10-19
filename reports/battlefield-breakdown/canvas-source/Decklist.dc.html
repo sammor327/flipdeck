@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Decklist plate</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/6fc30d7473ff858687081eecdcc75c07" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<div style="position: absolute; left: 20px; top: 20px; width: 613px; height: 1040px; overflow: hidden; background: #972a2a">
+<img src="/_blob/981aa49b93dde9616a858c03bdc6fe76" alt="" style="position: absolute; left: 0; top: 0; width: 613px; height: 214px">
+<div style="position: absolute; left: 16px; top: 230px; width: 581px; display: flex; gap: 11px">
+<sc-for list="{{bfs}}" as="bf" hint-placeholder-count="3">
+<div style="position: relative; width: 186px; height: 133px; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 0 #4b0f0f">
+<img src="{{bf.img}}" alt="{{bf.n}}" style="width: 186px; height: 133px; object-fit: cover">
+</div>
+</sc-for>
+</div>
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 28px; top: 394px; width: 300px; height: 61px">
+<span style="position: absolute; left: 22px; top: 464px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 156px; line-height: 1; letter-spacing: 1px">KENNEN</span>
+<span style="position: absolute; left: 28px; top: 642px; font-weight: 700; font-size: 34px; letter-spacing: 2px">SHOWDOWN MURCIA · WINNER</span>
+<span style="position: absolute; left: 28px; top: 682px; font-weight: 700; font-size: 30px; letter-spacing: 2px; color: #4b0f0f">JAVIER D'S KENNEN · 12-1-1</span>
+<div style="position: absolute; left: 28px; top: 736px; display: flex; gap: 8px">
+<sc-for list="{{types}}" as="t" hint-placeholder-count="5">
+<div style="width: 104px; height: 74px; background: #4b0f0f; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px">
+<span style="font-weight: 800; font-size: 36px; line-height: 1">{{t.n}}</span>
+<span style="font-weight: 600; font-size: 16px; letter-spacing: 2px; color: #baa58f">{{t.label}}</span>
+</div>
+</sc-for>
+</div>
+<div style="position: absolute; left: 28px; top: 834px; width: 557px; height: 3px; background: #4b0f0f"></div>
+<div style="position: absolute; left: 28px; top: 846px; display: flex; gap: 24px">
+<div style="width: 150px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<img src="/_blob/8b6dd176b396f28689d160983fc9a3a8" alt="Chaos" style="width: 120px; height: 84px; object-fit: contain">
+<span style="font-weight: 800; font-size: 76px; line-height: 1">9</span>
+</div>
+<div style="width: 150px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<img src="/_blob/9b896a0d73bc71e51c62ae1e3a956811" alt="Order" style="width: 120px; height: 84px; object-fit: contain">
+<span style="font-weight: 800; font-size: 76px; line-height: 1">3</span>
+</div>
+<div style="display: flex; flex-direction: column; justify-content: center; gap: 6px; padding-left: 8px">
+<span style="font-weight: 700; font-size: 26px; letter-spacing: 3px">RUNES</span>
+<span style="font-weight: 600; font-size: 22px; letter-spacing: 2px; color: #4b0f0f">12 IN THE POOL</span>
+</div>
+</div>
+<div style="position: absolute; left: 28px; top: 1024px; width: 557px; height: 3px; background: #4b0f0f"></div>
+</div>
+<div style="position: absolute; left: 662px; top: 34px; width: 1232px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); column-gap: 10px; row-gap: 14px">
+<sc-for list="{{cards}}" as="c" hint-placeholder-count="20">
+<div style="position: relative; width: 166px; height: 262px">
+<img src="{{c.img}}" alt="{{c.n}}" style="position: absolute; left: 0; top: 0; width: 166px; height: 232px; border-radius: 8px; box-sizing: border-box; border: {{c.border}}; box-shadow: 0 4px 0 #2a0808">
+<img src="{{c.badge}}" alt="{{c.q}} copies" style="position: absolute; left: 104px; top: -8px; width: 70px; height: 55px">
+<div style="position: absolute; left: 0; top: 238px; width: 166px; display: flex; align-items: center; gap: 6px">
+<div style="flex: 1; height: 8px; background: #2a0808">
+<div style="height: 8px; width: {{c.w}}; background: {{c.barColor}}"></div>
+</div>
+<span style="font-weight: 700; font-size: 20px; color: {{c.barColor}}; white-space: nowrap">{{c.tag}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="position: absolute; left: 662px; top: 860px; display: flex; align-items: flex-end; gap: 10px">
+<span style="writing-mode: vertical-rl; transform: rotate(180deg); font-weight: 800; font-size: 22px; letter-spacing: 4px; color: #baa58f">SIDEBOARD</span>
+<sc-for list="{{side}}" as="s" hint-placeholder-count="9">
+<div style="position: relative; width: 96px; height: 134px">
+<img src="{{s.img}}" alt="{{s.n}}" style="width: 96px; height: 134px; border-radius: 5px; box-shadow: 0 3px 0 #2a0808">
+<sc-if value="{{s.two}}" hint-placeholder-val="{{ false }}">
+<img src="/_blob/cea6278b7cf07c62eca40f80c9dfa349" alt="2 copies" style="position: absolute; left: 56px; top: -6px; width: 46px; height: 36px">
+</sc-if>
+</div>
+</sc-for>
+</div>
+<div style="position: absolute; right: 26px; bottom: 30px; width: 230px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; text-align: right">
+<span style="font-weight: 800; font-size: 30px; letter-spacing: 1px">40 MAIN · 10 SIDE</span>
+<span style="font-weight: 600; font-size: 18px; line-height: 1.25; letter-spacing: 1px; color: #e9c9c3">BAR = SHARE OF THE 233 KENNEN LISTS SINCE THE BAN THAT PLAY THE CARD</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const badge = { 1: '/_blob/4edad23845d4691fd3aa225b2bf9e9da', 2: '/_blob/cea6278b7cf07c62eca40f80c9dfa349', 3: '/_blob/0e5f1de18092eeb10cbd91d718132922' };
+const main = [
+['Seal of Discord', 3, '4f9fc8b924f7f45e806a866675c2736d', 92],
+['Existential Dread', 1, 'aed8e77700cd74b9ec6b310cf72c833c', 18],
+['Gust', 1, 'd70f0b2dbe3dab7186eea6dc862aeef4', 93],
+['Lightning Rush', 3, '502446a30567ba98dabf54d31531e750', 100],
+['Flash', 1, '64f4cf0de046947a478489cbfed7a577', 78],
+['Ride the Wind', 1, '32e54da71e90d4a4b5d8e240570525b6', 96],
+['Salvage', 1, 'db9f17d170fc6d57f90968cd4b2a83f9', 85],
+['Shadow Order Disciple', 3, 'e4cd89aa9cd99f1b617d72f0c0574d25', 95],
+['Switcheroo', 1, '6bdd917df827ffcafd82bcd7a362e1cf', 96],
+['Tideturner', 2, '062098cc2c0bc4d42b48d8af07663266', 88],
+['Traveling Merchant', 3, '5d68319e050ee7e8d553efca7fc88451', 98],
+['Ezreal, Prodigy', 2, '2f455782544a095f8e963eed656a8055', 84],
+['Fizz, Trickster', 2, '595599c795517786b803bcfa6a8310c4', 98],
+['Kennen, Storm of Shuriken', 1, '142190a4e9639b9ddce92b99dec117f2', 96],
+['Last Rites', 2, '0d816e12475e8940aef160c63425780d', 91],
+['Star-Crossed', 2, '8a528c652a93bca9d7893003b8f64df0', 99],
+['Tornado Warrior', 3, '34790f57437b022ea379fe769e14bc99', 84],
+['Up from the Deep', 2, 'b8923e409dcdaf60c1a7698359f0950f', 38],
+['Tail-Cloaked Matriarch', 3, '07c037dce951beb9d91f2d44fbf2f650', 86],
+['Rhasa the Sunderer', 3, '14485ba785d855fb4e27cc6f000ca2b1', 93]
+];
+const side = [
+['Gust', 1, 'd70f0b2dbe3dab7186eea6dc862aeef4'],
+['Decree of Unity', 2, '16d5cdd2f8019fca8399408a944edf65'],
+['Hard Bargain', 1, '42f4b2e0849046b4b0c4945c6de2a639'],
+['Lacerate', 1, 'bb5bc66cf9082172d7a2d565e3130438'],
+['Salvage', 1, 'db9f17d170fc6d57f90968cd4b2a83f9'],
+['Switcheroo', 1, '6bdd917df827ffcafd82bcd7a362e1cf'],
+['Ravenbloom Prefect', 1, 'dfdac6248ca2cdaebfaaebd4d91b13a0'],
+['Star-Crossed', 1, '8a528c652a93bca9d7893003b8f64df0'],
+['Vex, Apathetic', 1, '05d95ce8bf1d109d16914f165c41bdb8']
+];
+return {
+bfs: [
+{ n: 'Minefield', img: '/_blob/8703a44d665e384d0fb37418b1e0c4f7' },
+{ n: 'Shadow Temple', img: '/_blob/55b9dd7d99c48228817f9c271bd8b065' },
+{ n: 'Zaun Warrens', img: '/_blob/c59384358ebc44f825c503a1895bcb1f' }
+],
+types: [
+{ n: 17, label: 'UNITS' }, { n: 10, label: 'SPELLS' }, { n: 3, label: 'SIGNATURE' }, { n: 5, label: 'GEAR' }, { n: 5, label: 'CHAMPS' }
+],
+cards: main.map(([n, q, id, pct]) => {
+const tech = pct < 50;
+return {
+n, q, pct, img: '/_blob/' + id, badge: badge[q],
+w: pct + '%',
+tag: tech ? 'TECH ' + pct + '%' : pct + '%',
+barColor: tech ? '#f3d27a' : '#baa58f',
+border: tech ? '4px solid #f3d27a' : '0 solid transparent'
+};
+}),
+side: side.map(([n, q, id]) => ({ n, img: '/_blob/' + id, two: q === 2 }))
+};
+}
+}
+</script>
+</body>
+</html>

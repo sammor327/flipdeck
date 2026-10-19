@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Most played cards</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/6fc30d7473ff858687081eecdcc75c07" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<div style="position: absolute; left: 20px; top: 20px; width: 613px; height: 1040px; overflow: hidden; background: #972a2a">
+<img src="/_blob/324f400c6c4630ffb89c8d607d6643f8" alt="" style="position: absolute; left: 0; top: 0; width: 613px; height: 214px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 44px; top: 250px; width: 300px; height: 61px">
+<span style="position: absolute; left: 40px; top: 330px; font-weight: 700; font-size: 30px; letter-spacing: 4px; color: #4b0f0f">MOST PLAYED CARDS</span>
+<span style="position: absolute; left: 36px; top: 366px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 132px; line-height: 1">STAPLES</span>
+<span style="position: absolute; left: 42px; top: 512px; width: 540px; font-weight: 700; font-size: 32px; line-height: 1.25; letter-spacing: 2px">3,237 LISTS · LAST 30 DAYS<br>HOUSTON, RQ LA, MURCIA</span>
+<div style="position: absolute; left: 40px; top: 670px; width: 533px; display: flex; flex-direction: column; gap: 8px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 150px; line-height: 1">39%</span>
+<span style="font-weight: 700; font-size: 32px; line-height: 1.2; letter-spacing: 1px">OF ALL DECKS PLAY DEFY, AT 2.9 COPIES. THE TOP SIDEBOARD CARD IS SALVAGE, IN 30.7%.</span>
+</div>
+<span style="position: absolute; left: 42px; bottom: 34px; font-weight: 600; font-size: 20px; letter-spacing: 3px; color: #4b0f0f">MAIN DECKS ONLY</span>
+</div>
+<div style="position: absolute; left: 672px; top: 40px; width: 1208px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 24px; row-gap: 24px">
+<sc-for list="{{cards}}" as="c" hint-placeholder-count="10">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="position: relative; width: 210px; height: 294px">
+<img src="{{c.img}}" alt="{{c.n}}" style="width: 210px; height: 294px; border-radius: 10px; box-shadow: 0 5px 0 #2a0808">
+<span style="position: absolute; left: -8px; top: -10px; width: 54px; height: 54px; display: flex; align-items: center; justify-content: center; background: #4b0f0f; border: 3px solid #baa58f; white-space: nowrap; font-family: Anton, sans-serif; font-size: 32px">{{c.rank}}</span>
+</div>
+<div style="height: 12px; background: #2a0808">
+<div style="height: 12px; width: {{c.w}}; background: #f6fcff"></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 40px; line-height: 1">{{c.pct}}</span>
+<span style="font-weight: 700; font-size: 24px; color: #baa58f">x{{c.avg}} AVG</span>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const data = [
+['Defy', 39.0, 2.92, '7e31873ea6cb88656720a13b3039cd12'],
+['Discipline', 36.0, 2.95, 'c18ceb6a50172b8e47b880e7564b8c45'],
+['Star-Crossed', 31.8, 1.86, '8a528c652a93bca9d7893003b8f64df0'],
+['Tideturner', 27.2, 2.22, '062098cc2c0bc4d42b48d8af07663266'],
+['Gust', 26.1, 1.64, 'd70f0b2dbe3dab7186eea6dc862aeef4'],
+['Sabotage', 25.8, 1.99, 'cdf7af048777af1892e76aeca4876dab'],
+['Scuttle Crab', 25.8, 2.61, '03a3f5aece8b2550edaa6eec7ed17572'],
+['Switcheroo', 25.0, 1.85, '6bdd917df827ffcafd82bcd7a362e1cf'],
+['Ride the Wind', 24.8, 1.78, '32e54da71e90d4a4b5d8e240570525b6'],
+["Zhonya's Hourglass", 23.7, 2.34, '0cb1c9767430d923bed79652d05319f6']
+];
+return {
+cards: data.map(([n, pct, avg, id], i) => ({
+n, rank: i + 1, img: '/_blob/' + id,
+pct: pct.toFixed(1) + '%', avg: avg.toFixed(1),
+w: Math.round(pct / 39.0 * 100) + '%'
+}))
+};
+}
+}
+</script>
+</body>
+</html>

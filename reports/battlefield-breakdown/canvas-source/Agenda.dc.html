@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agenda with camera</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<div style="position: absolute; left: 880px; top: 30px; width: 920px; height: 1020px; background: linear-gradient(160deg, #3a414b, #15181d); display: flex; align-items: center; justify-content: center">
+<span style="font-weight: 600; font-size: 28px; letter-spacing: 8px; color: #8d96a1">CAMERA</span>
+</div>
+<img src="/_blob/6a0f307e5b4c7db3b867d5c79a9793b5" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 120px; top: 300px; width: 728px; height: 147px">
+<div style="position: absolute; left: 128px; top: 529px; display: flex; flex-direction: column; gap: 27px">
+<sc-for list="{{rows}}" as="row" hint-placeholder-count="4">
+<div style="position: relative; width: 712px; height: 86px">
+<img src="/_blob/1e4102d3bdeb7ca6cd3a04ab24993a48" alt="" style="position: absolute; left: 0; top: 0; width: 86px; height: 86px">
+<span style="position: absolute; left: 0; top: 0; width: 86px; height: 86px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 66px; line-height: 1">{{row.n}}</span>
+<img src="/_blob/639098dd5b6ecf02609face01c6d4c13" alt="" style="position: absolute; left: 90px; top: 4px; width: 622px; height: 70px">
+<img src="/_blob/f56b71774aa2b4eef18010ff0f64d800" alt="" style="position: absolute; left: 90px; top: 78px; width: 622px; height: 10px">
+<span style="position: absolute; left: 108px; top: 4px; height: 70px; display: flex; align-items: center; font-style: italic; font-weight: 800; font-size: 40px; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap">{{row.label}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+rows: [
+{ n: '1', label: 'Showdown Murcia · 767 players' },
+{ n: '2', label: 'RQ Los Angeles · 2,179 players' },
+{ n: '3', label: 'Showdown Houston · 603 players' },
+{ n: '4', label: 'Next up: Sacramento, Oct 23' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

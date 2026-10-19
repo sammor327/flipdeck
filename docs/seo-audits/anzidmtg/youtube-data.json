@@ -1,0 +1,156 @@
+{
+  "_meta": {
+    "channel": "https://youtube.com/@anzidmtg",
+    "scraped": "2026-08-17",
+    "method": "ytInitialData + ytInitialPlayerResponse, read from the public watch pages. No API key, nothing written to YouTube.",
+    "channelStats": {
+      "subscribers": "7.5K",
+      "lifetimeViews": 1163573,
+      "videoCount": 519,
+      "joined": "2010-12-06",
+      "tabs": ["Home", "Videos", "Shorts", "Live", "Playlists", "Posts"],
+      "aboutDescription": "",
+      "aboutLinks": []
+    },
+    "coverage": "First page of the Videos tab (30 videos), plus the Shorts and Live tabs. The 519 total includes shorts and stream VODs.",
+    "notCaptured": "Transcripts. YouTube's timedtext endpoint now requires a PoToken and returns an empty 200; the innertube get_transcript endpoint returns FAILED_PRECONDITION. No yt-dlp locally. Chapter timestamps therefore come only from timestamps the channel already published."
+  },
+
+  "videos": [
+    {"id":"yAX0XzaT8rU","views":4129,"runtimeSec":6621,"age":"4 days","tagCount":20,"tagChars":346,"chapters":0,"riftboundInFirst160":false,"titleLen":64,"descLen":708,
+     "title":"the best deck in the format: miracle kennen | Riftbound Vendetta",
+     "tags":["riftbound","riftbound gameplay","kennen riftbound","irelia riftbound","riftbound kennen","riftbound irelia","kennen vs irelia","riftbound kennen deck","riftbound irelia deck","kennen deck","irelia deck","riftbound deck","riftbound tcg","riftbound vendetta","league of legends tcg","riftbound card game","lol tcg","riot games tcg","riftbound deck tech","tcg gameplay"]},
+
+    {"id":"12tfSzWF5RI","views":6000,"runtimeSec":5483,"age":"5 days","tagCount":18,"tagChars":324,"chapters":6,"riftboundInFirst160":false,"titleLen":82,"descLen":665,
+     "title":"the hardest deck in all of riftbound - perfect control ezreal | Riftbound Vendetta",
+     "publishedChapters":["0:00 Mulligans","0:50 $15K Team Trios","1:27 Game 1","34:42 Sideboarding","38:34 Game 2","1:04:44 Game 3"]},
+
+    {"id":"4oKaIIYzkq8","views":4894,"runtimeSec":3923,"age":"6 days","tagCount":21,"tagChars":376,"chapters":0,"riftboundInFirst160":false,"titleLen":77,"descLen":845,
+     "title":"play astral heron in your akali deck, this card is gross | Riftbound Vendetta"},
+
+    {"id":"xzK2lTecSQs","views":5530,"runtimeSec":3967,"age":"10 days","tagCount":14,"tagChars":247,"chapters":0,"riftboundInFirst160":false,"titleLen":50,"descLen":653,
+     "title":"new tech for the best XP deck | Riftbound Vendetta",
+     "tags":["vendetta metagame","vendetta decks","riftbound vendetta","riftbound khazix","riftbound irelia","riftbound set 4","riftbound xp","vendetta irelia","riftbound tentacles","riftbound orange","riftbound purple","riftbound chaos","riftbound body","vendetta tier list"],
+     "flag":"TAG DRIFT: riftbound irelia, vendetta irelia and riftbound tentacles do not appear in this video, which is Kha'Zix."},
+
+    {"id":"9g0iRFLWQZc","views":4181,"runtimeSec":4511,"age":"12 days","tagCount":11,"tagChars":197,"chapters":0,"riftboundInFirst160":false,"titleLen":60,"descLen":437,
+     "title":"testing nuclear ideas in control kennen | Riftbound Vendetta",
+     "tags":["riftbound","riftbound vendetta","riftbound set 4","riftbound kennen","riftbound miracle","riftbound master yi","riftbound control","riftbound gameplay","riftbound meta","riftbound tier list","riftbound paper"],
+     "flag":"TAG DRIFT: riftbound master yi does not appear in this video."},
+
+    {"id":"vPtMGLlx11I","views":7362,"runtimeSec":5093,"age":"13 days","tagCount":9,"tagChars":164,"chapters":3,"riftboundInFirst160":false,"titleLen":62,"descLen":479,
+     "title":"ornn aggro is my guilty pleasure in set 4 | Riftbound Vendetta",
+     "publishedChapters":["0:00 Game 1","29:06 Game 2","53:52 Game 3"]},
+
+    {"id":"E8Wt0DuaXqc","views":15684,"runtimeSec":2186,"age":"2 weeks","tagCount":6,"tagChars":106,"chapters":3,"riftboundInFirst160":false,"titleLen":48,"descLen":523,
+     "title":"spiders. like, lots of them | Riftbound Vendetta",
+     "tags":["riftbound tcg","riftbound vendetta","riftbound vex","riftbound kaisa","riftbound spiderling","vendetta gameplay"],
+     "publishedChapters":["0:00 Game 1","20:20 Sideboarding","23:50 Game 2"],
+     "flag":"TOP PERFORMER ON THE CHANNEL, THINNEST TAG BLOCK ON THE CHANNEL (106 of 500 chars)."},
+
+    {"id":"Ye3C-0RQj_w","views":9258,"runtimeSec":3628,"age":"2 weeks","tagCount":8,"tagChars":146,"chapters":3,"riftboundInFirst160":false,"titleLen":60,"descLen":542,
+     "title":"welcome back... to the LEAGUE OF DRAVEN | Riftbound Vendetta",
+     "publishedChapters":["0:00 Game 1","25:42 Sideboarding","29:33 Game 2"]},
+
+    {"id":"phmtL8qzW7I","views":12735,"runtimeSec":3361,"age":"2 weeks","tagCount":13,"tagChars":245,"chapters":2,"riftboundInFirst160":false,"titleLen":68,"descLen":497,
+     "title":"\"i lost to this... complete insanity\" - prismat | Riftbound Vendetta",
+     "publishedChapters":["0:00 Game 1","33:28 Game 2"],
+     "flag":"BROKEN CHAPTERS: 2 timestamps is below YouTube's 3-chapter activation minimum, so the chapter bar has never appeared on this video."},
+
+    {"id":"BBZsL6xSp8s","views":10844,"runtimeSec":3929,"age":"2 weeks","tagCount":13,"tagChars":236,"chapters":3,"riftboundInFirst160":false,"titleLen":62,"descLen":498,
+     "title":"don't sleep on nasus or you'll get bonked | Riftbound Vendetta",
+     "publishedChapters":["0:00 Game 1","24:02 Game 2","43:54 Game 3"]},
+
+    {"id":"ROLXZUbp8I0","views":1387,"runtimeSec":1825,"age":"3 weeks","tagCount":12,"tagChars":222,"chapters":0,"riftboundInFirst160":false,"titleLen":63,"descLen":1028,
+     "title":"The strongest pre-lift legend for Vendetta | Riftbound Gameplay",
+     "flag":"KEYWORD TYPO IN TITLE: 'pre-lift' should be 'pre-rift'. The tag block spells it correctly, which is why nobody caught it. Worst performer of the recent batch."},
+
+    {"id":"e4agjiS48ME","views":1671,"runtimeSec":1648,"age":"3 weeks","tagCount":11,"tagChars":199,"chapters":3,"riftboundInFirst160":true,"titleLen":63,"descLen":1040,
+     "title":"Ambessa is the most broken Pre-Rift legend | Riftbound Vendetta",
+     "publishedChapters":["0:00 Merlion Games $15k","2:34 Box Opening","20:21 Deckbuilding"]},
+
+    {"id":"qmgHTjdDhnM","views":9233,"runtimeSec":3073,"age":"3 weeks","tagCount":11,"tagChars":209,"chapters":0,"riftboundInFirst160":false,"titleLen":50,"descLen":431,
+     "title":"Jayce is the best Aurora deck | Riftbound Vendetta",
+     "flag":"Description contains a copy-paste artifact: 'jayce: and jayce:'."},
+
+    {"id":"Udyd4OlPSzg","views":12354,"runtimeSec":4115,"age":"3 weeks","tagCount":8,"tagChars":153,"chapters":0,"riftboundInFirst160":false,"titleLen":65,"descLen":400,
+     "title":"Infinite recursion value with Kennen Control | Riftbound Vendetta",
+     "flag":"12.4K views, 69 minutes, zero chapters. Description contains a copy-paste artifact: 'kennen list: heres kennen:'."},
+
+    {"id":"jRW_Axn_zC4","views":3307,"runtimeSec":493,"age":"6 months","tagCount":19,"tagChars":412,"chapters":4,"riftboundInFirst160":true,"titleLen":58,"descLen":591,
+     "title":"MIRACLE DRAVEN IS BROKEN | Spiritforged Riftbound Gameplay"},
+
+    {"id":"owFA67L5cYU","views":227,"runtimeSec":814,"age":"7 months","tagCount":22,"tagChars":424,"chapters":0,"riftboundInFirst160":false,"titleLen":93,"descLen":592,
+     "title":"THE DECK THAT WON THE HOUSTON REGIONAL QUALIFIER | Riftbound Gameplay | Annie vs Miss Fortune",
+     "flag":"Worst performer on the channel. Annie, the searchable entity, sits behind two pipes at character 74."},
+
+    {"id":"Wwacgs4_qd0","views":1719,"runtimeSec":890,"age":"8 months","tagCount":19,"tagChars":363,"chapters":0,"riftboundInFirst160":true,"titleLen":100,"descLen":529,
+     "title":"ARMED AND READY! PLAYING HIDDEN CARDS WITH TEEMO, SWIFT SCOUT!! | Riftbound Gameplay | Teemo vs Sett",
+     "flag":"Title at the 100-char cap, so it truncates in most surfaces."},
+
+    {"id":"Q9LhrK_TN9E","views":946,"runtimeSec":1557,"age":"8 months","tagCount":21,"tagChars":438,"chapters":0,"riftboundInFirst160":false,"titleLen":100,"descLen":644,
+     "title":"METAGAME MASTERY - PREPARING FOR THE HOUSTON REGIONAL QUALIFIER!! | Riftbound Gameplay - Kaisa vs Yi",
+     "flag":"Title at the 100-char cap."},
+
+    {"id":"Ik6g9EDRHvc","views":626,"runtimeSec":877,"age":"8 months","tagCount":26,"tagChars":463,"chapters":0,"riftboundInFirst160":true,"titleLen":97,"descLen":671,
+     "title":"MY SPIRITFORGED PREVIEW IS HERE AND IT DRAWS CARDS!! | Riftbound Preview - Irelia vs Miss Fortune"},
+
+    {"id":"aifpE6fdR3M","views":2216,"runtimeSec":2197,"age":"9 months","tagCount":24,"tagChars":477,"chapters":0,"riftboundInFirst160":true,"titleLen":94,"descLen":630,
+     "title":"HOW TO WIN THE MOST PLAYED MATCHUP IN ALL OF RIFTBOUND | Riftbound Gameplay - Kai'sa vs Kai'sa"},
+
+    {"id":"q3nkWfDl_vM","views":4226,"runtimeSec":937,"age":"9 months","tagCount":23,"tagChars":466,"chapters":0,"riftboundInFirst160":true,"titleLen":86,"descLen":744,
+     "title":"THE ART OF THE SWEEPING BLADE - YASUO, UNFORGIVEN | Riftbound Gameplay - Yasuo vs Ahri",
+     "flag":"Best performer of the older catalog. Evergreen how-to-play topic."},
+
+    {"id":"wm7H0Qm83Yg","views":394,"runtimeSec":4493,"age":"10 months","tagCount":23,"tagChars":459,"chapters":0,"riftboundInFirst160":false,"titleLen":84,"descLen":392,
+     "title":"MASTER YI + SETT BRAWLER = GIGABRAIN? | Riftbound Gameplay VOD - Master Yi vs Darius"},
+
+    {"id":"2g16BbUdPvU","views":2666,"runtimeSec":4025,"age":"11 months","tagCount":21,"tagChars":418,"chapters":0,"riftboundInFirst160":false,"titleLen":63,"descLen":543,
+     "title":"MASTER THE METAGAME - VIKTOR VS. KAISA | Riftbound Gameplay VOD"},
+
+    {"id":"D3mk-rn9bUk","views":3254,"runtimeSec":3792,"age":"11 months","tagCount":15,"tagChars":321,"chapters":0,"riftboundInFirst160":true,"titleLen":63,"descLen":550,
+     "title":"NEVER LOSE TO KAISA AGAIN | Riftbound Gameplay - Sett vs. Kaisa"},
+
+    {"id":"SF0QWrDGJNc","views":672,"runtimeSec":1227,"age":"11 months","tagCount":18,"tagChars":347,"chapters":0,"riftboundInFirst160":false,"titleLen":88,"descLen":568,
+     "title":"Riftlab Trials Semifinals - Volibear (LND Migan) vs Sett (Vendorty) | Riftbound Gameplay"},
+
+    {"id":"qUnbM0Q0-g4","views":840,"runtimeSec":2766,"age":"11 months","tagCount":16,"tagChars":323,"chapters":0,"riftboundInFirst160":false,"titleLen":84,"descLen":500,
+     "title":"Riftlab Trials Finals: Darius (Prismaticism) vs Sett (Vendorty) | Riftbound Gameplay"},
+
+    {"id":"A6LFLmh8uaY","views":512,"runtimeSec":4570,"age":"11 months","tagCount":29,"tagChars":475,"chapters":0,"riftboundInFirst160":false,"titleLen":72,"descLen":511,
+     "title":"Riftlab Trials Top 8: Sett (Tog) vs Sett (Vendorty) | Riftbound Gameplay"},
+
+    {"id":"TNTuS6YNBg8","views":761,"runtimeSec":975,"age":"1 year","tagCount":15,"tagChars":291,"chapters":0,"riftboundInFirst160":false,"titleLen":67,"descLen":503,
+     "title":"THE BLADE IS THE WAY - MASTER YI = WAY TOO FUN | Riftbound Gameplay"},
+
+    {"id":"bKHCPHwPdXY","views":1321,"runtimeSec":2313,"age":"1 year","tagCount":15,"tagChars":143,"chapters":0,"riftboundInFirst160":false,"titleLen":77,"descLen":604,
+     "title":"Belcher (Tilford Li) v Domain Zoo (Brent Del Pino) | MXP Houston | Modern 20k","game":"MTG"},
+
+    {"id":"w4c3DXbKlkA","views":710,"runtimeSec":3864,"age":"1 year","tagCount":15,"tagChars":143,"chapters":0,"riftboundInFirst160":false,"titleLen":94,"descLen":604,
+     "title":"Boros Energy (Taylor Spain) v Goryo's Vengeance (William Greenwood) | MXP Houston | Modern 20k","game":"MTG"}
+  ],
+
+  "liveVods": [
+    {"id":"oHlZsez0EWU","views":1800,"age":"1 day","title":"Gen G Showdown Series"},
+    {"id":"KO7gRM9mfgM","views":1300,"age":"7 days","title":"Vendetta Playtesting with SamDSherman"},
+    {"id":"qqOVOPhav_M","views":1300,"age":"7 days","title":"Vendetta Playtesting with SamDSherman"},
+    {"id":"bNYnW8wscfw","views":925,"age":"8 days","title":"Vendetta Playtesting with SamDSherman"},
+    {"id":"L85frmlYIvk","views":2200,"age":"2 weeks","title":"Vendetta Playtesting with SamDSherman and TTA"},
+    {"id":"ZbovFqogW-c","views":221,"age":"9 months","title":"Riftbound vs Savjz"}
+  ],
+  "liveVodFlag": "Four VODs share effectively one title. They are raw stream titles that were never rewritten after the broadcast, so they compete with each other and describe nothing.",
+
+  "shorts": {
+    "count": 22,
+    "topViews": 11000,
+    "mostRecentRiftboundSet": "Unleashed / Spiritforged era",
+    "flag": "No Vendetta shorts exist, despite shorts on this channel historically landing 2K to 11K and Vendetta being the current search spike."
+  },
+
+  "baseline": {
+    "recent14VendettaBatch": {"mean": 7519, "median": 8298, "total": 105262},
+    "recent12ConstructedOnly": {"median": 8298, "note": "excludes the two sealed/pre-rift videos"},
+    "older14RiftboundCatalog": {"mean": 1598, "median": 893},
+    "caveat": "The ~9x gap between the recent batch and the older catalog is not attributable to metadata. Vendetta is a set launch, the channel has grown, and the two groups are 6+ months apart. Comparisons inside the recent 14, which were released over three weeks into the same audience, are the only clean ones here."
+  }
+}

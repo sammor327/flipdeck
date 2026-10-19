@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Repeat top 8 players</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/ffe1fa3c846165b0192ed9723feaaddb" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 60px; top: 50px; width: 280px; height: 57px">
+<span style="position: absolute; left: 370px; top: 38px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 70px; line-height: 1">REPEAT OFFENDERS</span>
+<span style="position: absolute; left: 372px; top: 114px; font-weight: 700; font-size: 24px; letter-spacing: 4px; color: #baa58f">PLAYERS WITH TWO OR MORE TOP 8S IN VENDETTA</span>
+<div style="position: absolute; left: 60px; top: 170px; width: 840px; height: 860px; box-sizing: border-box; background: #972a2a; border-bottom: 10px solid #baa58f; overflow: hidden">
+<img src="/_blob/d9cbbc0c173d7eccf17943ba32ab834f" alt="" style="position: absolute; right: 0; top: 0; width: 633px; height: 221px; opacity: 0.9">
+<img src="/_blob/653427861a4a692dc3430facfd3bd268" alt="Kyle Belaiche" style="position: absolute; left: 34px; top: 34px; width: 300px; height: 300px; object-fit: cover; border: 6px solid #f6fcff; background: #4b0f0f">
+<span style="position: absolute; left: 34px; top: 360px; font-weight: 700; font-size: 26px; letter-spacing: 4px; color: #4b0f0f">THE RENGAR SPECIALIST</span>
+<span style="position: absolute; left: 30px; top: 392px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 96px; line-height: 1">PRISMATICISM</span>
+<span style="position: absolute; left: 34px; top: 498px; font-weight: 700; font-size: 32px; letter-spacing: 2px">KYLE BELAICHE · DSG · 2 TITLES</span>
+<div style="position: absolute; left: 34px; top: 556px; width: 772px; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{kyle}}" as="k" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: 56px 1fr 150px 130px; column-gap: 14px; align-items: center; height: 56px; background: #4b0f0f">
+<img src="/_blob/f58c5984ba4ac17712b8190abfae55cc" alt="Rengar" style="width: 56px; height: 56px; object-fit: cover">
+<span style="font-style: italic; font-weight: 800; font-size: 28px; text-transform: uppercase; white-space: nowrap">{{k.ev}}</span>
+<span style="font-weight: 800; font-size: 26px; color: {{k.c}}">{{k.fin}}</span>
+<span style="font-weight: 700; font-size: 26px; text-align: right; padding-right: 14px">{{k.rec}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="position: absolute; left: 940px; top: 170px; width: 920px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 24px">
+<sc-for list="{{others}}" as="p" hint-placeholder-count="4">
+<div style="height: 418px; box-sizing: border-box; padding: 22px; background: #2c0909; border-bottom: 10px solid #baa58f; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; gap: 16px; align-items: flex-end">
+<img src="{{p.head}}" alt="{{p.tag}}" style="width: 150px; height: 150px; object-fit: cover; border: 4px solid #f6fcff; background: #4b0f0f">
+<img src="{{p.por}}" alt="{{p.legend}}" style="width: 64px; height: 64px; object-fit: cover; border: 3px solid #972a2a">
+</div>
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 44px; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{p.tag}}</span>
+<span style="font-weight: 700; font-size: 22px; letter-spacing: 3px; color: #baa58f; text-transform: uppercase">{{p.legend}} · BOTH TIMES</span>
+<sc-for list="{{p.res}}" as="r" hint-placeholder-count="2">
+<div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 24px; text-transform: uppercase; border-top: 2px solid #4b1515; padding-top: 6px">
+<span>{{r.ev}}</span><span style="color: {{r.c}}">{{r.fin}} · {{r.rec}}</span>
+</div>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const col = (fin) => (fin === 'WINNER' ? '#f3d27a' : (fin === 'FINALIST' ? '#f6fcff' : '#e9c9c3'));
+const r = (ev, fin, rec) => ({ ev, fin, rec, c: col(fin) });
+return {
+kyle: [
+r('Showdown Ottawa', 'WINNER', '12-0-2'),
+r('RQ Barcelona', 'TOP 8', '11-2-1'),
+r('RQ Singapore', '11TH', '11-2-0'),
+r('RQ Los Angeles', 'WINNER', '14-0-2')
+],
+others: [
+{ tag: 'NRW Rocklho', legend: 'Azir', head: '/_blob/63d4634170b4ab01acf228429a68967f', por: '/_blob/f95ed2186a0f1a8598f12e2e31b9bcfe', res: [r('Showdown Germany', 'WINNER', '12-1-0'), r('RQ Los Angeles', 'TOP 4', '12-2-1')] },
+{ tag: 'MICE TheManLand', legend: 'Ornn', head: '/_blob/00308747798f5599a7d93e818662f257', por: '/_blob/ce2221e5794640e33fc87e411e7d671e', res: [r('RQ Barcelona', 'WINNER', '14-1-1'), r('RQ Los Angeles', 'TOP 8', '11-2-1')] },
+{ tag: 'MICE Squirtle', legend: 'Azir', head: '/_blob/12e6be33aab3468fcb172d0d9bc1b760', por: '/_blob/f95ed2186a0f1a8598f12e2e31b9bcfe', res: [r('RQ Barcelona', 'TOP 4', '12-2-1'), r('RQ Los Angeles', 'TOP 4', '12-2-1')] },
+{ tag: 'CTCG Koko Lopez', legend: 'Kennen', head: '/_blob/48967fb896625c1cd4fde368774ea4de', por: '/_blob/9c7f68fec556e99a6fdbaa63a1523f91', res: [r('RQ Barcelona', 'FINALIST', '13-1-2'), r('Showdown Houston', 'TOP 8', '9-2-1')] }
+]
+};
+}
+}
+</script>
+</body>
+</html>

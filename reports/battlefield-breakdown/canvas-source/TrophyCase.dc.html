@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trophy case</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #4b0f0f; font-family: 'Barlow Condensed', sans-serif; color: #f6fcff">
+<img src="/_blob/ffe1fa3c846165b0192ed9723feaaddb" alt="" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px">
+<img src="/_blob/0783548041625605f7ea2e79c4128caf" alt="Battlefield Breakdown" style="position: absolute; left: 60px; top: 50px; width: 280px; height: 57px">
+<span style="position: absolute; left: 370px; top: 38px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 70px; line-height: 1">WHO WON VENDETTA</span>
+<span style="position: absolute; left: 372px; top: 114px; font-weight: 700; font-size: 24px; letter-spacing: 4px; color: #baa58f">12 EVENTS WITH A TOP CUT · AUG 8 TO OCT 3 · 11,761 PLAYERS</span>
+<div style="position: absolute; left: 100px; top: 413px; width: 1716px; height: 6px; background: #baa58f"></div>
+<div style="position: absolute; left: 1385px; top: 170px; width: 4px; height: 500px; background: repeating-linear-gradient(#f3d27a 0 14px, transparent 14px 24px)"></div>
+<span style="position: absolute; left: 1397px; top: 160px; font-weight: 800; font-size: 20px; letter-spacing: 3px; color: #f3d27a">BAN 09-18</span>
+<div style="position: absolute; left: 100px; top: 196px; width: 1716px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr))">
+<sc-for list="{{events}}" as="e" hint-placeholder-count="12">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px">
+<span style="font-weight: 700; font-size: 20px; letter-spacing: 2px; color: #e9c9c3">{{e.date}}</span>
+<img src="{{e.img}}" alt="{{e.wl}}" style="width: 118px; height: 118px; object-fit: cover; border: 4px solid {{e.ring}}">
+<span style="font-style: italic; font-weight: 800; font-size: 26px; text-transform: uppercase; line-height: 1">{{e.wl}}</span>
+<div style="width: 22px; height: 22px; margin-top: 10px; border-radius: 50%; background: #4b0f0f; border: 5px solid #baa58f"></div>
+<span style="margin-top: 8px; font-weight: 800; font-size: 22px; line-height: 1.05; text-transform: uppercase; min-height: 46px">{{e.ev}}</span>
+<span style="font-weight: 600; font-size: 19px; letter-spacing: 1px; color: #baa58f">{{e.p}} PLAYERS</span>
+<span style="font-weight: 700; font-size: 19px; color: #f6fcff; max-width: 136px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{e.w}}</span>
+<span style="font-weight: 600; font-size: 17px; letter-spacing: 1px; color: #e9c9c3; text-transform: uppercase">over {{e.fl}}</span>
+</div>
+</sc-for>
+</div>
+<div style="position: absolute; left: 60px; top: 760px; width: 1800px; height: 270px; box-sizing: border-box; padding: 26px 34px; background: #972a2a; border-bottom: 10px solid #baa58f; display: grid; grid-template-columns: 1fr 520px; column-gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 58px; line-height: 1">8 DIFFERENT LEGENDS, 12 TITLES</span>
+<div style="display: flex; gap: 14px">
+<sc-for list="{{tally}}" as="t" hint-placeholder-count="8">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 110px; padding: 8px 0; background: #4b0f0f">
+<img src="{{t.img}}" alt="{{t.s}}" style="width: 72px; height: 72px; object-fit: cover">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 34px; line-height: 1">{{t.n}}</span>
+<span style="font-weight: 700; font-size: 16px; letter-spacing: 2px; text-transform: uppercase">{{t.s}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; justify-content: center; gap: 8px">
+<span style="white-space: nowrap; font-family: Anton, sans-serif; font-size: 96px; line-height: 1">7 FINALS</span>
+<span style="font-weight: 700; font-size: 32px; line-height: 1.2">Kennen reached 7 of the 12 finals and won 2, one of them a Kennen mirror.</span>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const P = {
+Rengar: 'f58c5984ba4ac17712b8190abfae55cc', Kennen: '9c7f68fec556e99a6fdbaa63a1523f91', Azir: 'f95ed2186a0f1a8598f12e2e31b9bcfe',
+Ornn: 'ce2221e5794640e33fc87e411e7d671e', Akali: 'cd1a692ec215dfe369989bcea3814a15', Lux: '91ca9fe2c4e6630bbb431b98e7a3c7ad',
+Irelia: 'b2474e0e66c853af5664af0ee3a80aef', LeBlanc: '5429e91f13ebac6e84b6992b5c6068d9'
+};
+const ev = [
+['Ottawa', '08-08', '599', 'Prismaticismism', 'Rengar', 'Kennen'],
+['Auckland', '08-14', '302', 'AbyssTCG Micah', 'Kennen', 'Kennen'],
+['Gen.G LA', '08-15', '129', 'rmdljet', 'Rengar', 'Kennen'],
+['Germany', '08-15', '627', 'Rocklho', 'Azir', 'Kennen'],
+['RQ Barcelona', '08-22', '2,230', 'MICE TheManLand', 'Ornn', 'Kennen'],
+['Milwaukee', '08-22', '711', 'ASC Jaraoh', 'Rengar', 'Master Yi'],
+['RQ Singapore', '09-05', '2,065', 'Gorica', 'Akali', 'Kennen'],
+['Baltimore', '09-12', '949', 'jasoniltg', 'Lux', 'Lucian'],
+['Lucca', '09-12', '600', 'DonCapucino', 'Irelia', 'Diana'],
+['Houston', '09-19', '603', 'MERC gyatarina', 'LeBlanc', 'Azir'],
+['RQ Los Angeles', '09-26', '2,179', 'DSG Prismaticism', 'Rengar', 'Irelia'],
+['Murcia', '10-03', '767', 'Javier D', 'Kennen', 'Rengar']
+];
+const tally = [['Rengar', 4], ['Kennen', 2], ['Azir', 1], ['Ornn', 1], ['Akali', 1], ['Lux', 1], ['Irelia', 1], ['LeBlanc', 1]];
+return {
+events: ev.map(([e, date, p, w, wl, fl]) => ({
+ev: e, date, p, w, wl, fl, img: '/_blob/' + P[wl],
+ring: wl === 'Kennen' ? '#f6fcff' : (wl === 'Rengar' ? '#f3d27a' : '#972a2a')
+})),
+tally: tally.map(([s, n]) => ({ s, n, img: '/_blob/' + P[s] }))
+};
+}
+}
+</script>
+</body>
+</html>
