@@ -12,6 +12,7 @@ and per-match text. Written from the CN vs The World batch (1920x1080 template,
 5. [Compositing order](#compositing-order)
 6. [Card art sourcing](#card-art-sourcing)
 7. [Template traps](#template-traps)
+8. [Event-themed thumbnails in Remotion](#event-themed-thumbnails-in-remotion)
 
 ## Why rebuild rather than edit exports
 
@@ -142,3 +143,37 @@ this to the user rather than silently diverging.
 **Check output size.** YouTube caps thumbnails at 2 MB; 1920x1080 at JPEG
 quality 92 with no chroma subsampling came out around 0.6 MB, so there is
 plenty of headroom.
+
+## Event-themed thumbnails in Remotion
+
+The PSD rebuild gives the house TES look. When Sam wants thumbnails themed on
+the event instead (Gen.G, 2026-11-23: "themed after Gen.G with the background
+to match it"), build a Remotion still comp, not a second PSD.
+
+- **Comp:** `src/remotion/vodthumb/GenGThumb.tsx`, 1920x1080, five looks
+  behind one `layout` prop (a Key Art, b Editorial, c Split, d Poster, e
+  Broadcast re-skin). Props: `layout`, `round`, `left` and `right`
+  (`{name, champ}`). Card art comes from `public/vodend/<Legend>.jpg`, event
+  parts from `public/vodthumb/geng/`. For a new event, copy the comp and swap
+  the parts; keep the `layout` prop so the approved mock is the real comp.
+- **Own entry point:** `src/remotion/vodthumb/entry.tsx` registers only this
+  still, so a render does not bundle or touch the shared `Root.tsx`:
+  `npx remotion still src/remotion/vodthumb/entry.tsx GenGThumb out.png --props=<file.json>`.
+  Pass props as a **file path**: an apostrophe in a name or legend (Kai'Sa)
+  breaks inline JSON on the command line.
+- **Event art:** take it from the organiser's key art. The Gen.G PSD
+  (2400x3000) had the skyline with gold rays, the "2026" bar, the Showdown
+  Series mark and the Riftbound + Gen.G lockup as separate layers; export them
+  as PNGs. Its type was a trial font that was not installed, so the comp uses
+  Akzidenz-Grotesk Next. Brand values: Gen.G gold `#cdaf72`, orange `#e67523`.
+- **Mocks first.** Render 4 to 6 layouts on two real matches (a short name and
+  the longest one), put them on one contact sheet, and let Sam pick before you
+  render the batch. Sam picked D Poster and asked for the top lockup to match
+  the broadcast header (TES logo + green COVERAGE tag, the gold bar, the
+  event mark), so check the stream's own graphics for a lockup to reuse.
+- **Long names:** size the name bars from the longest name in the batch
+  (Gen.G: "Bilgewaterbaddie", "DSG Awesumrosum"). A mirror match (Kennen vs
+  Kennen) shows the same card twice; that is correct.
+- **Finish:** convert the PNGs to JPEG quality 92, check every file is
+  1920x1080 and under 2 MB, keep the same file names as the set they replace,
+  and send Sam a contact sheet of the whole batch.

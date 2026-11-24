@@ -11,6 +11,7 @@ playoffs batch (9h02m, 1280x720, 30fps, ~540 kb/s Twitch-style VOD).
 4. [Typical segment structure](#typical-segment-structure)
 5. [Choosing cut points](#choosing-cut-points)
 6. [Failure modes](#failure-modes)
+7. [Sideways Studio overhead-table layout](#sideways-studio-overhead-table-layout)
 
 ## Overlay anatomy
 
@@ -164,3 +165,28 @@ seeks to a keyframe, so adjacent requests collapse onto the same audio: the
 reference batch got -37 dB and -72 dB for the same nominal timestamp and picked
 a cut point off the bad reading. Decode the range once to PCM and window it in
 process — `scripts/find_silence.py` does this.
+
+## Sideways Studio overhead-table layout
+
+TES's own coverage on Sideways Studio (Gen.G Showdown Series, 2026-11-21/22,
+two days of 7h25m and 11h12m, 1280x720, 30 fps). There is no game-client
+overlay: an overhead table camera, a name plate and legend per player, win
+dots, and a green round-clock box. What worked:
+
+- **Survey:** crop strips of the name plates, the legends and the round clock
+  every 180 s (`work/strip.py` in the Gen.G batch folder). One strip sheet
+  per day gives the whole running order.
+- **"Match on air" detector:** the green round-clock box. It shows only while a
+  feature table is live (`work/runs.py`).
+- **In-point:** the VS card, found by template correlation (`work/vs.py`). It
+  misses VS cards drawn in other colours, so look at 10 s sheets for the gaps.
+- **Pickups:** a table the broadcast joined mid-series has win dots already lit
+  when the plates first appear.
+- **Out-point:** every match ends caster desk, then a sponsor slate, a sale
+  bumper or the BRB screen. Cut just before that.
+- **Keyframes every 6 s.** Stream copy snaps an in-point back to the keyframe
+  before it; when that would open on a standings page, push the in-point
+  past the next keyframe instead.
+- **Scan timing.** A `fps=1/15` scan (`scan_vod.py`) takes the middle of each
+  bucket: frame N shows t = (N-1) x 15 + 7.5 s. Before the scripts were
+  fixed this put every read-off time 7.5 s early.

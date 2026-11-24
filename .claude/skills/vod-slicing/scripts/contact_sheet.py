@@ -52,12 +52,16 @@ def parse_region(spec):
     return [(x, y, x + w, y + h)], 1
 
 
+# ffmpeg's fps filter takes the middle of each bucket, so frame n of an fps=1/step
+# decode shows t = n * step + step / 2 (n from 0), not n * step. Tiles are labelled
+# with that true time, so a time read off a sheet can go straight into a cut.
 def frames_from_scan(scan_dir, start, end, step, scan_step):
     step = max(scan_step, step - step % scan_step)
     for t in range(start, end + 1, step):
-        p = os.path.join(scan_dir, f"{round(t / scan_step) + 1:05d}.jpg")
+        idx = int(t // scan_step)  # the bucket that contains t; its frame is the bucket middle
+        p = os.path.join(scan_dir, f"{idx + 1:05d}.jpg")
         if os.path.exists(p):
-            yield t, p
+            yield idx * scan_step + scan_step / 2, p
 
 
 def frames_from_video(video, start, dur, step, tmp):
@@ -66,7 +70,13 @@ def frames_from_video(video, start, dur, step, tmp):
          "-i", video, "-t", str(dur), "-vf", f"fps=1/{step}", "-q:v", "4",
          os.path.join(tmp, "%04d.jpg"), "-y"])
     for n, fn in enumerate(sorted(f for f in os.listdir(tmp) if f.endswith(".jpg"))):
-        yield start + n * step, os.path.join(tmp, fn)
+        yield start + n * step + step / 2, os.path.join(tmp, fn)
+
+
+def label(t):
+    """h:mm:ss, plus tenths when the time is not a whole second."""
+    frac = t % 1
+    return hhmmss(t) + (f".{int(round(frac * 10)) % 10}" if frac else "")
 
 
 def main():
@@ -120,7 +130,7 @@ def main():
             y += p.height
             if i < len(parts) - 1:
                 ImageDraw.Draw(tile).line([(0, y), (cw, y)], fill=(255, 60, 60))
-        ImageDraw.Draw(tile).text((4, th_ + 2), hhmmss(t), fill=(255, 230, 60), font=font)
+        ImageDraw.Draw(tile).text((4, th_ + 2), label(t), fill=(255, 230, 60), font=font)
         tiles.append(tile)
         tw, th = cw, th_ + lab
 

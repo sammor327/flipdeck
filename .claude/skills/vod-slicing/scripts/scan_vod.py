@@ -8,7 +8,10 @@ folder, so it is cheaper to take the single sequential pass than to seek
 repeatedly. A 9h VOD at --step 15 is ~2,170 frames and runs at roughly 240x
 realtime.
 
-Frame N (1-indexed filename) corresponds to t = (N-1) * step seconds.
+Frame N (1-indexed filename) shows t = (N-1) * step + step/2 seconds. ffmpeg's
+fps filter takes the middle of each step-long bucket, not its start: at --step 15,
+00001.jpg is t = 7.5 s, not 0. Checked against a 1 fps decode on the Gen.G batch
+(2026-11-24). Add the half step to any time you read off a frame number.
 """
 import argparse
 import os
@@ -43,7 +46,7 @@ def main():
          os.path.join(a.out, "%05d.jpg"), "-y"], stderr=None)
 
     n = len([f for f in os.listdir(a.out) if f.endswith(".jpg")])
-    print(f"wrote {n} frames to {a.out}/  (frame N -> t = (N-1) * {a.step}s)")
+    print(f"wrote {n} frames to {a.out}/  (frame N -> t = (N-1) * {a.step} + {a.step / 2:g} s)")
 
 
 if __name__ == "__main__":

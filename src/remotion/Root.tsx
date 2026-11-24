@@ -1,5 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
+import { END_FPS, END_H, END_SECONDS, END_W, VOD_END_SAMPLE, VodEndCard } from "./vodend/VodEndCard";
 import { PR_H, PR_W, PreRiftGuide } from "./prerift/PreRiftGuide";
 import { MOCK_H as PRERIFT_MOCK_H, MOCK_W as PRERIFT_MOCK_W, PreRiftMock, type PreRiftMockProps } from "./prerift/PreRiftMock";
 import { MoversVideo } from "./MoversVideo";
@@ -589,6 +590,15 @@ export const RemotionRoot: React.FC = () => (
       fps={60}
       width={PR_W}
       height={PR_H}
+    />
+    <Composition
+      id="VodEndCard"
+      component={VodEndCard}
+      durationInFrames={END_FPS * END_SECONDS}
+      fps={END_FPS}
+      width={END_W}
+      height={END_H}
+      defaultProps={VOD_END_SAMPLE}
     />
   </>
 );
