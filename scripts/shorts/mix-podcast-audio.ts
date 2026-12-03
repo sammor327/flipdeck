@@ -48,7 +48,8 @@ if (!propsPath || !exportPath || !musicPath || !whooshPath)
 const props: PodcastShortProps = JSON.parse(readFileSync(propsPath, "utf8"));
 const dur = props.durationSec;
 const inserts = props.inserts ?? [];
-const whooshTimes = inserts.map((i) => Math.max(0, Math.round(i.startMs)));
+// a talking-head bubble sits over speech, so it gets no whoosh
+const whooshTimes = inserts.filter((i) => i.type !== "bubble").map((i) => Math.max(0, Math.round(i.startMs)));
 const alarmInsert = alarmPath
   ? inserts.find((i) => i.type === "graphic" && /am/i.test(i.text ?? ""))
   : undefined;

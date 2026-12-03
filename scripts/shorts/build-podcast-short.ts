@@ -13,13 +13,14 @@
 //
 //   npx tsx scripts/shorts/build-podcast-short.ts <config.json> [--skip-render|--cuts-only]
 import { execFileSync } from "child_process";
-import { existsSync, mkdirSync, readFileSync, rmSync, statSync, unlinkSync, writeFileSync } from "fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, unlinkSync, writeFileSync } from "fs";
 import path from "path";
 import ffmpegPath from "ffmpeg-static";
 import type { Caption } from "@remotion/captions";
 import type {
   CardInsert,
   InsertType,
+  PanelData,
   PodcastFeed,
   PodcastShortProps,
   SoundEffect,
@@ -43,6 +44,27 @@ interface FeedConfig {
    * true 60 fps.
    */
   fps?: number;
+  /**
+   * Seconds the camera's picture runs late against its own sound (default 0).
+   * The audio offset lines the sound up with the program; this takes the
+   * picture from that much later in the file so lips match. WP69: measured
+   * against the program's 3-up tiles (Output 1), Blevins 0.10, Charmer 0.067.
+   */
+  videoLagSec?: number;
+  /**
+   * Drop repeated frames (mpdecimate) before the steady `fps`, so the conform picks a
+   * new picture for every output frame. C9 ARAM ATEM ISOs: 30 fps cameras inside 59.94 fps
+   * files with irregular repeats showed a hitch every half second (Sam's "jump" notes,
+   * 2026-12-03); the Nack/Yamato camera holds about 50 real fps.
+   */
+  decimate?: boolean;
+  /**
+   * The picture's steady rate before the mezzanine is written at `fps`: contentFps 30 with
+   * fps 60 stores every frame twice, so a 60 fps render asks for an exact frame. A 30 fps
+   * mezzanine in a 60 fps render is asked for times halfway between two frames, and float
+   * rounding flips between them: the half-second hitch in the C9 ARAM G2 round 1 Shorts.
+   */
+  contentFps?: number;
 }
 
 interface SegmentConfig {
@@ -58,6 +80,10 @@ interface CropKeyframe {
   cropX?: number;
   cropY?: number;
   zoom?: number;
+  /** punch-in: the shot opens at this zoom and eases to `zoom` */
+  zoomFrom?: number;
+  /** ms the zoomFrom -> zoom move takes (default 250); the shot's length for a slow push-in */
+  zoomEaseMs?: number;
 }
 
 interface InsertConfig {
@@ -69,7 +95,40 @@ interface InsertConfig {
   atPhrase?: string;
   /** or absolute program seconds */
   startSec?: number;
+  /** or the end of the speech: the insert plays in the tail (an end card) */
+  atEnd?: boolean;
   durationMs?: number;
+  label?: string;
+  /** stack: when each card lands, as caption phrases (the first card lands at the insert start) */
+  cardPhrases?: string[];
+  landscape?: boolean[];
+  layout?: "full" | "split";
+  /** flip: the face-down card turns over at this phrase */
+  flipAtPhrase?: string;
+  /** panel data; image fields are local paths, staged like cards */
+  panel?: PanelData;
+  /** bubble: the cut-out head image and whose mic drives its mouth */
+  head?: string;
+  mouthFeed?: string;
+  /** fly: the image that flies up */
+  image?: string;
+  /** takeover: one tag per card */
+  tags?: string[];
+  /** takeover: hue turn in degrees, starting at this phrase (default 0.6 s in) */
+  hueShift?: number;
+  hueAtPhrase?: string;
+  /** split: crop for the speaker panel */
+  speakerCrop?: { cropX?: number; cropY?: number; zoom?: number };
+  /** drop: landing point (canvas px, bottom centre of the image) and width */
+  dropX?: number;
+  dropY?: number;
+  dropW?: number;
+  /** hide the captions while this insert is up */
+  hideCaptions?: boolean;
+  /** sheet: card width (default 920) */
+  sheetW?: number;
+  /** grade: how far the red tint goes by the end, 0..1 */
+  strength?: number;
 }
 
 interface SfxConfig {
@@ -107,7 +166,13 @@ export interface PodcastCutConfig {
   dropWords?: string[];
   inserts?: InsertConfig[];
   /** first-frames thumbnail (feed/grid image) */
-  thumb?: { text: string; headshot?: string; card?: string };
+  thumb?: {
+    text: string; headshot?: string; card?: string; style?: "wp" | "tes"; kicker?: string; topic?: string; accent?: string;
+    logos?: string[]; chitOnBack?: string; faces?: string[]; heroImage?: string;
+    longform?: string; cards?: string[]; heroBare?: string; noArrows?: boolean;
+  };
+  /** caption pages inside these PROGRAM-time windows render bigger: [fromSec, toSec, scale] */
+  bigCaptions?: [number, number, number][];
   /** looped music bed under the speech */
   music?: { file: string; volume?: number };
   sfx?: SfxConfig[];
@@ -116,6 +181,12 @@ export interface PodcastCutConfig {
   captionWindowMs?: number;
   /** minimum speaker-cut length; shorter runs merge into the previous cut */
   minCutMs?: number;
+  /** seconds held after the last word for an end card (silent; music comes from the post-mix) */
+  tailSec?: number;
+  /** corner logo, public/-relative (default the WP logo); "brand/tes-logo.png" for TES-channel Shorts */
+  logoSrc?: string;
+  /** render frame rate (default 60); 50 with fps-25 feeds for 50p cameras (C9 ARAM ATEM ISOs) */
+  renderFps?: number;
 }
 
 const PUBLIC_SRC = path.join(process.cwd(), "public", "shorts-src");
@@ -124,6 +195,13 @@ const INSERT_DEFAULT_MS: Record<InsertType, number> = {
   sheet: 6500,
   split: 8000,
   graphic: 3200,
+  panel: 4000,
+  flip: 3000,
+  stack: 6000,
+  bubble: 3000,
+  fly: 4000,
+  drop: 2500,
+  grade: 3000,
 };
 
 const norm = (t: string) => t.trim().toLowerCase().replace(/[^a-z0-9']/g, "");
@@ -154,7 +232,9 @@ function speakerTimeline(
   // program-time sample points across all segments, in output order
   const samples: { progSec: number }[] = [];
   for (const seg of segments) {
-    const n = Math.ceil(((seg.endSec - seg.startSec) * 1000) / win);
+    // the epsilon stops float noise (19.64 s / 40 ms = 491.0000001) adding a window per
+    // segment, which put every speaker cut after a join 40 ms late (WP72 cut-audit FLASH)
+    const n = Math.ceil(((seg.endSec - seg.startSec) * 1000) / win - 1e-6);
     for (let i = 0; i < n; i++) samples.push({ progSec: seg.startSec + (i * win) / 1000 });
   }
   const n = samples.length;
@@ -201,15 +281,18 @@ function speakerTimeline(
 
   // forced shots win over the argmax, and are pinned so the flicker-merge
   // below can't absorb them back into the neighbouring shot
-  const locked = new Array<boolean>(n).fill(false);
-  for (const ov of cfg.speakerOverrides ?? []) {
+  // locked[i] = 1 + the index of the override that pins sample i (0 = free), so two
+  // overrides on the same feed stay two shots and a cropKeyframe can reach the second
+  // (WP72 07: a punch-in on Blevins's last line)
+  const locked = new Array<number>(n).fill(0);
+  for (const [k, ov] of (cfg.speakerOverrides ?? []).entries()) {
     const f = names.indexOf(ov.feed);
     if (f === -1) throw new Error(`speakerOverride feed "${ov.feed}" is not in feeds[]`);
     let hit = 0;
     for (let i = 0; i < n; i++) {
       if (samples[i].progSec < ov.fromSec || samples[i].progSec >= ov.toSec) continue;
       active[i] = f;
-      locked[i] = true;
+      locked[i] = k + 1;
       hit++;
     }
     if (hit === 0)
@@ -220,7 +303,7 @@ function speakerTimeline(
 
   // runs -> merge short ones into the previous run
   const minMs = cfg.minCutMs ?? 1100;
-  const runs: { f: number; from: number; to: number; pinned: boolean }[] = [];
+  const runs: { f: number; from: number; to: number; pinned: number }[] = [];
   for (let i = 0; i < n; i++) {
     const last = runs[runs.length - 1];
     if (last && last.f === active[i] && last.pinned === locked[i]) last.to = i + 1;
@@ -231,7 +314,10 @@ function speakerTimeline(
     const last = merged[merged.length - 1];
     if (last && !r.pinned && !last.pinned && (r.to - r.from) * win < minMs) {
       last.to = r.to; // absorb the flicker into the previous shot
-    } else if (last && last.f === r.f) {
+    } else if (last && last.f === r.f && last.pinned === r.pinned) {
+      // a pinned run stays its own shot even on the same feed, so a
+      // cropKeyframe can reframe one trim segment (WP69 03: Blevins drifted
+      // 440 px between two segments of the same camera)
       last.to = r.to;
     } else {
       merged.push({ ...r });
@@ -256,6 +342,8 @@ function speakerTimeline(
       if (kf.cropX !== undefined) cut.cropX = kf.cropX;
       if (kf.cropY !== undefined) cut.cropY = kf.cropY;
       if (kf.zoom !== undefined) cut.zoom = kf.zoom;
+      if (kf.zoomFrom !== undefined) cut.zoomFrom = kf.zoomFrom;
+      if (kf.zoomEaseMs !== undefined) cut.zoomEaseMs = kf.zoomEaseMs;
     }
     return cut;
   });
@@ -330,14 +418,26 @@ async function main() {
         const part = path.join(PUBLIC_SRC, `${cfg.id}-${f.name}-p${i}.mp4`);
         ffmpeg([
           "-y",
-          "-ss", String(s.startSec - offset),
+          "-ss", String(s.startSec - offset + (f.videoLagSec ?? 0)),
           "-t", String(s.endSec - s.startSec),
           "-i", f.video,
+          // video only: ATEM ISO files carry a timecode track that the mp4 muxer copies as a
+          // data stream, and Remotion's compositor then fails with "No frame found at position"
+          // (C9 ARAM G2 Shorts, 2026-12-02)
+          "-map", "0:v:0",
           "-an",
+          "-dn",
+          "-map_metadata", "-1",
+          "-write_tmcd", "0",
           // steady frame rate first (see FeedConfig.fps), then the 1920x1080
           // frame PodcastShort crops assume (EP67's Blevins recording is
           // 640x360; a no-op for feeds already at 1080p)
-          "-vf", `fps=${f.fps ?? 30},scale=1920:1080:flags=lanczos`,
+          // tpad + -frames:v: every part is EXACTLY its segment's frame count. mpdecimate + fps=30 ends
+          // a 3.6 s part on a whole 30 fps picture (218 frames at 60, not 216), and the concat then
+          // put each later join 2+ frames after the composition's cut: every cut opened on frames of
+          // the previous segment (C9 ARAM G2 Shorts round 4, Sam: "one frame from earlier in the footage")
+          "-vf", `${f.decimate ? "mpdecimate," : ""}${f.contentFps ? `fps=${f.contentFps},` : ""}fps=${f.fps ?? 30},tpad=stop_mode=clone:stop=4,scale=1920:1080:flags=lanczos`,
+          "-frames:v", String(Math.round((s.endSec - s.startSec) * (f.fps ?? 30))),
           "-c:v", "libx264",
           "-preset", "veryfast",
           "-crf", "16",
@@ -444,9 +544,47 @@ async function main() {
   };
 
   // 5. inserts + thumb + music + sfx
+  const tail = cfg.tailSec ?? 0;
+  const stage = (p: string, sub = "cards", maxH = 1000) => (cutsOnly ? p : stageImage(p, sub, maxH));
+  const stagePanel = (d: PanelData): PanelData => {
+    if (d.kind === "top8") return { ...d, rows: d.rows.map((r) => ({ ...r, icon: stage(r.icon, "legends", 300) })) };
+    if (d.kind === "bans") return { ...d, logo: stage(d.logo, "logos", 400), cards: d.cards.map((c) => stage(c, "cards", 500)) };
+    if (d.kind === "player")
+      return { ...d, photo: stage(d.photo, "players", 1400), lines: d.lines.map((l) => ({ ...l, icon: l.icon ? stage(l.icon, "legends", 300) : undefined })) };
+    const card = (c: string) => (c.startsWith("token:") ? c : stage(c));
+    if (d.kind === "set") return { ...d, logo: stage(d.logo, "logos", 400), cards: d.cards.map(card) };
+    if (d.kind === "boards") return { ...d, rows: d.rows.map((r) => ({ ...r, legend: card(r.legend), cards: r.cards.map(card) })) };
+    if (d.kind === "stat") return { ...d, cols: d.cols.map((c) => ({ ...c, icon: stage(c.icon, "logos", 400) })) };
+    if (d.kind === "wall") return { ...d, logo: d.logo ? stage(d.logo, "logos", 400) : undefined, cards: d.cards.map((c) => stage(c, "wall", 320)) };
+    if (d.kind === "hero") return { ...d, image: stage(d.image, "graphics", 1920) };
+    if (d.kind === "augment") return { ...d, options: d.options.map((o) => ({ ...o, image: stage(o.image, "cards", 1000) })) };
+    if (d.kind === "comments") return d;
+    if (d.kind === "roster") return { ...d, rows: d.rows.map((r) => ({ ...r, portrait: stage(r.portrait, "thumbs", 400), cards: r.cards.map((c) => stage(c, "cards", 700)) })) };
+    return { ...d, cards: d.cards?.map((c) => stage(c)), image: d.image ? stage(d.image, "graphics", 1080) : undefined };
+  };
+  // a mic envelope (40 ms windows) on the output clock, 0..1 against its own loud end
+  const mouthFor = (feedName: string, fromMs: number, lenMs: number): number[] => {
+    const feed = activity.feeds[feedName];
+    if (!feed) throw new Error(`mouthFeed "${feedName}" missing from activity json`);
+    const out: number[] = [];
+    for (let t = fromMs; t < fromMs + lenMs; t += activity.windowMs) {
+      let off = 0;
+      let prog: number | undefined;
+      for (const seg of segments) {
+        const len = (seg.endSec - seg.startSec) * 1000;
+        if (t < off + len) { prog = seg.startSec + (t - off) / 1000; break; }
+        off += len;
+      }
+      const idx = prog === undefined ? -1 : Math.round(((prog - feed.offsetSec) * 1000) / activity.windowMs);
+      out.push(idx >= 0 && idx < feed.envelope.length ? feed.envelope[idx] : 0);
+    }
+    const sorted = [...out].sort((a, b) => a - b);
+    const top = sorted[Math.floor(sorted.length * 0.9)] || 1;
+    return out.map((v) => Math.round(Math.min(1, v / top) * 100) / 100);
+  };
   const inserts: CardInsert[] = [];
   for (const ins of cfg.inserts ?? []) {
-    const atMs = anchorMs(ins.atPhrase, ins.startSec);
+    const atMs = ins.atEnd ? dur * 1000 : anchorMs(ins.atPhrase, ins.startSec);
     if (atMs === undefined) {
       console.warn(`insert (${ins.type} "${ins.atPhrase ?? ""}"): anchor not found — skipped`);
       continue;
@@ -454,9 +592,34 @@ async function main() {
     const cards = cutsOnly
       ? []
       : (ins.cards ?? []).map((c) => stageImage(c, "cards", 1000));
-    const durationMs = Math.min(ins.durationMs ?? INSERT_DEFAULT_MS[ins.type], dur * 1000 - atMs);
-    inserts.push({ type: ins.type, cards, text: ins.text, bg: ins.bg, startMs: atMs, durationMs });
-    console.log(`insert ${ins.type} @${(atMs / 1000).toFixed(1)}s for ${(durationMs / 1000).toFixed(1)}s`);
+    const durationMs = Math.min(ins.durationMs ?? INSERT_DEFAULT_MS[ins.type], (dur + tail) * 1000 - atMs);
+    const rel = (phrase: string) => {
+      const ms = anchorMs(phrase);
+      if (ms === undefined) throw new Error(`insert ${ins.type}: phrase "${phrase}" not found in the captions`);
+      return Math.max(0, Math.round(ms - atMs));
+    };
+    const out: CardInsert = { type: ins.type, cards, text: ins.text, bg: ins.bg, startMs: atMs, durationMs };
+    if (ins.label) out.label = ins.label;
+    if (ins.layout) out.layout = ins.layout;
+    if (ins.landscape) out.landscape = ins.landscape;
+    if (ins.cardPhrases) out.cardTimesMs = ins.cardPhrases.map((p, i) => (i === 0 && !p ? 0 : rel(p)));
+    if (ins.flipAtPhrase) out.flipAtMs = rel(ins.flipAtPhrase);
+    if (ins.panel) out.panel = stagePanel(ins.panel);
+    if (ins.head) out.head = stage(ins.head, "thumbs", 700);
+    if (ins.mouthFeed) out.mouth = mouthFor(ins.mouthFeed, atMs, durationMs);
+    if (ins.image) out.image = stage(ins.image, "graphics", 1080);
+    if (ins.tags) out.tags = ins.tags;
+    if (ins.hueShift) { out.hueShift = ins.hueShift; if (ins.hueAtPhrase) out.hueAtMs = rel(ins.hueAtPhrase); }
+    if (ins.speakerCrop) out.speakerCrop = ins.speakerCrop;
+    if (ins.dropX !== undefined) out.dropX = ins.dropX;
+    if (ins.dropY !== undefined) out.dropY = ins.dropY;
+    if (ins.dropW !== undefined) out.dropW = ins.dropW;
+    if (ins.hideCaptions) out.hideCaptions = true;
+    if (ins.sheetW) out.sheetW = ins.sheetW;
+    if (ins.strength !== undefined) out.strength = ins.strength;
+    inserts.push(out);
+    console.log(`insert ${ins.type} @${(atMs / 1000).toFixed(2)}s for ${(durationMs / 1000).toFixed(2)}s` +
+      (out.cardTimesMs ? ` cards at +${out.cardTimesMs.join("/+")} ms` : "") + (out.flipAtMs !== undefined ? ` flip at +${out.flipAtMs} ms` : ""));
   }
   inserts.sort((a, b) => a.startMs - b.startMs);
 
@@ -466,6 +629,18 @@ async function main() {
           text: cfg.thumb.text,
           headshotSrc: cfg.thumb.headshot ? stageImage(cfg.thumb.headshot, "thumbs", 900) : undefined,
           cardSrc: cfg.thumb.card ? stageImage(cfg.thumb.card, "cards", 1000) : undefined,
+          style: cfg.thumb.style,
+          kicker: cfg.thumb.kicker,
+          topic: cfg.thumb.topic,
+          accent: cfg.thumb.accent,
+          logos: cfg.thumb.logos?.map((l) => stageImage(l, "logos", 400)),
+          chitOnBack: cfg.thumb.chitOnBack ? stageImage(cfg.thumb.chitOnBack, "thumbs", 300) : undefined,
+          faces: cfg.thumb.faces?.map((f) => stageImage(f, "thumbs", 900)),
+          heroImage: cfg.thumb.heroImage ? stageImage(cfg.thumb.heroImage, "graphics", 1080) : undefined,
+          longform: cfg.thumb.longform ? stageImage(cfg.thumb.longform, "graphics", 1080) : undefined,
+          cards: cfg.thumb.cards?.map((c) => stageImage(c, "cards", 1000)),
+          heroBare: cfg.thumb.heroBare ? stageImage(cfg.thumb.heroBare, "graphics", 1200) : undefined,
+          noArrows: cfg.thumb.noArrows,
         }
       : cfg.thumb
         ? { text: cfg.thumb.text }
@@ -475,7 +650,8 @@ async function main() {
     mkdirSync(path.join(PUBLIC_SRC, "audio"), { recursive: true });
     const name = path.basename(file);
     const out = path.join(PUBLIC_SRC, "audio", name);
-    if (!existsSync(out)) execFileSync("cmd", ["/c", "copy", "/y", file, out], { stdio: "pipe" });
+    // copyFileSync, not "cmd /c copy": cmd reads the forward slashes in a relative path as switches (WP72 06 sfx)
+    if (!existsSync(out)) copyFileSync(file, out);
     return `shorts-src/audio/${name}`;
   };
   const music =
@@ -499,9 +675,17 @@ async function main() {
     cuts,
     captions,
     inserts,
-    durationSec: dur,
+    durationSec: dur + tail,
+    speechSec: dur,
     captionY: cfg.captionY,
     captionWindowMs: cfg.captionWindowMs,
+    logoSrc: cfg.logoSrc,
+    fps: cfg.renderFps,
+    captionBoost: (cfg.bigCaptions ?? []).flatMap(([a, b, scale]) => {
+      const from = anchorMs(undefined, a);
+      const to = anchorMs(undefined, b - 0.001);
+      return from === undefined || to === undefined ? [] : [{ fromMs: from, toMs: to, scale }];
+    }),
     thumb,
     music,
     sfx,

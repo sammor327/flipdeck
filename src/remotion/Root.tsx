@@ -154,7 +154,9 @@ export const RemotionRoot: React.FC = () => (
       height={SHORT_H}
       defaultProps={SAMPLE_PODCAST_PROPS}
       calculateMetadata={({ props }: { props: typeof SAMPLE_PODCAST_PROPS }) => ({
-        durationInFrames: Math.round(props.durationSec * SHORT_FPS),
+        // props.fps: 50 for 50p cameras (C9 ARAM ATEM ISOs), else the 60 every other batch uses
+        fps: props.fps ?? SHORT_FPS,
+        durationInFrames: Math.round(props.durationSec * (props.fps ?? SHORT_FPS)),
       })}
     />
     <Composition

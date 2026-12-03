@@ -26,7 +26,7 @@ for (const id of ids) {
     ...p.cuts.map((c, i) => [`${c.feed}${i}`, (c.fromMs + c.toMs) / 2000]),
     ...(p.inserts || []).map((s, i) => [`${s.type}${i}`, s.startMs / 1000 + 0.6]),
     ["end", dur - 0.3],
-  ];
+  ].map(([label, t]) => [label, Math.min(t, dur - 0.3)]); // a zero-length last cut can sit past the end
   const tiles = times.map(([label, t], i) => {
     const out = path.join(outDir, `${id}-${i}.png`);
     execFileSync(FF, ["-v", "error", "-y", "-ss", t.toFixed(3), "-i", mp4, "-frames:v", "1", "-vf",
