@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Self-test for render_packages.py without YouTube: stand-in sections with the source time burned into the picture.
 
-Takes a real spec, shortens every moment (default: 4 s handles around a 5 s moment), and writes a test spec plus
+Takes a real spec, shortens every clip (default: 4 s handles around at most 5 s of moments), and writes a test spec plus
 one stand-in section per moment into <out>/_cache/sections/. Each frame shows "<videoId> src <source time>". One
 moment can be made 720p (to test the below-1080p flag) and one can be left out (to test the MISSING slate).
 
@@ -32,9 +32,12 @@ def main():
     secdir.mkdir(parents=True, exist_ok=True)
     for m in spec['moments']:
         pre = min(args.handle, m['moment_in'] - m['clip_in'])  # keep shortened handles shortened
-        m['moment_out'] = m['moment_in'] + args.moment
+        m['moment_out'] = min(m['moment_out'], m['moment_in'] + args.moment)
         m['clip_in'] = m['moment_in'] - pre
         m['clip_out'] = m['moment_out'] + args.handle
+        if m.get('items'):  # keep the moments that start inside the shortened clip
+            m['items'] = [{**it, 'out': min(it['out'], m['moment_out'])} for it in m['items']
+                          if it['in'] < m['moment_out']]
         if m['n'] == args.missing:
             continue
         w, h = (1280, 720) if m['n'] == args.low else (1920, 1080)

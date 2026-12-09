@@ -188,6 +188,162 @@ def overlap(a0, a1, b0, b1):
     return max(0, min(a1, b1) - max(a0, b0))
 
 
+GAME_END = re.compile(r'(final|deciding) game|game ends|wins the (event|title|tournament)', re.I)
+PRIO = {k: i for i, (k, _, _) in enumerate(CATS)}
+
+
+def rank(moments):
+    """Order in which moments get footage: dossier picks by category (verified before permission-needed or
+    title-only), then registry interviews by confidence, newest first."""
+    weak = lambda m: m['owner'] in ('Player', '3P') or m['check'] == 'L'
+    dossier = sorted((m for m in moments if not m['source'].startswith('registry')),
+                     key=lambda m: (PRIO[m['category']], weak(m)))
+    reg = sorted((m for m in moments if m['source'].startswith('registry')),
+                 key=lambda m: m.get('date', ''), reverse=True)
+    reg.sort(key=lambda m: ({'high': 0, 'medium': 1, 'low': 2}.get(m.get('registry_confidence'), 1), weak(m)))
+    return dossier + reg
+
+
+def fit_budget(kept, args, durations, dna_ranges, dna_names):
+    """Pick and trim moments so the package's footage (handles included) fits args.budget minutes.
+
+    Pass 1 gives every moment, in rank order, its core: a soundbite whole, the last core_game seconds of a
+    match-winning game, the first core_trophy seconds of a ceremony, the first core seconds of an interview or
+    feature. A core that would break the budget is left out. Pass 2 grows the cores back toward their full ranges,
+    in the same order, until the budget is used. Moments whose footage overlaps (handles included) share one clip,
+    so no second of footage is counted or rendered twice. Returns (clips, left_out).
+    """
+    ranked = rank(kept)
+    budget = args.budget * 60
+
+    def core(m):
+        s, e = m['moment_in'], m['moment_out']
+        if not budget or m['category'] == 'soundbite':
+            return s, e, 1
+        if m['category'] == 'trophy' and GAME_END.search(m['description']):
+            return (s if e - s <= args.core_game + 15 else e - args.core_game), e, -1  # grows toward the game's start
+        cap = args.core_trophy if m['category'] == 'trophy' else args.core
+        return s, (e if e - s <= cap + 15 else s + cap), 1  # no point trimming a few seconds off
+
+    def pad(m, s, e):
+        vid = m['video']
+        c_in, c_out = max(0.0, s - args.pre), e + args.post
+        if durations.get(vid):
+            c_out = min(c_out, durations[vid])
+        if m.get('full_video') and e >= m['moment_out']:  # the row runs to the end of the video
+            c_out = e
+        for (dv, ds, dt, why) in dna_ranges:  # a handle never runs into footage that must not air
+            if dv == vid and ds < s and dt > c_in:
+                c_in = max(c_in, dt + 1)
+            if dv == vid and dt > e and ds < c_out:
+                c_out = min(c_out, ds - 1)
+        return c_in, c_out
+
+    def build(sel):
+        by_vid = {}
+        for i, (s, e) in sel.items():
+            m = ranked[i]
+            by_vid.setdefault(m['video'], []).append((*pad(m, s, e), s, e, i))
+        out = []
+        for vid, lst in by_vid.items():
+            cur = None
+            for ci, co, s, e, i in sorted(lst):
+                if cur and ci <= cur['clip_out'] + 0.5:
+                    cur['clip_out'] = max(cur['clip_out'], co)
+                    cur['parts'].append((i, s, e))
+                else:
+                    cur = {'video': vid, 'clip_in': ci, 'clip_out': co, 'parts': [(i, s, e)]}
+                    out.append(cur)
+        return out
+
+    def length(sel):
+        return sum(c['clip_out'] - c['clip_in'] for c in build(sel))
+
+    def weak(m):
+        return m['owner'] in ('Player', '3P') or m['check'] == 'L'
+
+    sel, cut = {}, []
+    for i, m in enumerate(ranked):
+        s, e, grow = core(m)
+        if not budget or length({**sel, i: (s, e)}) <= budget:
+            sel = {**sel, i: (s, e)}
+            continue
+        # shorten the core (never a soundbite) down to --min-core before leaving the moment out
+        at = lambda x: {**sel, i: (e - x, e) if grow < 0 else (s, s + x)}
+        lo, hi = int(args.min_core), int(e - s) - 1
+        if m['category'] == 'soundbite' or hi < lo or length(at(lo)) > budget:
+            cut.append(m)
+            continue
+        while lo < hi:
+            mid = (lo + hi + 1) // 2
+            lo, hi = (mid, hi) if length(at(mid)) <= budget else (lo, mid - 1)
+        sel = at(lo)
+    if budget:
+        # grow in rank order, except that permission-needed and title-only moments grow last
+        for i in sorted(sel, key=lambda i: (ranked[i]['source'].startswith('registry') if not weak(ranked[i])
+                                            else 2, i)):
+            m = ranked[i]
+            s, e = sel[i]
+            grow = core(m)[2]
+            room = int((s - m['moment_in']) if grow < 0 else (m['moment_out'] - e))
+            room = min(room, int(args.max_moment - (e - s)))
+            if room <= 0:
+                continue
+            at = lambda x: {**sel, i: (s - x, e) if grow < 0 else (s, e + x)}
+            if length(at(room)) <= budget:
+                sel = at(room)
+                continue
+            lo, hi = 0, room
+            while lo < hi:
+                mid = (lo + hi + 1) // 2
+                lo, hi = (mid, hi) if length(at(mid)) <= budget else (lo, mid - 1)
+            if lo >= 15:  # a few seconds more of one clip is not worth a ragged cut
+                sel = at(lo)
+
+    clips = []
+    for c in build(sel):
+        items = []
+        for i, s, e in sorted(c['parts'], key=lambda x: x[1]):
+            m = ranked[i]
+            trimmed = (s, e) != (m['moment_in'], m['moment_out'])
+            notes = list(m['notes'])
+            if trimmed:
+                notes.append(f'trimmed to {hms(e - s)} of {hms(m["moment_out"] - m["moment_in"])} on file '
+                             f'(full range {hms(m["moment_in"])}-{hms(m["moment_out"])})')
+            items.append({'rank': i, 'category': m['category'], 'category_label': m['category_label'],
+                          'description': m['description'], 'in': s, 'out': e, 'full_in': m['moment_in'],
+                          'full_out': m['moment_out'], 'trimmed': trimmed, 'owner': m['owner'], 'check': m['check'],
+                          'source': m['source'], 'air': m['air'], 'markers': m['markers'], 'notes': notes,
+                          'dossier_line': m.get('dossier_line'), 'url': f'https://youtu.be/{m["video"]}?t={int(s)}'})
+        # the clip is named after its longest moment (the interview a soundbite sits in, the ceremony after a win)
+        head = max(items, key=lambda it: (it['out'] - it['in'], -it['rank']))
+        top = ranked[head['rank']]
+        m_in, m_out = min(it['in'] for it in items), max(it['out'] for it in items)
+        notes = []
+        if m_in - c['clip_in'] < args.pre - 0.5 and c['clip_in'] > 0:
+            notes.append(f'front handle shortened to {int(m_in - c["clip_in"])} s to stay clear of a {dna_names} clip')
+        dur = durations.get(c['video'])
+        if c['clip_out'] - m_out < args.post - 0.5 and not (dur and c['clip_out'] >= dur - 0.5) \
+                and not any(ranked[it['rank']].get('full_video') for it in items):
+            notes.append(f'back handle shortened to {int(c["clip_out"] - m_out)} s to stay clear of a {dna_names} clip')
+        for it in items:
+            notes += [n for n in it['notes'] if n not in notes]
+        owners = [it['owner'] for it in items if it['owner'] in ('Player', '3P')]
+        airs = {it['air'] for it in items}
+        clips.append({
+            'video': c['video'], 'clip_in': c['clip_in'], 'clip_out': c['clip_out'],
+            'moment_in': m_in, 'moment_out': m_out, 'url': f'https://youtu.be/{c["video"]}?t={int(m_in)}',
+            'category': top['category'], 'category_label': top['category_label'], 'description': top['description'],
+            'source': top['source'], 'owner': owners[0] if owners else top['owner'], 'check': top['check'],
+            'air': 'BLUR' if 'BLUR' in airs else ('CAUTION' if 'CAUTION' in airs else 'OK'),
+            'markers': sorted({mk for it in items for mk in it['markers']}), 'notes': notes, 'items': items,
+            'order': (PRIO[top['category']], head['rank'])})
+    clips.sort(key=lambda c: c['order'])
+    for n, c in enumerate(clips, 1):
+        c['n'] = n
+    return clips, cut
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--dossier', required=True)
@@ -201,7 +357,18 @@ def main():
     ap.add_argument('--longform-cap', type=float, default=1800, help='moments longer than this are listed, not rendered')
     ap.add_argument('--include-longform', action='store_true', help='render long-form moments too')
     ap.add_argument('--trophy-tail', type=float, default=720,
-                    help='a trophy row that is a whole long VOD with no located timestamp: take its last N seconds')
+                    help='with --budget 0 only: a trophy row that is a whole long VOD with no located timestamp '
+                         'gets its last N seconds')
+    ap.add_argument('--budget', type=float, default=20,
+                    help='minutes of footage per package, handles included (0: no limit, everything at full length)')
+    ap.add_argument('--core', type=float, default=60,
+                    help='seconds of an interview or feature that are kept first; more is added if the budget allows')
+    ap.add_argument('--core-trophy', type=float, default=150, help='seconds of a trophy ceremony kept first')
+    ap.add_argument('--core-game', type=float, default=45, help='last seconds of a match-winning game kept first')
+    ap.add_argument('--min-core', type=float, default=30,
+                    help='a core that does not fit is shortened down to this before the moment is left out')
+    ap.add_argument('--max-moment', type=float, default=300,
+                    help='with a budget, no single moment grows past this many seconds (its full range stays in the log)')
     args = ap.parse_args()
 
     text = Path(args.dossier).read_text(encoding='utf-8')
@@ -348,8 +515,13 @@ def main():
                              f'[{vid} {hms(m["moment_in"])}]. ' + ' '.join(m['notes']))
                 continue
             length = m['moment_out'] - m['moment_in']
-            dur = durations.get(vid)
             if length > args.longform_cap and not args.include_longform:
+                if m['category'] == 'trophy' and m['moment_in'] == 0 and args.budget:
+                    excluded.append({**m, 'reason': 'trophy moment not located in the dossier (the row is the whole '
+                                                    f'{hms(length)} VOD); give its timestamp to include it'})
+                    flags.append(f'NOT LOCATED: {m["description"][:100].rstrip(". ")}. The dossier row is the whole {hms(length)} '
+                                 f'VOD with no timestamp, so it is left out: https://youtu.be/{vid}')
+                    continue
                 if m['category'] == 'trophy' and m['moment_in'] == 0:
                     end = m['moment_out']
                     m['moment_in'] = max(0, end - args.trophy_tail)
@@ -359,66 +531,56 @@ def main():
                                  f'{int(args.trophy_tail // 60)} min of {vid}.')
                 else:
                     excluded.append({**m, 'reason': f'long-form ({hms(length)}); listed, not rendered. '
-                                                    f'Rerun with --include-longform to render it whole.'})
+                                                    f'Rerun with --include-longform to render it.'})
                     flags.append(f'NOT RENDERED (long-form {hms(length)}): {m["description"][:100]} '
                                  f'https://youtu.be/{vid}')
                     continue
-            c_in = max(0.0, m['moment_in'] - args.pre)
-            c_out = m['moment_out'] + args.post
-            if dur:
-                c_out = min(c_out, dur)
-            if m.get('full_video'):  # the row runs to the end of the video: no back handle exists
-                c_out = m['moment_out']
-            # never let a handle run into a DO NOT AIR range
-            for (dv, ds, dt, why) in dna_ranges:
-                if dv != vid:
-                    continue
-                if ds < m['moment_in'] and dt > c_in:
-                    c_in = max(c_in, dt + 1)
-                    m['notes'].append(f'front handle shortened to {int(m["moment_in"] - c_in)} s to stay clear of a '
-                                      f'{dna_names} clip ending {hms(dt)}')
-                if dt > m['moment_out'] and ds < c_out:
-                    c_out = min(c_out, ds - 1)
-                    m['notes'].append(f'back handle shortened to {int(c_out - m["moment_out"])} s to stay clear of a '
-                                      f'{dna_names} clip starting {hms(ds)}')
-            m['clip_in'], m['clip_out'] = c_in, c_out
-            m['url'] = f'https://youtu.be/{vid}?t={int(m["moment_in"])}'
             if m['owner'] in ('Player', '3P'):
                 m['notes'].append(f'{m["owner"]} footage: needs permission before air')
             if m['check'] == 'L':
                 m['notes'].append('Check L: from a title only, verify the picture before use')
+            m['air'] = 'BLUR' if 'BLUR' in m['markers'] else ('CAUTION' if 'CAUTION' in m['markers'] else 'OK')
             kept.append(m)
 
-        prio = {k: i for i, (k, _, _) in enumerate(CATS)}
-        kept.sort(key=lambda m: prio[m['category']])  # stable: keeps dossier order, then registry by date
-        for i, m in enumerate(kept, 1):
-            m['n'] = i
-            m['air'] = 'BLUR' if 'BLUR' in m['markers'] else ('CAUTION' if 'CAUTION' in m['markers'] else 'OK')
+        # 4. Fit the budget and build clips (moments that share footage become one clip)
+        clips, cut = fit_budget(kept, args, durations, dna_ranges, dna_names)
+        for m in cut:
+            excluded.append({**m, 'reason': f'left out for length ({args.budget:g}-min budget); on file at '
+                                            f'https://youtu.be/{m["video"]}?t={int(m["moment_in"])}'})
+        n_items = sum(len(c['items']) for c in clips)
+        n_trim = sum(1 for c in clips for it in c['items'] if it['trimmed'])
+        tot = sum(c['clip_out'] - c['clip_in'] for c in clips)
+        if args.budget:
+            flags.append(f'LENGTH: {hms(tot)} of footage (budget {args.budget:g} min, handles included): {n_items} '
+                         f'moments in {len(clips)} clips; {n_trim} trimmed (full ranges in the log); {len(cut)} left '
+                         f'out for length (listed under "Left out", with links).')
         spec = {
             'player': {'tag': p['tag'], 'name': p['name'], 'rank': p['rank'], 'registry_id': p['registry_id'],
                        'card': p['card'], 'dossier_counts': {k: list(v) for k, v in p['counts'].items()}},
             'settings': {'pre': args.pre, 'post': args.post, 'soundbite': args.soundbite,
                          'longform_cap': args.longform_cap, 'include_longform': args.include_longform,
+                         'budget': args.budget, 'core': args.core, 'core_trophy': args.core_trophy,
+                         'core_game': args.core_game, 'footage': tot,
                          'registry': bool(footage), 'source_title': doc_title, 'restricted': dna_names},
-            'moments': kept, 'excluded': excluded, 'flags': flags,
+            'moments': clips, 'excluded': excluded, 'flags': flags,
         }
         slug = re.sub(r'[^A-Za-z0-9]+', '-', p['tag']).strip('-')
         (outdir / f'{slug}.json').write_text(json.dumps(spec, indent=1, ensure_ascii=False), encoding='utf-8')
         with open(outdir / f'{slug}_edl.csv', 'w', newline='', encoding='utf-8-sig') as f:
             w = csv.writer(f)
-            w.writerow(['#', 'category', 'description', 'source url (moment in)', 'moment in', 'moment out',
-                        'clip in (with handle)', 'clip out (with handle)', 'clip length', 'owner', 'check', 'air',
-                        'from', 'notes'])
-            for m in kept:
-                w.writerow([m['n'], m['category_label'], m['description'], m['url'], hms(m['moment_in']),
-                            hms(m['moment_out']), hms(m['clip_in']), hms(m['clip_out']),
-                            hms(m['clip_out'] - m['clip_in']), m['owner'], m['check'], m['air'], m['source'],
-                            ' | '.join(m['notes'])])
-        tot = sum(m['clip_out'] - m['clip_in'] for m in kept)
-        by = {k: sum(1 for m in kept if m['category'] == k) for k, _, _ in CATS}
-        summary.append((p['tag'], len(kept), by, tot, len(excluded), len({m['video'] for m in kept})))
-    for tag, n, by, tot, nex, nv in summary:
-        print(f'{tag}: {n} moments {by}, footage {hms(tot)}, {nex} excluded, {nv} source videos')
+            w.writerow(['clip', 'category', 'description', 'source url (moment in)', 'moment in', 'moment out',
+                        'full range on file', 'clip in (with handle)', 'clip out (with handle)', 'clip length',
+                        'owner', 'check', 'air', 'from', 'notes'])
+            for c in clips:
+                for it in c['items']:
+                    w.writerow([c['n'], it['category_label'], it['description'], it['url'], hms(it['in']),
+                                hms(it['out']), f'{hms(it["full_in"])}-{hms(it["full_out"])}', hms(c['clip_in']),
+                                hms(c['clip_out']), hms(c['clip_out'] - c['clip_in']), it['owner'], it['check'],
+                                it['air'], it['source'], ' | '.join(it['notes'])])
+        by = {k: sum(1 for c in clips for it in c['items'] if it['category'] == k) for k, _, _ in CATS}
+        summary.append((p['tag'], n_items, len(clips), by, tot, len(excluded), len({c['video'] for c in clips})))
+    for tag, n, nc, by, tot, nex, nv in summary:
+        print(f'{tag}: {n} moments in {nc} clips {by}, footage {hms(tot)}, {nex} left out, {nv} source videos')
 
 
 if __name__ == '__main__':

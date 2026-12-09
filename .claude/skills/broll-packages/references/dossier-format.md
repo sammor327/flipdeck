@@ -81,8 +81,30 @@ built as "<stream title> (<date>): <kind>, with <others>".
 ## Long-form
 
 Moments longer than `--longform-cap` (30 min) are listed in Flags.md as NOT RENDERED and kept in the spec's
-`excluded` list. `--include-longform` renders them.
+`excluded` list. `--include-longform` makes them eligible; under a budget they still only get a core.
 
 There is one exception: a trophy row that spans a whole long VOD from 0:00. That means the dossier never located
-the trophy moment. The row keeps only the last `--trophy-tail` seconds (12 min), where trophies usually are, and is
-flagged UNVERIFIED.
+the trophy moment. Under a budget it is left out and flagged NOT LOCATED. With `--budget 0` it keeps the last
+`--trophy-tail` seconds (12 min) and is flagged UNVERIFIED.
+
+## Spec shape (what render_packages.py reads)
+
+`moments` is a list of clips. Each clip has:
+- `n`, `video`, `url`;
+- `clip_in` / `clip_out`: with handles;
+- `moment_in` / `moment_out`: the span of its moments;
+- `category`, `category_label` and `description`: from its longest moment;
+- `owner`: Player or 3P if any moment is;
+- `check`;
+- `air`: BLUR beats CAUTION beats OK;
+- `notes`;
+- `items`.
+
+Each item is one moment, with:
+- `in` / `out`: the part kept;
+- `full_in` / `full_out`: as on file;
+- `trimmed`;
+- `category`, `description`, `owner`, `check`, `air`, `source` and `notes`.
+
+`excluded` holds everything left out, with a `reason`: TES, DO NOT AIR, long-form, not located, or left out for
+length. Each has its link.

@@ -153,6 +153,7 @@ def slate_moment(path, F, pkg, m, total, warn):
     img = Image.new('RGB', (W, H), (14, 17, 22))
     d = ImageDraw.Draw(img)
     col = CAT_COLOR.get(m['category'], (200, 200, 200))
+    items = m.get('items') or []
     d.rectangle([0, 0, 24, H], fill=col)
     d.text((90, 64), pkg['title'].upper(), font=F['bold'](40), fill=(235, 238, 242))
     d.text((90, 116), 'B-ROLL PACKAGE', font=F['regular'](28), fill=(140, 148, 160))
@@ -161,15 +162,34 @@ def slate_moment(path, F, pkg, m, total, warn):
     d.text((W - 90 - d.textlength(num, font=nf), 52), num, font=nf, fill=(235, 238, 242))
     d.text((90, 210), m['category_label'], font=F['bold'](84), fill=col)
     y = 330
-    for ln in wrap(d, m['description'], F['regular'](46), W - 180, 4):
+    for ln in wrap(d, m['description'], F['regular'](46), W - 180, 2 if len(items) > 1 else 4):
         d.text((90, y), ln, font=F['regular'](46), fill=(235, 238, 242))
         y += 60
-    y = max(y + 30, 600)
-    mono, lab = F['mono'](34), F['bold'](26)
+    if len(items) > 1:  # every moment in the clip, with where it starts after the slate
+        y += 14
+        f_it, f_cat = F['regular'](32), F['bold'](26)
+        for it in items[:4]:
+            off = f'+{hms(it["in"] - m["clip_in"])[2:]}'
+            d.text((90, y + 2), off, font=F['mono'](30), fill=(220, 224, 230))
+            d.text((230, y + 4), it['category_label'], font=f_cat, fill=CAT_COLOR.get(it['category'], col))
+            tx = wrap(d, it['description'], f_it, W - 640, 1)[0]
+            d.text((560, y), tx, font=f_it, fill=(200, 205, 212))
+            y += 44
+        if len(items) > 4:
+            d.text((90, y), f'and {len(items) - 4} more: see the log', font=f_it, fill=(140, 148, 160))
+            y += 44
+    y = max(y + 24, 600 if len(items) <= 1 else y + 24)
+    mono, lab = F['mono'](32), F['bold'](26)
+    span = f'{hms(m["moment_in"])} - {hms(m["moment_out"])} on the source video  ({hms(m["moment_out"] - m["moment_in"])})'
+    trimmed = [it for it in items if it.get('trimmed')]
+    if len(items) == 1 and trimmed:
+        span = (f'{hms(m["moment_in"])} - {hms(m["moment_out"])}  ({hms(m["moment_out"] - m["moment_in"])[2:]} of '
+                f'{hms(trimmed[0]["full_out"] - trimmed[0]["full_in"])[2:]} on file, rest in the log)')
+    elif trimmed:
+        span += f'  {len(trimmed)} trimmed'
     rows = [
         ('SOURCE', m['url']),
-        ('MOMENT', f'{hms(m["moment_in"])} - {hms(m["moment_out"])} on the source video'
-                   f'  ({hms(m["moment_out"] - m["moment_in"])})'),
+        ('MOMENT', span),
         ('HANDLES', f'{int(m["moment_in"] - m["clip_in"])} s before, {int(m["clip_out"] - m["moment_out"])} s after'
                     f'  (clip {hms(m["clip_in"])} - {hms(m["clip_out"])})'),
         ('OWNER / CHECK', f'{m["owner"] or "?"}  /  {m["check"] or "?"}  /  {m["source"]}'),
@@ -177,17 +197,17 @@ def slate_moment(path, F, pkg, m, total, warn):
     ]
     for k, v in rows:
         d.text((90, y + 6), k, font=lab, fill=(140, 148, 160))
-        d.text((420, y), v, font=mono, fill=(220, 224, 230))
-        y += 52
+        d.text((420, y), v[:78], font=mono, fill=(220, 224, 230))
+        y += 46
     if warn:
-        wy = H - 70 - 58 * min(len(warn), 3)
-        d.rectangle([0, wy - 20, W, H], fill=(120, 20, 20) if any('BLUR' in w or 'DO NOT' in w for w in warn)
+        wy = H - 34 - 46 * min(len(warn), 3)
+        d.rectangle([0, wy - 18, W, H], fill=(120, 20, 20) if any('BLUR' in w or 'DO NOT' in w for w in warn)
                     else (120, 80, 0))
         for w_ in warn[:3]:
-            d.text((90, wy), w_[:110], font=F['bold'](36), fill=(255, 255, 255))
-            wy += 58
+            d.text((90, wy), w_[:110], font=F['bold'](32), fill=(255, 255, 255))
+            wy += 46
     else:
-        d.text((90, H - 90), f'Moment starts {int(m["moment_in"] - m["clip_in"])} s into the clip that follows.',
+        d.text((90, H - 80), f'Moment starts {int(m["moment_in"] - m["clip_in"])} s into the clip that follows.',
                font=F['regular'](30), fill=(140, 148, 160))
     img.save(path)
 
@@ -208,8 +228,11 @@ def slate_head(path, F, pkg, spec, counts, runtime, n_flags):
         d.text((140, y), f'{counts.get(k, 0):>2}  {lab}', font=F['bold'](46), fill=(235, 238, 242))
         y += 72
     s = spec['settings']
-    info = [f'Runtime {hms(runtime)}, 1920x1080, {pkg["fps_label"]} fps, {pkg["codec_label"]}',
-            f'Handles: {int(s["pre"])} s before and {int(s["post"])} s after every moment. A slate precedes every moment.',
+    budget = f' (budget {s["budget"]:g} min)' if s.get('budget') else ''
+    info = [f'Runtime {hms(runtime)}, 1920x1080, {pkg["fps_label"]} fps, {pkg["codec_label"]}.',
+            f'{sum(counts.values())} moments in {pkg["n_clips"]} clips{budget}. Moments that share footage share a '
+            f'clip; its slate lists them.',
+            f'Handles: {int(s["pre"])} s before and {int(s["post"])} s after every clip. A slate precedes every clip.',
             "Turn'em Sideways footage excluded. DO NOT AIR footage excluded.",
             f'{n_flags} flags: read the Flags sheet before cutting. Log CSV has package timecodes for every moment.',
             f'Source: {s.get("source_title", "player dossier")}{" + Rift Registry footage index" if s["registry"] else ""}.'
@@ -397,7 +420,8 @@ def main():
     # (~20 GB/h, ~5 GB/h with --fast-cuts); H.264 CRF 14 parts, package and clips ~10 GB/h each; ProRes HQ ~100 GB/h
     sec_gb = secs / 3600 * (5 if args.fast_cuts else 20)
     out_gb = all_secs / 3600 * (300 if args.codec == 'prores' else 30)
-    print(f'{len(plan)} moments in {len(specs)} packages ({hms(all_secs)} of footage with handles); '
+    n_items = sum(len(m.get('items') or [m]) for _, m, _ in plan)
+    print(f'{n_items} moments in {len(plan)} clips, {len(specs)} packages ({hms(all_secs)} of footage with handles); '
           f'{len(todo)} sections to download ({hms(secs)}). Disk: about {sec_gb:.0f} GB of downloads in the cache '
           f'(delete _cache when the packages are done) and {out_gb:.0f} GB for packages, clips and work files.')
     if args.dry_run:
@@ -485,11 +509,13 @@ def main():
 
         # slates + clips
         parts, chapters, log_rows = [], [], []
-        counts = Counter(m['category'] for m in moments if srcs.get(m['n']))
+        counts = Counter(it['category'] for m in moments if srcs.get(m['n']) for it in (m.get('items') or [m]))
+        pkg['n_clips'] = sum(1 for m in moments if srcs.get(m['n']))
         t = 0.0
         runtime_est = args.head_seconds + sum(args.slate_seconds + (m['clip_out'] - m['clip_in'])
                                               for m in moments if srcs.get(m['n'])) + 3
-        all_flags = flags + [f'EXCLUDED: {x["reason"]}: {x["description"][:100]}' for x in spec['excluded']]
+        all_flags = flags + [f'EXCLUDED: {x["reason"]}: {x["description"][:100]}' for x in spec['excluded']
+                             if not x['reason'].startswith('left out for length')]
         head_png = pdir / 'slates' / '00_head.png'
         slate_head(head_png, F, pkg, spec, counts, runtime_est, len(all_flags))
         head = work / '00_head.mov'
@@ -536,10 +562,8 @@ def main():
                 if not clip.exists() or clip.stat().st_mtime < part.stat().st_mtime:
                     deliver_clip(part, clip, args)
                 parts.append(part)
-                pre = m['moment_in'] - m['clip_in']
-                row.update({'clip_tc': tc(t, fps), 'moment_tc': tc(t + pre, fps),
-                            'moment_out_tc': tc(t + pre + (m['moment_out'] - m['moment_in']), fps),
-                            'clip_end_tc': tc(t + clen, fps), 'clip_file': clip.name})
+                row.update({'clip_t': t, 'clip_tc': tc(t, fps), 'clip_end_tc': tc(t + clen, fps),
+                            'clip_file': clip.name})
                 t += clen
             log_rows.append((m, row))
         end_png = pdir / 'slates' / '99_end.png'
@@ -571,24 +595,35 @@ def main():
         # log + flags
         with open(pdir / (safe(f'{title} - Package Log') + '.csv'), 'w', newline='', encoding='utf-8-sig') as f:
             w = csv.writer(f)
-            w.writerow(['#', 'category', 'description', 'package slate TC', 'package clip in TC',
+            w.writerow(['clip', 'category', 'description', 'package slate TC', 'package clip in TC',
                         'package MOMENT in TC', 'package moment out TC', 'package clip out TC', 'clip file',
-                        'source url', 'source moment in', 'source moment out', 'source clip in', 'source clip out',
-                        'picture', 'owner', 'check', 'air', 'from', 'notes'])
+                        'source url', 'source moment in', 'source moment out', 'full range on file', 'trimmed',
+                        'source clip in', 'source clip out', 'picture', 'owner', 'check', 'air', 'from', 'notes'])
             for m, r in log_rows:
-                w.writerow([m['n'], r['category'], r['description'], r['slate_tc'], r.get('clip_tc', 'MISSING'),
-                            r.get('moment_tc', ''), r.get('moment_out_tc', ''), r.get('clip_end_tc', ''),
-                            r.get('clip_file', ''), m['url'], hms(m['moment_in']), hms(m['moment_out']),
-                            hms(m['clip_in']), hms(m['clip_out']), m.get('res_text', ''), m['owner'], m['check'],
-                            m['air'], m['source'], ' | '.join(m['notes'])])
+                for it in m.get('items') or [{**m, 'in': m['moment_in'], 'out': m['moment_out'],
+                                              'full_in': m['moment_in'], 'full_out': m['moment_out'],
+                                              'trimmed': False}]:
+                    t0 = r.get('clip_t')
+                    w.writerow([m['n'], it['category_label'], it['description'], r['slate_tc'],
+                                r.get('clip_tc', 'MISSING'),
+                                tc(t0 + it['in'] - m['clip_in'], fps) if t0 is not None else '',
+                                tc(t0 + it['out'] - m['clip_in'], fps) if t0 is not None else '',
+                                r.get('clip_end_tc', ''), r.get('clip_file', ''),
+                                f'https://youtu.be/{m["video"]}?t={int(it["in"])}', hms(it['in']), hms(it['out']),
+                                f'{hms(it["full_in"])}-{hms(it["full_out"])}', 'yes' if it['trimmed'] else '',
+                                hms(m['clip_in']), hms(m['clip_out']), m.get('res_text', ''), it['owner'],
+                                it['check'], it['air'], it['source'], ' | '.join(it['notes'])])
         below = [x for x in flags if x.startswith('NOT 1080p')]
         md = [f'# {title}: b-roll package flags', '',
               f'Package: `{final.name}`, {hms(fin["duration"])}, {fin["width"]}x{fin["height"]}, {fps:g} fps, '
-              f'{pkg["codec_label"]}. {len(moments)} moments, each after a {args.slate_seconds:g} s slate.', '',
+              f'{pkg["codec_label"]}. {sum(len(m.get("items") or [m]) for m in moments)} moments in {len(moments)} '
+              f'clips, each clip after a {args.slate_seconds:g} s slate; the log has a package timecode for every '
+              f'moment.', '',
               f'1080p check: {"all sources were 1080p or better" if not below and fps_list else str(len(below)) + " below 1080p (listed below)" if fps_list else "nothing downloaded"}.',
               '', '## Flags', ''] + [f'- {x}' for x in flags] + ['', '## Left out of the package', ''] + \
-             [f'- {x["reason"]}: {x["description"]}' + (f' (https://youtu.be/{x["video"]})' if x.get('video') else '')
-              for x in spec['excluded']] + \
+             [f'- {x["reason"].split("; on file at")[0]}: {x["description"]}' +
+              (f' (https://youtu.be/{x["video"]}?t={int(x.get("moment_in") or x.get("link_t") or 0)})'
+               if x.get('video') else '') for x in spec['excluded']] + \
              ['', '## Check codes', '', '- T: checked against a transcript or captions. V: checked by eye. '
               'L: from a title only, verify before use.',
               '- R / R? / R??: from the Rift Registry footage index (high / medium / low confidence), '
