@@ -1,6 +1,6 @@
 # Game Totems: Technical Proposal
 
-As of 2026-10-10. Draft for discussion. Shareable working copy with diagrams: https://claude.ai/code/artifact/6efb21ce-2f5c-4d52-96bb-272a21068c5f
+As of 2026-10-10; broadcast kit variant added 2026-12-18. Draft for discussion. Shareable working copy with diagrams: https://claude.ai/code/artifact/6efb21ce-2f5c-4d52-96bb-272a21068c5f
 
 ## Executive summary
 
@@ -15,6 +15,7 @@ Headline decisions in this proposal:
 - **The venue runs on its own edge servers.** Only featured and requested streams leave the building, so a 1,000-totem hall stays inside a 10 GbE core and a normal convention uplink.
 - **Approximate cost per TCG totem is $700 at pilot quantity and $500 at 1,000 units**, excluding venue switching and edge servers.
 - **Latency target is under 3 s inside the venue** over WebRTC and 6 to 10 s for remote viewers over low-latency HLS.
+- **The mast also works as a feature-table broadcast stand.** One clamp-on mast carries the overhead camera and both player cameras, and packs into one Pelican 1615 Air. Lighting and vibration need a bench prototype first.
 
 ## Goals, scope and priorities
 
@@ -137,6 +138,116 @@ The TCG totem is a 1.1 m mast on a weighted base that stands on the table betwee
 **Enclosure and compliance.** Passive cooling through the base plate, no fan, so the totem is silent at the table. Indoor IP20, 10 to 40 °C. Tamper switch on the base lid, cable-lock loop, asset QR label. FCC Part 15 Class B, CE and UKCA, RoHS; a pre-certified PoE module and radio module keep certification to the whole-unit tests.
 
 **FGC variant.** Same base, compute and software on a 600 mm mast. The camera arms are replaced by an HDMI 2.0 input fed from a 1-in-2-out HDMI splitter so the players' monitor sees no added latency, capturing 1080p60. HDCP must be disabled in the PlayStation 5 settings, as tournaments already do for capture. One optional player camera faces the two seats.
+
+## Broadcast kit variant
+
+Section as of 2026-12-18.
+
+The same mast becomes a feature-table broadcast stand that travels in one Pelican case. One clamp-on mast per feature table carries the overhead camera and both player cameras, and replaces a dedicated overhead rig and tripods. Picture quality is unchanged because the cameras, the SDI path into the switcher and the graphics stay the same.
+
+Two things are not yet proven: lighting without stands, and how fast the mast settles after a table bump. A bench prototype settles both before any custom parts are made.
+
+### What changes from a rig-and-tripod setup
+
+| Element | Overhead rig and tripods, per feature table | Broadcast kit, per feature table |
+| --- | --- | --- |
+| Overhead camera support | Overhead rig with a table mount | Boom on the clamp-on mast, lens 1.2 m above the table |
+| Player camera support | Two tripods with plates | Two folding side arms on the same mast |
+| Cameras | Three PTZ cameras | The same three cameras; any camera up to 1.5 kg fits |
+| Signal path | SDI per camera to the switcher | Unchanged; three SDI cables leave the base as one loom |
+| Lighting | Lights with diffusers on stands | First version keeps the same lights, on their stands or on two mast receivers |
+| Floor footprint | Rig and tripods around the table | None; the mast clamps to the table end |
+| Transport | Separate rig, stands and tripods | One Pelican 1615 Air per table, under 23 kg packed |
+
+### Stand at a glance
+
+Side view, not to scale. The working copy linked at the top of this file has a scale drawing with a top view.
+
+```
+         boom, 72 cm reach
+   +--------------------------[cam]   overhead camera, lens 120 cm above the table
+   |  /                        / \
+   | / strut                  /   \
+   |/                        /     \
+   |                        /       \
+ [cam] player cameras      /  camera \
+   |   on side arms,      /   frame,  \
+   |   70 cm up          /   126 cm    \
+   |                    /               \
+ [clamp]===============[== two playmats ==]===================  table, 183 x 76 cm
+```
+
+Each player camera shoots the opposite player from about 1.2 m, 38° off frontal. The mast, boom and side arms all sit outside the overhead frame.
+
+### Stand and mount specification
+
+Dimensions assume two 61 × 35.5 cm playmats on a 76 cm deep folding table, with the players facing each other across it. Camera figures assume a 1.1 kg PTZ camera such as the OBSBOT Tail 2.
+
+| Parameter | Specification | Reason |
+| --- | --- | --- |
+| Mounting | Dual-screw clamp on the short end of the table, 15 to 65 mm jaw, wide pads above and below | Fits plywood and blow-moulded folding tables. The cameras move with the table, so a bump does not shift the board in frame. |
+| Mast | Two telescoping aluminium tubes, 60 × 2 mm and 50 × 2 mm, keyed against rotation, 72 cm collapsed | Lens height adjusts from 0.65 to 1.2 m above the table. Each tube fits the case. |
+| Overhead boom | 40 × 2 mm tube, 72 cm reach, folding, with a locking strut | Puts the camera over the centre of the play area and keeps the clamp out of frame. |
+| Overhead frame | 126 × 71 cm at 1.2 m, which needs a 55° horizontal view | Both mats fill the frame height, with the players at the top and bottom of the picture. |
+| Player cameras | Two folding side arms, 33 cm each, 70 cm above the table; each camera shoots the opposite player | About 1.2 m to the face, 38° off frontal, looking 12° down. |
+| Camera mounts | 1/4-20 and 3/8-16 threads with Arca-type quick release; right-angle bracket at the overhead position | Up to 1.5 kg per position. The OBSBOT Tail 2 is listed at 1.07 kg. |
+| Cabling | Loom inside the mast; one panel at the base with 3 SDI out, 1 network uplink and 1 power in | A PoE+ switch in the base powers and controls all three cameras. The Tail 2 is listed as accepting PoE+. |
+| Lights | Two 5/8-inch baby-pin receivers at the mast head | Existing panel lights can ride on the mast instead of stands. |
+| Stiffness | First resonance at or above 8 Hz; the picture settles within 0.5 s of a table bump | A hand calculation gives about 10 Hz with rigid joints. To be measured on the prototype. |
+| Setup | One person, no tools, under 10 minutes | Target, to be timed on the prototype. |
+
+### Case contents
+
+One feature table packs into one Pelican 1615 Air at an estimated 20.5 kg, which is 2.5 kg under a 23 kg airline limit. The case interior is listed at 75.2 × 39.4 × 23.8 cm and the longest part is 72 cm. Its outside dimensions add up to 62 linear inches, the common checked-bag limit.
+
+| Item | Quantity | Estimated weight (kg) |
+| --- | --- | --- |
+| Table clamp with mast socket | 1 | 1.8 |
+| Mast, two nested tubes with collars | 1 | 1.6 |
+| Overhead boom with strut and right-angle bracket | 1 | 1.2 |
+| Side arms with heads and quick-release plates | 2 | 1.1 |
+| Cameras, 1.07 kg each | 3 | 3.2 |
+| Cable loom, base panel, PoE+ switch and power supply | 1 | 2.1 |
+| Vision unit, optional | 1 | 0.5 |
+| Light bars, optional | 2 | 1.0 |
+| **Contents** | | **12.5** |
+| Pelican 1615 Air with foam | 1 | 8.0 |
+| **Packed case** | | **20.5** |
+
+Part weights are estimates. The foam layout needs a mock-up before the tube lengths are frozen.
+
+### Setup sequence
+
+1. Clamp the base to the short end of the table and tighten both screws.
+2. Seat the mast, raise it to the height mark and lock both collars.
+3. Swing the boom out until the strut locks, then fold out both side arms.
+4. Click the three cameras onto their plates and plug each into its loom tail.
+5. Connect the three SDI cables, the network uplink and power at the base panel.
+6. Recall the camera presets and check the overhead frame against the mat edges.
+
+### Automation carried over from the totem
+
+The totem's RK3588 vision unit fits in the base as an option. The overhead camera's SDI goes to the switcher untouched, and its HDMI output feeds the unit's HDMI input, the same path the FGC variant uses. The Tail 2 is listed as running its HDMI and SDI outputs at the same time.
+
+Card and board events then go to the graphics data source that already feeds the switcher, so a played card can raise its callout without an operator. This is not needed to match the current picture and can follow the stand.
+
+### Prototype plan and cost
+
+1. **Bench rig.** Build the geometry from off-the-shelf grip parts. Measure resonance and settle time with one camera on the boom, and test lighting options on sleeved cards.
+2. **Side by side at an event.** Run one feature table on the kit and the other on the existing rig, then compare the recorded programme output.
+3. **Custom parts.** Commit to the machined clamp, keyed mast and cut foam only after step 2.
+
+Stand, cabling and case are estimated at $1,200 to $1,800 per table at prototype quantity, excluding cameras. This is an estimate, not a quote.
+
+### Kit risks
+
+| Risk | Mitigation |
+| --- | --- |
+| Hall lights above the table glare off sleeved cards. A lens polarizer only removes glare from the kit's own polarized lights. | Test on the bench rig. Fallbacks are soft side light from the existing stands, or a black flag above the table. |
+| Light from the mast alone falls off about 3 to 1 across the mats. | Treat mast-only lighting as unproven. Keep a second light on the far side until a test shows otherwise. |
+| The mast rings after a table bump. | Stiffness target, keyed joints and wide clamp pads. Measured on the bench rig before custom parts. |
+| The overhead camera may not hold a straight-down view. The Tail 2's controllable tilt is listed as −60° to +32°. | Right-angle bracket at the boom end. Confirm against the mount method in use today. |
+| Some tables cannot be clamped: thick tops, deep aprons, glass. | Strap-down base plate as a fallback, to be designed on the prototype. |
 
 ## Totem edge software
 
@@ -380,6 +491,11 @@ The two risks that can stop the project are card identification under real light
 - [ ] Which jurisdictions' rules on minors apply at the first events?
 - [ ] Should the FGC variant capture 1440p or 4K for PC stations?
 - [ ] Is table audio ever wanted, given commentary comes from the broadcast desk?
+- [ ] Broadcast kit: which camera model sets the mount and weight figures? The spec assumes a 1.1 kg PTZ camera such as the OBSBOT Tail 2.
+- [ ] Broadcast kit: how is the overhead camera mounted today to look straight down, and which part of the current rig is slow to use?
+- [ ] Broadcast kit: which Pelican size should the kit fit? The spec assumes one 1615 Air per feature table.
+- [ ] Broadcast kit: should lights ride on the mast, or stay on their stands for the first version?
+- [ ] Broadcast kit: are player cameras at 38° off frontal acceptable, or should they match the current rig's angles?
 
 ## Appendix
 
@@ -432,3 +548,6 @@ The two risks that can stop the project are card identification under real light
 - [Melee.gg help centre, organiser resources](https://help.melee.gg/docs-category/swu/)
 - [Visions: open-source Magic card recognizer](https://github.com/LauriHursti/visions)
 - [OpenCV forum: card detection methodology](https://forum.opencv.org/t/detection-of-playing-cards-methodology/18995)
+- [OBSBOT: Tail 2 specifications](https://www.obsbot.com/obsbot-tail-2-ptzr-4k-live-production-camera/specs) (figures from search results on 2026-12-18; page not opened)
+- [B&H: OBSBOT Tail 2 listing](https://www.bhphotovideo.com/c/product/1870607-REG/obsbot_oab_2305_cw_tail_2_ai_powered_ptzr.html) (figures from search results; page not opened)
+- [Pelican: 1615 Air case](https://www.pelican.com/us/en/product/cases/air/1615) (figures from search results; page not opened)
